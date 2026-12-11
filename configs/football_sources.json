@@ -1,0 +1,13 @@
+{
+  "language": "es",
+  "themes": [
+    {"name":"fundamentos", "seeds":["Fútbol","Historia del fútbol","Reglas del fútbol"], "categories":["Fútbol"], "query":"fútbol historia reglas"},
+    {"name":"clubes", "seeds":["Real Madrid Club de Fútbol","Fútbol Club Barcelona","Club Atlético Boca Juniors","Club Atlético River Plate"], "categories":["Clubes de fútbol"], "query":"club de fútbol historia estadio"},
+    {"name":"selecciones", "seeds":["Selección de fútbol de Argentina","Selección de fútbol de Brasil","Selección de fútbol de España"], "categories":["Selecciones nacionales de fútbol"], "query":"selección de fútbol campeonato mundial"},
+    {"name":"competiciones", "seeds":["Copa Mundial de Fútbol","Liga de Campeones de la UEFA","Copa Libertadores","Copa América"], "categories":["Competiciones de fútbol"], "query":"competición fútbol campeonato copa liga"},
+    {"name":"jugadores", "seeds":["Lionel Messi","Diego Armando Maradona","Pelé","Cristiano Ronaldo"], "categories":["Futbolistas"], "query":"futbolista delantero selección trayectoria"},
+    {"name":"entrenadores", "seeds":["Pep Guardiola","Carlo Ancelotti","Marcelo Bielsa"], "categories":["Entrenadores de fútbol"], "query":"entrenador fútbol carrera táctica"},
+    {"name":"tactica", "seeds":["Posiciones en el fútbol","Formación (fútbol)","Fútbol total"], "categories":["Tácticas de fútbol"], "query":"fútbol táctica formación defensa ataque"},
+    {"name":"bolivia", "seeds":["Selección de fútbol de Bolivia","Club Bolívar","Club The Strongest","Club Deportivo Oriente Petrolero","Club Blooming","Primera División de Bolivia"], "categories":["Fútbol en Bolivia","Equipos de fútbol de Bolivia"], "query":"fútbol Bolivia club campeonato selección"}
+  ]
+}
