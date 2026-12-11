@@ -1,6 +1,7 @@
 # Estado
 Inicio: 2026-12-10. Actualización: 2026-12-11.
-- F00-T01: PASS técnico, PR #1 integrado en main (merge 2ed9ceb; commit 8a5d566). Windows CTest 3/3; Colab T4 script completo exit 0, desglose no registrado.
-- F01-T01: pruebas Windows 9/9 y adquisición real PASS según evidencia del usuario: 85 documentos, 3005159 bytes preliminares, 87 snapshots. Pendiente recomputar hashes locales y commit/PR/merge. Ver VALIDATION_F01_T01.md y docs/evidence/F01_T01_acquisition.json.
-- F01-T02/T03: pendientes. Se detectó contaminación temática; normalizar, filtrar, deduplicar y separar por documento. Meta 2 MB limpios, mínimo oficial 1 MB público. No entrenar BPE sobre preview.
-- F02–F11: pendientes. No hay tokenizer definitivo, pesos, inferencia ni servidor.
+- F00-T01: PASS técnico, PR #1 integrado (merge 2ed9ceb; commit 8a5d566). Windows CTest 3/3; Colab T4 script exit 0, desglose no registrado.
+- F01-T01: PASS, PR #2 integrado (merge 2eac082; commit f4be3f1). Windows 9/9; 85 documentos, 3 005 159 bytes, 4/4 hashes exportados verificados.
+- F01-T02: PASS técnico según terminal del usuario; 25/25 pruebas, 71 documentos y 2 861 180 bytes limpios, 5/5 hashes iguales entre 1 y 4 procesos. Benchmark 1/2/4 procesos, 10 mediciones por configuración. Pendiente commit y PR #3.
+- F01-T03: pendiente split por documento y validación; entrada explícita `data/processed/football_clean_reviewed/`. No entrenar sobre previews ni corpus completo.
+- F02–F11: pendientes; no hay tokenizer definitivo, pesos, inferencia ni servidor.

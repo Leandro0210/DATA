@@ -1,0 +1,276 @@
+{
+  "source": "Windows terminal output supplied by user, 2026-12-11",
+  "test_count": 22,
+  "tests_passed": 22,
+  "test_seconds": 1.152,
+  "verified_matching_files": [
+    "articles.jsonl",
+    "decisions.jsonl",
+    "review.jsonl",
+    "corpus_clean.txt",
+    "ATTRIBUTION.txt"
+  ],
+  "runs": [
+    {
+      "schema_version": 1,
+      "stage": "cleaning; NOT split or validated for training",
+      "raw_manifest_sha256": "b72b91509dba2530cb99d281c2d66bca1b7acbd74ddbc1b5c9debd674a01f921",
+      "raw_articles_sha256": "c7535ccc170d6a87ea23fc80e32212e226b375361690e959278c080bd21d62d0",
+      "policy_sha256": "716aa9ddcf4045a77485a064b992230fb4ab8629489cc61e6bc4704867671e8f",
+      "policy": {
+        "schema_version": 1,
+        "min_article_bytes": 1000,
+        "shingle_words": 5,
+        "jaccard_threshold": 0.85,
+        "title_overrides": {
+          "Knute Rockne": {
+            "decision": "exclude",
+            "reason": "Entrenador de fútbol americano"
+          },
+          "Bill Walsh": {
+            "decision": "review",
+            "reason": "Nombre ambiguo; comprobar disciplina y biografía"
+          },
+          "Estadio": {
+            "decision": "review",
+            "reason": "Concepto deportivo general, no específico de fútbol asociación"
+          }
+        }
+      },
+      "raw_documents": 85,
+      "raw_text_bytes": 3005159,
+      "accepted_documents": 68,
+      "clean_text_bytes": 2815331,
+      "target_bytes": 2000000,
+      "target_reached": true,
+      "decision_counts": {
+        "keep": 68,
+        "exclude": 12,
+        "review": 5
+      },
+      "reason_counts": {
+        "association_football_signal": 68,
+        "other_sport_in_title": 11,
+        "insufficient_football_signal": 3,
+        "manual_policy: Entrenador de fútbol americano": 1,
+        "manual_policy: Concepto deportivo general, no específico de fútbol asociación": 1,
+        "manual_policy: Nombre ambiguo; comprobar disciplina y biografía": 1
+      },
+      "theme_counts": {
+        "fundamentos": 8,
+        "clubes": 9,
+        "selecciones": 7,
+        "competiciones": 9,
+        "jugadores": 11,
+        "entrenadores": 8,
+        "tactica": 9,
+        "bolivia": 7
+      },
+      "theme_bytes": {
+        "bolivia": 291351,
+        "clubes": 627682,
+        "competiciones": 291529,
+        "entrenadores": 122442,
+        "fundamentos": 241474,
+        "jugadores": 574491,
+        "selecciones": 559210,
+        "tactica": 107152
+      },
+      "files": {
+        "articles.jsonl": "30a2737b6f397ef52a9e95ad051ecad2d7c3d2e5ccc7a8b71289c8d954cd6a40",
+        "decisions.jsonl": "5b1922ae142fd41881729e31ce0f5399401e877ec2fe80def7a6faca1b4af07f",
+        "review.jsonl": "c1754c6112ba79057c4259f95ffc1d56af2080f4db1edeffe406b20a9e00af74",
+        "corpus_clean.txt": "3cad04a36c8d7abbb5c50a97bafb705536433707bfec036431824464c5866da3",
+        "ATTRIBUTION.txt": "84a94f56a0eba451f3a6e5a8af04b76966a36bfc10615c36b2890460aa0e0c44"
+      },
+      "workers": 1,
+      "timings": {
+        "prepare_seconds": 0.3230139999941457,
+        "deduplicate_seconds": 0.32314429999678396
+      }
+    },
+    {
+      "schema_version": 1,
+      "stage": "cleaning; NOT split or validated for training",
+      "raw_manifest_sha256": "b72b91509dba2530cb99d281c2d66bca1b7acbd74ddbc1b5c9debd674a01f921",
+      "raw_articles_sha256": "c7535ccc170d6a87ea23fc80e32212e226b375361690e959278c080bd21d62d0",
+      "policy_sha256": "716aa9ddcf4045a77485a064b992230fb4ab8629489cc61e6bc4704867671e8f",
+      "policy": {
+        "schema_version": 1,
+        "min_article_bytes": 1000,
+        "shingle_words": 5,
+        "jaccard_threshold": 0.85,
+        "title_overrides": {
+          "Knute Rockne": {
+            "decision": "exclude",
+            "reason": "Entrenador de fútbol americano"
+          },
+          "Bill Walsh": {
+            "decision": "review",
+            "reason": "Nombre ambiguo; comprobar disciplina y biografía"
+          },
+          "Estadio": {
+            "decision": "review",
+            "reason": "Concepto deportivo general, no específico de fútbol asociación"
+          }
+        }
+      },
+      "raw_documents": 85,
+      "raw_text_bytes": 3005159,
+      "accepted_documents": 68,
+      "clean_text_bytes": 2815331,
+      "target_bytes": 2000000,
+      "target_reached": true,
+      "decision_counts": {
+        "keep": 68,
+        "exclude": 12,
+        "review": 5
+      },
+      "reason_counts": {
+        "association_football_signal": 68,
+        "other_sport_in_title": 11,
+        "insufficient_football_signal": 3,
+        "manual_policy: Entrenador de fútbol americano": 1,
+        "manual_policy: Concepto deportivo general, no específico de fútbol asociación": 1,
+        "manual_policy: Nombre ambiguo; comprobar disciplina y biografía": 1
+      },
+      "theme_counts": {
+        "fundamentos": 8,
+        "clubes": 9,
+        "selecciones": 7,
+        "competiciones": 9,
+        "jugadores": 11,
+        "entrenadores": 8,
+        "tactica": 9,
+        "bolivia": 7
+      },
+      "theme_bytes": {
+        "bolivia": 291351,
+        "clubes": 627682,
+        "competiciones": 291529,
+        "entrenadores": 122442,
+        "fundamentos": 241474,
+        "jugadores": 574491,
+        "selecciones": 559210,
+        "tactica": 107152
+      },
+      "files": {
+        "articles.jsonl": "30a2737b6f397ef52a9e95ad051ecad2d7c3d2e5ccc7a8b71289c8d954cd6a40",
+        "decisions.jsonl": "5b1922ae142fd41881729e31ce0f5399401e877ec2fe80def7a6faca1b4af07f",
+        "review.jsonl": "c1754c6112ba79057c4259f95ffc1d56af2080f4db1edeffe406b20a9e00af74",
+        "corpus_clean.txt": "3cad04a36c8d7abbb5c50a97bafb705536433707bfec036431824464c5866da3",
+        "ATTRIBUTION.txt": "84a94f56a0eba451f3a6e5a8af04b76966a36bfc10615c36b2890460aa0e0c44"
+      },
+      "workers": 4,
+      "timings": {
+        "prepare_seconds": 0.5407869000046048,
+        "deduplicate_seconds": 0.37157760000263806
+      }
+    }
+  ],
+  "not_kept": [
+    {
+      "title": "Fútbol de reglas internacionales",
+      "decision": "exclude",
+      "reason": "other_sport_in_title",
+      "raw_bytes": 8178
+    },
+    {
+      "title": "Club Blooming",
+      "decision": "review",
+      "reason": "insufficient_football_signal",
+      "raw_bytes": 30114
+    },
+    {
+      "title": "Campeonato Nacional de Liga de Fútbol Indoor",
+      "decision": "exclude",
+      "reason": "other_sport_in_title",
+      "raw_bytes": 4839
+    },
+    {
+      "title": "Fútbol sala",
+      "decision": "exclude",
+      "reason": "other_sport_in_title",
+      "raw_bytes": 14970
+    },
+    {
+      "title": "Selección de fútbol playa de Brasil",
+      "decision": "exclude",
+      "reason": "other_sport_in_title",
+      "raw_bytes": 1014
+    },
+    {
+      "title": "Fútbol australiano",
+      "decision": "exclude",
+      "reason": "other_sport_in_title",
+      "raw_bytes": 13651
+    },
+    {
+      "title": "Estadio Presidente Perón",
+      "decision": "review",
+      "reason": "insufficient_football_signal",
+      "raw_bytes": 10479
+    },
+    {
+      "title": "Knute Rockne",
+      "decision": "exclude",
+      "reason": "manual_policy: Entrenador de fútbol americano",
+      "raw_bytes": 1408
+    },
+    {
+      "title": "Selección de fútbol playa de México",
+      "decision": "exclude",
+      "reason": "other_sport_in_title",
+      "raw_bytes": 3168
+    },
+    {
+      "title": "Estadio",
+      "decision": "review",
+      "reason": "manual_policy: Concepto deportivo general, no específico de fútbol asociación",
+      "raw_bytes": 18223
+    },
+    {
+      "title": "Liga de Campeones de la UEFA de fútbol sala",
+      "decision": "exclude",
+      "reason": "other_sport_in_title",
+      "raw_bytes": 6933
+    },
+    {
+      "title": "Bill Walsh",
+      "decision": "review",
+      "reason": "manual_policy: Nombre ambiguo; comprobar disciplina y biografía",
+      "raw_bytes": 1288
+    },
+    {
+      "title": "Selección de fútbol playa de Perú",
+      "decision": "exclude",
+      "reason": "other_sport_in_title",
+      "raw_bytes": 1012
+    },
+    {
+      "title": "Posiciones de fútbol americano",
+      "decision": "exclude",
+      "reason": "other_sport_in_title",
+      "raw_bytes": 4193
+    },
+    {
+      "title": "Selección de fútbol americano de México",
+      "decision": "exclude",
+      "reason": "other_sport_in_title",
+      "raw_bytes": 3769
+    },
+    {
+      "title": "Roy Keane",
+      "decision": "review",
+      "reason": "insufficient_football_signal",
+      "raw_bytes": 5450
+    },
+    {
+      "title": "Fútbol americano",
+      "decision": "exclude",
+      "reason": "other_sport_in_title",
+      "raw_bytes": 36291
+    }
+  ],
+  "limitations": "One run per worker count; no timing warmup; not a final benchmark. Source article contents not supplied."
+}
