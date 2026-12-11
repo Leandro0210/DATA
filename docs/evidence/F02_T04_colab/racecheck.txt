@@ -1,0 +1,10 @@
+$ compute-sanitizer --tool racecheck --error-exitcode 1 ./build_cuda/test_bpe_cuda_opt
+========= COMPUTE-SANITIZER
+PASS: ties, overlap, boundaries, empty documents, exhaustion
+PASS: equal runs, multi-level scan, partial blocks
+PASS: UTF-8 and randomized unequal lengths
+PASS: warp and block boundary cases
+PASS: invalid inputs
+========= RACECHECK SUMMARY: 0 hazards displayed (0 errors, 0 warnings)
+
+Exit code: 0

@@ -1,0 +1,26 @@
+$ nsys profile --trace=cuda --sample=none --cpuctxsw=none --force-overwrite=true -o /content/DATA_F02_T04/artifacts/f02_t04_logs/profile_data_bpe_cuda_cli ./build_cuda/data_bpe_cuda_cli train data/processed/football_small_v1/train.txt data/processed/football_small_v1/train.offsets.tsv 1024 /content/DATA_F02_T04/artifacts/f02_t04_logs/profile_data_bpe_cuda_cli.tsv
+{
+  "backend": "cuda_naive",
+  "documents": 64,
+  "vocab_size": 1024,
+  "merges": 768,
+  "input_tokens": 2575039,
+  "output_tokens": 872312,
+  "histogram_seconds": 0.083552936000000022,
+  "argmax_seconds": 0.054471304999999991,
+  "compact_seconds": 0.22770325800000038,
+  "training_seconds": 0.95000174299999995
+}
+Collecting data...
+Generating '/tmp/nsys-report-c337.qdstrm'
+
+[1/1] [0%                          ] profile_data_bpe_cuda_cli.nsys-rep
+[1/1] [0%                          ] profile_data_bpe_cuda_cli.nsys-rep
+[1/1] [=========44%                ] profile_data_bpe_cuda_cli.nsys-rep
+[1/1] [====================83%     ] profile_data_bpe_cuda_cli.nsys-rep
+[1/1] [========================100%] profile_data_bpe_cuda_cli.nsys-rep
+[1/1] [========================100%] profile_data_bpe_cuda_cli.nsys-rep
+Generated:
+	/content/DATA_F02_T04/artifacts/f02_t04_logs/profile_data_bpe_cuda_cli.nsys-rep
+
+Exit code: 0

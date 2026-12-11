@@ -1,0 +1,191 @@
+$ python scripts/benchmark_bpe_cuda_opt.py --runs 1 --warmup 0 --out artifacts/f02_t04_logs/smoke_real.json
+1/1 cpu_mt_1: 4.783520 s | exact merges PASS
+1/1 cpu_seq: 3.596250 s | exact merges PASS
+1/1 cuda_naive: 0.662903 s | exact merges PASS
+1/1 cpu_mt_2: 4.915403 s | exact merges PASS
+1/1 cuda_opt: 0.583085 s | exact merges PASS
+{
+  "cpu_seq": {
+    "histogram_seconds": {
+      "median": 2.4174321789999986,
+      "min": 2.4174321789999986,
+      "max": 2.4174321789999986,
+      "stdev": 0.0
+    },
+    "argmax_seconds": {
+      "median": 0.3537916480000001,
+      "min": 0.3537916480000001,
+      "max": 0.3537916480000001,
+      "stdev": 0.0
+    },
+    "compact_seconds": {
+      "median": 0.8200915730000005,
+      "min": 0.8200915730000005,
+      "max": 0.8200915730000005,
+      "stdev": 0.0
+    },
+    "training_seconds": {
+      "median": 3.596250016,
+      "min": 3.596250016,
+      "max": 3.596250016,
+      "stdev": 0.0,
+      "speedup_vs_cpu_seq": 1.0,
+      "speedup_vs_cuda_naive": 0.18433166188409966
+    },
+    "subprocess_wall_seconds": {
+      "median": 3.612500331000092,
+      "min": 3.612500331000092,
+      "max": 3.612500331000092,
+      "stdev": 0.0,
+      "speedup_vs_cpu_seq": 1.0,
+      "speedup_vs_cuda_naive": 0.20832040028947707
+    }
+  },
+  "cpu_mt_1": {
+    "histogram_seconds": {
+      "median": 2.2352805770000006,
+      "min": 2.2352805770000006,
+      "max": 2.2352805770000006,
+      "stdev": 0.0
+    },
+    "argmax_seconds": {
+      "median": 0.33520055000000015,
+      "min": 0.33520055000000015,
+      "max": 0.33520055000000015,
+      "stdev": 0.0
+    },
+    "compact_seconds": {
+      "median": 2.196657781999999,
+      "min": 2.196657781999999,
+      "max": 2.196657781999999,
+      "stdev": 0.0
+    },
+    "training_seconds": {
+      "median": 4.783519951,
+      "min": 4.783519951,
+      "max": 4.783519951,
+      "stdev": 0.0,
+      "speedup_vs_cpu_seq": 0.7517999408047207,
+      "speedup_vs_cuda_naive": 0.1385805324929019
+    },
+    "subprocess_wall_seconds": {
+      "median": 4.803344143000004,
+      "min": 4.803344143000004,
+      "max": 4.803344143000004,
+      "stdev": 0.0,
+      "speedup_vs_cpu_seq": 0.7520802639687292,
+      "speedup_vs_cuda_naive": 0.15667366163978125
+    }
+  },
+  "cpu_mt_2": {
+    "histogram_seconds": {
+      "median": 2.6489298800000007,
+      "min": 2.6489298800000007,
+      "max": 2.6489298800000007,
+      "stdev": 0.0
+    },
+    "argmax_seconds": {
+      "median": 0.42025041499999977,
+      "min": 0.42025041499999977,
+      "max": 0.42025041499999977,
+      "stdev": 0.0
+    },
+    "compact_seconds": {
+      "median": 1.8282582480000005,
+      "min": 1.8282582480000005,
+      "max": 1.8282582480000005,
+      "stdev": 0.0
+    },
+    "training_seconds": {
+      "median": 4.915402641,
+      "min": 4.915402641,
+      "max": 4.915402641,
+      "stdev": 0.0,
+      "speedup_vs_cpu_seq": 0.7316287756374666,
+      "speedup_vs_cuda_naive": 0.1348623480954833
+    },
+    "subprocess_wall_seconds": {
+      "median": 4.933585203999883,
+      "min": 4.933585203999883,
+      "max": 4.933585203999883,
+      "stdev": 0.0,
+      "speedup_vs_cpu_seq": 0.732226196898611,
+      "speedup_vs_cuda_naive": 0.1525376544403601
+    }
+  },
+  "cuda_naive": {
+    "histogram_seconds": {
+      "median": 0.08754296200000004,
+      "min": 0.08754296200000004,
+      "max": 0.08754296200000004,
+      "stdev": 0.0
+    },
+    "argmax_seconds": {
+      "median": 0.05147599900000003,
+      "min": 0.05147599900000003,
+      "max": 0.05147599900000003,
+      "stdev": 0.0
+    },
+    "compact_seconds": {
+      "median": 0.22875087199999988,
+      "min": 0.22875087199999988,
+      "max": 0.22875087199999988,
+      "stdev": 0.0
+    },
+    "training_seconds": {
+      "median": 0.662902742,
+      "min": 0.662902742,
+      "max": 0.662902742,
+      "stdev": 0.0,
+      "speedup_vs_cpu_seq": 5.425003983465194,
+      "speedup_vs_cuda_naive": 1.0
+    },
+    "subprocess_wall_seconds": {
+      "median": 0.7525575149998076,
+      "min": 0.7525575149998076,
+      "max": 0.7525575149998076,
+      "stdev": 0.0,
+      "speedup_vs_cpu_seq": 4.800297995829615,
+      "speedup_vs_cuda_naive": 1.0
+    }
+  },
+  "cuda_opt": {
+    "histogram_seconds": {
+      "median": 0.08403720600000006,
+      "min": 0.08403720600000006,
+      "max": 0.08403720600000006,
+      "stdev": 0.0
+    },
+    "argmax_seconds": {
+      "median": 0.030306224999999964,
+      "min": 0.030306224999999964,
+      "max": 0.030306224999999964,
+      "stdev": 0.0
+    },
+    "compact_seconds": {
+      "median": 0.179763862,
+      "min": 0.179763862,
+      "max": 0.179763862,
+      "stdev": 0.0
+    },
+    "training_seconds": {
+      "median": 0.583085065,
+      "min": 0.583085065,
+      "max": 0.583085065,
+      "stdev": 0.0,
+      "speedup_vs_cpu_seq": 6.167624986244503,
+      "speedup_vs_cuda_naive": 1.1368885635923465
+    },
+    "subprocess_wall_seconds": {
+      "median": 0.6859739980000086,
+      "min": 0.6859739980000086,
+      "max": 0.6859739980000086,
+      "stdev": 0.0,
+      "speedup_vs_cpu_seq": 5.266235078199053,
+      "speedup_vs_cuda_naive": 1.0970641995089123
+    }
+  }
+}
+Evidence: /content/DATA_F02_T04/artifacts/f02_t04_logs/smoke_real.json
+
+Exit code: 0

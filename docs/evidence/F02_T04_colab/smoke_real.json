@@ -1,0 +1,323 @@
+{
+  "schema_version": 1,
+  "runs": 1,
+  "warmup_per_configuration": 0,
+  "order_seed": 1337,
+  "order": [
+    [
+      "cpu_mt_1",
+      "cpu_seq",
+      "cuda_naive",
+      "cpu_mt_2",
+      "cuda_opt"
+    ]
+  ],
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "cpu": "Architecture:                            x86_64\nCPU op-mode(s):                          32-bit, 64-bit\nAddress sizes:                           46 bits physical, 48 bits virtual\nByte Order:                              Little Endian\nCPU(s):                                  2\nOn-line CPU(s) list:                     0,1\nVendor ID:                               GenuineIntel\nModel name:                              Intel(R) Xeon(R) CPU @ 2.00GHz\nCPU family:                              6\nModel:                                   85\nThread(s) per core:                      2\nCore(s) per socket:                      1\nSocket(s):                               1\nStepping:                                3\nBogoMIPS:                                4000.37\nFlags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology nonstop_tsc cpuid tsc_known_freq pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm abm 3dnowprefetch ssbd ibrs ibpb stibp fsgsbase tsc_adjust bmi1 hle avx2 smep bmi2 erms invpcid rtm mpx avx512f avx512dq rdseed adx smap clflushopt clwb avx512cd avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves arat md_clear arch_capabilities\nHypervisor vendor:                       KVM\nVirtualization type:                     full\nL1d cache:                               32 KiB (1 instance)\nL1i cache:                               32 KiB (1 instance)\nL2 cache:                                1 MiB (1 instance)\nL3 cache:                                38.5 MiB (1 instance)\nNUMA node(s):                            1\nNUMA node0 CPU(s):                       0,1\nVulnerability Gather data sampling:      Not affected\nVulnerability Indirect target selection: Vulnerable\nVulnerability Itlb multihit:             Not affected\nVulnerability L1tf:                      Mitigation; PTE Inversion\nVulnerability Mds:                       Vulnerable; SMT Host state unknown\nVulnerability Meltdown:                  Vulnerable\nVulnerability Mmio stale data:           Vulnerable\nVulnerability Reg file data sampling:    Not affected\nVulnerability Retbleed:                  Vulnerable\nVulnerability Spec rstack overflow:      Not affected\nVulnerability Spec store bypass:         Vulnerable\nVulnerability Spectre v1:                Vulnerable: __user pointer sanitization and usercopy barriers only; no swapgs barriers\nVulnerability Spectre v2:                Vulnerable; IBPB: disabled; STIBP: disabled; PBRSB-eIBRS: Not affected; BHI: Vulnerable\nVulnerability Srbds:                     Not affected\nVulnerability Tsa:                       Not affected\nVulnerability Tsx async abort:           Vulnerable\nVulnerability Vmscape:                   Not affected",
+  "logical_cpus": 2,
+  "python": "3.13.18",
+  "gpu": "Tesla T4, 580.82.07, 15360 MiB, 7.5",
+  "nvcc": "nvcc: NVIDIA (R) Cuda compiler driver\nCopyright (c) 2005-2025 NVIDIA Corporation\nBuilt on Wed_Aug_20_01:58:59_PM_PDT_2025\nCuda compilation tools, release 13.0, V13.0.88\nBuild cuda_13.0.r13.0/compiler.36424714_0",
+  "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+  "bundle_manifest_sha256": "cc04a27b844e17e203de9b1e1caca67aaf63d5cb0836d9a8155eae83f34fa169",
+  "source_sha256": {
+    "include/data/bpe_cuda_opt.hpp": "810ff2913e1cafb856110b3d5302a82b8a031d174026f2a633344bfb45fb04a8",
+    "src/tokenizer/bpe_cuda_opt.cu": "a0cf1a4ba8ee180a58ff97e02e6f350cf1c0b662d9aa7f79a9d3beaf67a35378",
+    "src/tokenizer/bpe_cuda_opt_cli.cpp": "dc6f93306fb574a4cadbe85b7fac65cc53d10c0fb40871ac7d7d6e91762b0036",
+    "tests/cuda/test_bpe_cuda_opt.cpp": "bd9156993d0a149e17b8159d2e535db8b22f1bfb397205415c6fd6fd24211939",
+    "scripts/benchmark_bpe_cuda_opt.py": "db5bc92c806280e478017071d9205abdd25b76dfde8e3d3d29e2d591f3ebac05",
+    "CMakeLists.txt": "b6aa902cf5ce2bb2ed7e717f693a26c8938cb51fb542aad9109f7b13d050d872",
+    "include/data/bpe_cuda.hpp": "cb0ac2252e5404d11d6a469a40ca226ab9ce3e1735fa8238c1d930913c5550e1",
+    "src/tokenizer/bpe_cuda.cu": "4a2a7dd43b022c86fdb89c975eae5af7e8e80e16f6ee7e0e08566142d98621a6",
+    "src/tokenizer/bpe_cuda_cli.cpp": "bedb2aa2a9e169d3638e13011374b078dcddd2bae2fab48c408c10d39815ea60",
+    "tests/cuda/test_bpe_cuda.cpp": "5341b434ef07f0eccbd8d2c754df88abc9bf5ed3f804f903d264397acde6253a",
+    "scripts/benchmark_bpe_cuda.py": "072869c426ae9583755fd94d4c55fb0b8485b23dd91ed649c7fbd2c51e0ed2fd",
+    "src/tokenizer/bpe.cpp": "3d99348c80cb892980617b729279815d5ea6e387915b5c85b4241827128e4377",
+    "src/tokenizer/bpe_mt.cpp": "15badcbe59373045d04d93121f068317c72f447046eacc3c8060e3ca3d907b6d"
+  },
+  "executable_sha256": {
+    "cpu_seq": "ead5395e5f8eac479a8dc8d9459937f32fbd05c7fa8013ca21dc5d05f027845d",
+    "cpu_mt_1": "bf1d1e7a38b0386d32b77ca2ea5b86fd4aea17016663f002f1ab288ee1b95b09",
+    "cpu_mt_2": "bf1d1e7a38b0386d32b77ca2ea5b86fd4aea17016663f002f1ab288ee1b95b09",
+    "cuda_naive": "10d1c7a39c0b53985ba9c4c62163b6ef64661c7098e63137c34fad7409482c35",
+    "cuda_opt": "16d184a3ed59d4087f2a364ac8c75c4eb0f7cf1c0eee0864d0bf085ea57e7557"
+  },
+  "input_train_sha256": "058b7d2727d05058bfb94b49ce9c82635dbe1eafc40f4ed9ce1d16fafc1da4c0",
+  "input_offsets_sha256": "d831ced0c3fa4144620c7ddc5f21f0fa0dd88a5414530ed2168e763886a2b21e",
+  "merge_sha256": "06fa2360b041dc44f703f641be76f52a8866b2dee01d29236e1ae97d08c04c10",
+  "correctness": "exact TSV bytes and counts on every run",
+  "timing_scope": "training includes trainer allocations/cleanup and GPU H2D/D2H, excludes reading corpus and saving model; GPU stage times synchronized host wall, histogram includes zeroing, argmax includes scalar copy, compact includes scan/scatter and scalar copy; subprocess wall includes I/O/startup",
+  "samples": {
+    "cpu_seq": [
+      {
+        "backend": "cpu_seq",
+        "documents": 64,
+        "vocab_size": 1024,
+        "merges": 768,
+        "input_tokens": 2575039,
+        "output_tokens": 872312,
+        "histogram_seconds": 2.4174321789999986,
+        "argmax_seconds": 0.3537916480000001,
+        "compact_seconds": 0.8200915730000005,
+        "training_seconds": 3.596250016,
+        "subprocess_wall_seconds": 3.612500331000092,
+        "merge_sha256": "06fa2360b041dc44f703f641be76f52a8866b2dee01d29236e1ae97d08c04c10"
+      }
+    ],
+    "cpu_mt_1": [
+      {
+        "backend": "cpu_mt",
+        "documents": 64,
+        "workers": 1,
+        "vocab_size": 1024,
+        "merges": 768,
+        "input_tokens": 2575039,
+        "output_tokens": 872312,
+        "histogram_seconds": 2.2352805770000006,
+        "argmax_seconds": 0.33520055000000015,
+        "compact_seconds": 2.196657781999999,
+        "training_seconds": 4.783519951,
+        "subprocess_wall_seconds": 4.803344143000004,
+        "merge_sha256": "06fa2360b041dc44f703f641be76f52a8866b2dee01d29236e1ae97d08c04c10"
+      }
+    ],
+    "cpu_mt_2": [
+      {
+        "backend": "cpu_mt",
+        "documents": 64,
+        "workers": 2,
+        "vocab_size": 1024,
+        "merges": 768,
+        "input_tokens": 2575039,
+        "output_tokens": 872312,
+        "histogram_seconds": 2.6489298800000007,
+        "argmax_seconds": 0.42025041499999977,
+        "compact_seconds": 1.8282582480000005,
+        "training_seconds": 4.915402641,
+        "subprocess_wall_seconds": 4.933585203999883,
+        "merge_sha256": "06fa2360b041dc44f703f641be76f52a8866b2dee01d29236e1ae97d08c04c10"
+      }
+    ],
+    "cuda_naive": [
+      {
+        "backend": "cuda_naive",
+        "documents": 64,
+        "vocab_size": 1024,
+        "merges": 768,
+        "input_tokens": 2575039,
+        "output_tokens": 872312,
+        "histogram_seconds": 0.08754296200000004,
+        "argmax_seconds": 0.05147599900000003,
+        "compact_seconds": 0.22875087199999988,
+        "training_seconds": 0.662902742,
+        "subprocess_wall_seconds": 0.7525575149998076,
+        "merge_sha256": "06fa2360b041dc44f703f641be76f52a8866b2dee01d29236e1ae97d08c04c10"
+      }
+    ],
+    "cuda_opt": [
+      {
+        "backend": "cuda_opt",
+        "documents": 64,
+        "vocab_size": 1024,
+        "merges": 768,
+        "input_tokens": 2575039,
+        "output_tokens": 872312,
+        "histogram_seconds": 0.08403720600000006,
+        "argmax_seconds": 0.030306224999999964,
+        "compact_seconds": 0.179763862,
+        "training_seconds": 0.583085065,
+        "subprocess_wall_seconds": 0.6859739980000086,
+        "merge_sha256": "06fa2360b041dc44f703f641be76f52a8866b2dee01d29236e1ae97d08c04c10"
+      }
+    ]
+  },
+  "warmups": {
+    "cpu_seq": [],
+    "cpu_mt_1": [],
+    "cpu_mt_2": [],
+    "cuda_naive": [],
+    "cuda_opt": []
+  },
+  "statistics": {
+    "cpu_seq": {
+      "histogram_seconds": {
+        "median": 2.4174321789999986,
+        "min": 2.4174321789999986,
+        "max": 2.4174321789999986,
+        "stdev": 0.0
+      },
+      "argmax_seconds": {
+        "median": 0.3537916480000001,
+        "min": 0.3537916480000001,
+        "max": 0.3537916480000001,
+        "stdev": 0.0
+      },
+      "compact_seconds": {
+        "median": 0.8200915730000005,
+        "min": 0.8200915730000005,
+        "max": 0.8200915730000005,
+        "stdev": 0.0
+      },
+      "training_seconds": {
+        "median": 3.596250016,
+        "min": 3.596250016,
+        "max": 3.596250016,
+        "stdev": 0.0,
+        "speedup_vs_cpu_seq": 1.0,
+        "speedup_vs_cuda_naive": 0.18433166188409966
+      },
+      "subprocess_wall_seconds": {
+        "median": 3.612500331000092,
+        "min": 3.612500331000092,
+        "max": 3.612500331000092,
+        "stdev": 0.0,
+        "speedup_vs_cpu_seq": 1.0,
+        "speedup_vs_cuda_naive": 0.20832040028947707
+      }
+    },
+    "cpu_mt_1": {
+      "histogram_seconds": {
+        "median": 2.2352805770000006,
+        "min": 2.2352805770000006,
+        "max": 2.2352805770000006,
+        "stdev": 0.0
+      },
+      "argmax_seconds": {
+        "median": 0.33520055000000015,
+        "min": 0.33520055000000015,
+        "max": 0.33520055000000015,
+        "stdev": 0.0
+      },
+      "compact_seconds": {
+        "median": 2.196657781999999,
+        "min": 2.196657781999999,
+        "max": 2.196657781999999,
+        "stdev": 0.0
+      },
+      "training_seconds": {
+        "median": 4.783519951,
+        "min": 4.783519951,
+        "max": 4.783519951,
+        "stdev": 0.0,
+        "speedup_vs_cpu_seq": 0.7517999408047207,
+        "speedup_vs_cuda_naive": 0.1385805324929019
+      },
+      "subprocess_wall_seconds": {
+        "median": 4.803344143000004,
+        "min": 4.803344143000004,
+        "max": 4.803344143000004,
+        "stdev": 0.0,
+        "speedup_vs_cpu_seq": 0.7520802639687292,
+        "speedup_vs_cuda_naive": 0.15667366163978125
+      }
+    },
+    "cpu_mt_2": {
+      "histogram_seconds": {
+        "median": 2.6489298800000007,
+        "min": 2.6489298800000007,
+        "max": 2.6489298800000007,
+        "stdev": 0.0
+      },
+      "argmax_seconds": {
+        "median": 0.42025041499999977,
+        "min": 0.42025041499999977,
+        "max": 0.42025041499999977,
+        "stdev": 0.0
+      },
+      "compact_seconds": {
+        "median": 1.8282582480000005,
+        "min": 1.8282582480000005,
+        "max": 1.8282582480000005,
+        "stdev": 0.0
+      },
+      "training_seconds": {
+        "median": 4.915402641,
+        "min": 4.915402641,
+        "max": 4.915402641,
+        "stdev": 0.0,
+        "speedup_vs_cpu_seq": 0.7316287756374666,
+        "speedup_vs_cuda_naive": 0.1348623480954833
+      },
+      "subprocess_wall_seconds": {
+        "median": 4.933585203999883,
+        "min": 4.933585203999883,
+        "max": 4.933585203999883,
+        "stdev": 0.0,
+        "speedup_vs_cpu_seq": 0.732226196898611,
+        "speedup_vs_cuda_naive": 0.1525376544403601
+      }
+    },
+    "cuda_naive": {
+      "histogram_seconds": {
+        "median": 0.08754296200000004,
+        "min": 0.08754296200000004,
+        "max": 0.08754296200000004,
+        "stdev": 0.0
+      },
+      "argmax_seconds": {
+        "median": 0.05147599900000003,
+        "min": 0.05147599900000003,
+        "max": 0.05147599900000003,
+        "stdev": 0.0
+      },
+      "compact_seconds": {
+        "median": 0.22875087199999988,
+        "min": 0.22875087199999988,
+        "max": 0.22875087199999988,
+        "stdev": 0.0
+      },
+      "training_seconds": {
+        "median": 0.662902742,
+        "min": 0.662902742,
+        "max": 0.662902742,
+        "stdev": 0.0,
+        "speedup_vs_cpu_seq": 5.425003983465194,
+        "speedup_vs_cuda_naive": 1.0
+      },
+      "subprocess_wall_seconds": {
+        "median": 0.7525575149998076,
+        "min": 0.7525575149998076,
+        "max": 0.7525575149998076,
+        "stdev": 0.0,
+        "speedup_vs_cpu_seq": 4.800297995829615,
+        "speedup_vs_cuda_naive": 1.0
+      }
+    },
+    "cuda_opt": {
+      "histogram_seconds": {
+        "median": 0.08403720600000006,
+        "min": 0.08403720600000006,
+        "max": 0.08403720600000006,
+        "stdev": 0.0
+      },
+      "argmax_seconds": {
+        "median": 0.030306224999999964,
+        "min": 0.030306224999999964,
+        "max": 0.030306224999999964,
+        "stdev": 0.0
+      },
+      "compact_seconds": {
+        "median": 0.179763862,
+        "min": 0.179763862,
+        "max": 0.179763862,
+        "stdev": 0.0
+      },
+      "training_seconds": {
+        "median": 0.583085065,
+        "min": 0.583085065,
+        "max": 0.583085065,
+        "stdev": 0.0,
+        "speedup_vs_cpu_seq": 6.167624986244503,
+        "speedup_vs_cuda_naive": 1.1368885635923465
+      },
+      "subprocess_wall_seconds": {
+        "median": 0.6859739980000086,
+        "min": 0.6859739980000086,
+        "max": 0.6859739980000086,
+        "stdev": 0.0,
+        "speedup_vs_cpu_seq": 5.266235078199053,
+        "speedup_vs_cuda_naive": 1.0970641995089123
+      }
+    }
+  }
+}
