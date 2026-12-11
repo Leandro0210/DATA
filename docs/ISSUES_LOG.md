@@ -19,3 +19,6 @@
 - I008 — 2026-12-11. Multiproceso más lento y variable en el corpus de 85 documentos; mediana total 0.6696 s (1), 1.5553 s (2), 0.9419 s (4). Hipótesis: coste spawn, serialización y granularidad, sin aislamiento causal. Decisión: un proceso para este corpus; conservar implementación y mediciones.
 
 - I009 — 2026-12-11. CTest BPE Windows exit 0xc0000139; compilación correcta. `where.exe` mostró DLL de Git Bash antes de las de MinGW GCC 14.2.0. Anteponer `/c/mingw64/bin` a PATH resolvió test directo (exit 0), CTest 4/4 y entrenamiento real. No se identificó DLL/símbolo exacto. Mitigación reproducible mediante `source scripts/use_mingw.sh` (helper pendiente de validación Windows). No copiar DLL al repo.
+
+- I009 — Helper `source scripts/use_mingw.sh` validado en Windows: CTest 4/4 (0.24 s) antes del PR #5 y CTest 5/5 en F02-T02.
+- I010 — 2026-12-11. BPE MT denso escala negativamente: MT-16 18.5369 s vs MT-1 2.0554 s. Histograma incluye reducción; hipótesis de tráfico de memoria y barreras, no aislada. Conservar baseline y resultados, no cambiar código medido. TSAN y optimización adicional pendientes; priorizar GPU requerida.
