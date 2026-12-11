@@ -1,0 +1,21 @@
+$ cmake -S . -B build_cuda -DCMAKE_BUILD_TYPE=Release -DUSE_CUDA=ON -DREQUIRE_COURSE_REFERENCE=ON -DCMAKE_CUDA_ARCHITECTURES=75
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- The CUDA compiler identification is NVIDIA 13.0.88 with host compiler GNU 13.3.0
+-- Detecting CUDA compiler ABI info
+-- Detecting CUDA compiler ABI info - done
+-- Check for working CUDA compiler: /usr/local/cuda/bin/nvcc - skipped
+-- Detecting CUDA compile features
+-- Detecting CUDA compile features - done
+-- Configuring done (4.4s)
+-- Generating done (0.1s)
+-- Build files have been written to: /content/DATA_F02_T03/build_cuda
+
+Exit code: 0

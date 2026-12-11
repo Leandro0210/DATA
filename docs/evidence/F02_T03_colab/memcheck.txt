@@ -1,0 +1,9 @@
+$ compute-sanitizer --tool memcheck --error-exitcode 1 ./build_cuda/test_bpe_cuda
+========= COMPUTE-SANITIZER
+PASS: ties, overlap, boundaries, empty documents, exhaustion
+PASS: equal runs, multi-level scan, partial blocks
+PASS: UTF-8 and randomized unequal lengths
+PASS: invalid inputs
+========= ERROR SUMMARY: 0 errors
+
+Exit code: 0

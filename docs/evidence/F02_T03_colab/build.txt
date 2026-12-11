@@ -1,0 +1,45 @@
+$ cmake --build build_cuda --parallel 2
+[  3%] Building CXX object CMakeFiles/data_core.dir/src/core/config.cpp.o
+[  7%] Building CXX object CMakeFiles/test_compat.dir/tests/cuda/test_compat.cpp.o
+[ 10%] Linking CXX static library libdata_core.a
+[ 10%] Built target data_core
+[ 14%] Building CUDA object CMakeFiles/test_cuda.dir/tests/cuda/test_cuda.cu.o
+[ 17%] Linking CXX executable test_compat
+[ 17%] Built target test_compat
+[ 21%] Building CXX object CMakeFiles/data_bpe.dir/src/tokenizer/bpe.cpp.o
+[ 25%] Linking CXX static library libdata_bpe.a
+[ 25%] Built target data_bpe
+[ 28%] Building CXX object CMakeFiles/data_info.dir/src/core/main.cpp.o
+[ 32%] Linking CXX executable data_info
+[ 32%] Built target data_info
+[ 35%] Building CXX object CMakeFiles/test_config.dir/tests/unit/test_config.cpp.o
+[ 39%] Linking CXX executable test_config
+[ 39%] Built target test_config
+[ 42%] Building CXX object CMakeFiles/data_bpe_cli.dir/src/tokenizer/bpe_cli.cpp.o
+[ 46%] Linking CXX executable data_bpe_cli
+[ 46%] Built target data_bpe_cli
+[ 50%] Building CXX object CMakeFiles/test_bpe.dir/tests/unit/test_bpe.cpp.o
+[ 53%] Linking CUDA executable test_cuda
+[ 53%] Built target test_cuda
+[ 57%] Building CXX object CMakeFiles/data_bpe_mt.dir/src/tokenizer/bpe_mt.cpp.o
+[ 60%] Linking CXX executable test_bpe
+[ 60%] Built target test_bpe
+[ 64%] Building CUDA object CMakeFiles/data_bpe_cuda.dir/src/tokenizer/bpe_cuda.cu.o
+[ 67%] Linking CXX static library libdata_bpe_mt.a
+[ 67%] Built target data_bpe_mt
+[ 71%] Building CXX object CMakeFiles/data_bpe_mt_cli.dir/src/tokenizer/bpe_mt_cli.cpp.o
+[ 75%] Linking CXX executable data_bpe_mt_cli
+[ 75%] Built target data_bpe_mt_cli
+[ 78%] Building CXX object CMakeFiles/test_bpe_mt.dir/tests/unit/test_bpe_mt.cpp.o
+[ 82%] Linking CXX static library libdata_bpe_cuda.a
+[ 82%] Built target data_bpe_cuda
+[ 85%] Building CXX object CMakeFiles/data_bpe_cuda_cli.dir/src/tokenizer/bpe_cuda_cli.cpp.o
+[ 89%] Linking CXX executable test_bpe_mt
+[ 89%] Built target test_bpe_mt
+[ 92%] Building CXX object CMakeFiles/test_bpe_cuda.dir/tests/cuda/test_bpe_cuda.cpp.o
+[ 96%] Linking CXX executable data_bpe_cuda_cli
+[ 96%] Built target data_bpe_cuda_cli
+[100%] Linking CXX executable test_bpe_cuda
+[100%] Built target test_bpe_cuda
+
+Exit code: 0

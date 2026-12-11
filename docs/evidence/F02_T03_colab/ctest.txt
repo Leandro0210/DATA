@@ -1,0 +1,93 @@
+$ ctest --test-dir build_cuda --output-on-failure -V
+Internal ctest changing into directory: /content/DATA_F02_T03/build_cuda
+UpdateCTestConfiguration  from :/content/DATA_F02_T03/build_cuda/DartConfiguration.tcl
+Parse Config file:/content/DATA_F02_T03/build_cuda/DartConfiguration.tcl
+UpdateCTestConfiguration  from :/content/DATA_F02_T03/build_cuda/DartConfiguration.tcl
+Parse Config file:/content/DATA_F02_T03/build_cuda/DartConfiguration.tcl
+Test project /content/DATA_F02_T03/build_cuda
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 1
+    Start 1: foundation.config
+
+1: Test command: /content/DATA_F02_T03/build_cuda/test_config
+1: Working Directory: /content/DATA_F02_T03/build_cuda
+1: Test timeout computed to be: 1500
+1: PASS: configuration and theoretical KV size
+1/7 Test #1: foundation.config ................   Passed    0.00 sec
+test 2
+    Start 2: foundation.cli
+
+2: Test command: /content/DATA_F02_T03/build_cuda/data_info
+2: Working Directory: /content/DATA_F02_T03/build_cuda
+2: Test timeout computed to be: 1500
+2: DATA 0.1.0 | foundation only
+2: vocab=1024 d_model=256 layers=6 heads=4 head_dim=64 context=256 conv_width=4 window=0
+2: theoretical KV bytes (batch=1): 3145728
+2/7 Test #2: foundation.cli ...................   Passed    0.00 sec
+test 3
+    Start 3: foundation.cuda_emulation
+
+3: Test command: /content/DATA_F02_T03/build_cuda/test_compat
+3: Working Directory: /content/DATA_F02_T03/build_cuda
+3: Test timeout computed to be: 1500
+3: PASS: CPU emulation (threads) (37 elements, partial block)
+3/7 Test #3: foundation.cuda_emulation ........   Passed    0.00 sec
+test 4
+    Start 4: foundation.cuda_real
+
+4: Test command: /content/DATA_F02_T03/build_cuda/test_cuda
+4: Working Directory: /content/DATA_F02_T03/build_cuda
+4: Test timeout computed to be: 1500
+4: PASS: GPU (nvcc) (37 elements, partial block)
+4/7 Test #4: foundation.cuda_real .............   Passed    0.43 sec
+test 5
+    Start 5: bpe.cpu_sequential
+
+5: Test command: /content/DATA_F02_T03/build_cuda/test_bpe
+5: Working Directory: /content/DATA_F02_T03/build_cuda
+5: Test timeout computed to be: 1500
+5: PASS: lexicographic argmax tie
+5: PASS: overlapping counts, non-overlapping merge
+5: PASS: no cross-document pairs
+5: PASS: UTF-8, NUL, all 256 bytes, empty prompt
+5: PASS: deterministic training
+5: PASS: invalid arguments and invalid models
+5: PASS: model persistence
+5: PASS: binary offsets and invalid range rejection
+5/7 Test #5: bpe.cpu_sequential ...............   Passed    0.03 sec
+test 6
+    Start 6: bpe.cpu_multithreaded
+
+6: Test command: /content/DATA_F02_T03/build_cuda/test_bpe_mt
+6: Working Directory: /content/DATA_F02_T03/build_cuda
+6: Test timeout computed to be: 1500
+6: PASS: ties, overlap, document boundaries, binary UTF-8, idle workers: 1 workers
+6: PASS: ties, overlap, document boundaries, binary UTF-8, idle workers: 2 workers
+6: PASS: ties, overlap, document boundaries, binary UTF-8, idle workers: 4 workers
+6: PASS: ties, overlap, document boundaries, binary UTF-8, idle workers: 8 workers
+6: PASS: ties, overlap, document boundaries, binary UTF-8, idle workers: 16 workers
+6: PASS: deterministic randomized unequal document sizes
+6: PASS: invalid inputs and worker count
+6/7 Test #6: bpe.cpu_multithreaded ............   Passed    0.69 sec
+test 7
+    Start 7: bpe.cuda_naive
+
+7: Test command: /content/DATA_F02_T03/build_cuda/test_bpe_cuda
+7: Working Directory: /content/DATA_F02_T03/build_cuda
+7: Test timeout computed to be: 1500
+7: PASS: ties, overlap, boundaries, empty documents, exhaustion
+7: PASS: equal runs, multi-level scan, partial blocks
+7: PASS: UTF-8 and randomized unequal lengths
+7: PASS: invalid inputs
+7/7 Test #7: bpe.cuda_naive ...................   Passed    0.42 sec
+
+100% tests passed, 0 tests failed out of 7
+
+Total Test time (real) =   1.57 sec
+
+Exit code: 0

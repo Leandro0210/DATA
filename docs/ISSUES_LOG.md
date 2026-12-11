@@ -22,3 +22,7 @@
 
 - I009 — Helper `source scripts/use_mingw.sh` validado en Windows: CTest 4/4 (0.24 s) antes del PR #5 y CTest 5/5 en F02-T02.
 - I010 — 2026-12-11. BPE MT denso escala negativamente: MT-16 18.5369 s vs MT-1 2.0554 s. Histograma incluye reducción; hipótesis de tráfico de memoria y barreras, no aislada. Conservar baseline y resultados, no cambiar código medido. TSAN y optimización adicional pendientes; priorizar GPU requerida.
+
+- I002 — F02-T03 compilación CUDA 13.0.88 real en Colab y CTest 7/7 confirmados; memcheck/racecheck 0 en tests BPE.
+- I011 — Compute Sanitizer command not found en Git Bash Windows; no CUDA local. Resuelto para este hito mediante Colab (ambos exit 0), no instalar innecesariamente en Windows.
+- I012 — F02-T03 GPU tiempo total supera suma de fases instrumentadas; arranque/contexto, asignaciones y transferencias son hipótesis, no aisladas. Registrar y medir por separado en optimización.

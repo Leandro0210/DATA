@@ -1,0 +1,186 @@
+$ python scripts/benchmark_bpe_cuda.py --runs 10 --warmup 1
+1/11 cpu_mt_1: 4.098956 s | exact merges PASS
+1/11 cpu_seq: 3.661961 s | exact merges PASS
+1/11 cuda_naive: 0.649980 s | exact merges PASS
+1/11 cpu_mt_2: 5.285607 s | exact merges PASS
+2/11 cpu_seq: 3.556469 s | exact merges PASS
+2/11 cuda_naive: 0.647580 s | exact merges PASS
+2/11 cpu_mt_1: 4.327993 s | exact merges PASS
+2/11 cpu_mt_2: 5.015071 s | exact merges PASS
+3/11 cuda_naive: 0.666392 s | exact merges PASS
+3/11 cpu_seq: 3.553539 s | exact merges PASS
+3/11 cpu_mt_1: 4.636510 s | exact merges PASS
+3/11 cpu_mt_2: 4.796721 s | exact merges PASS
+4/11 cuda_naive: 0.634707 s | exact merges PASS
+4/11 cpu_mt_1: 3.985211 s | exact merges PASS
+4/11 cpu_seq: 4.722344 s | exact merges PASS
+4/11 cpu_mt_2: 4.386947 s | exact merges PASS
+5/11 cpu_mt_2: 4.482309 s | exact merges PASS
+5/11 cpu_mt_1: 5.122735 s | exact merges PASS
+5/11 cpu_seq: 3.619080 s | exact merges PASS
+5/11 cuda_naive: 0.674312 s | exact merges PASS
+6/11 cpu_seq: 3.590685 s | exact merges PASS
+6/11 cpu_mt_2: 5.374611 s | exact merges PASS
+6/11 cpu_mt_1: 4.084633 s | exact merges PASS
+6/11 cuda_naive: 0.650367 s | exact merges PASS
+7/11 cpu_mt_2: 4.709879 s | exact merges PASS
+7/11 cuda_naive: 0.618716 s | exact merges PASS
+7/11 cpu_mt_1: 4.286280 s | exact merges PASS
+7/11 cpu_seq: 3.578443 s | exact merges PASS
+8/11 cpu_mt_1: 4.596134 s | exact merges PASS
+8/11 cpu_mt_2: 4.806339 s | exact merges PASS
+8/11 cpu_seq: 3.622497 s | exact merges PASS
+8/11 cuda_naive: 0.706576 s | exact merges PASS
+9/11 cpu_seq: 4.405094 s | exact merges PASS
+9/11 cpu_mt_1: 4.194921 s | exact merges PASS
+9/11 cuda_naive: 0.706638 s | exact merges PASS
+9/11 cpu_mt_2: 4.432208 s | exact merges PASS
+10/11 cpu_mt_1: 5.039299 s | exact merges PASS
+10/11 cuda_naive: 0.635007 s | exact merges PASS
+10/11 cpu_seq: 3.607891 s | exact merges PASS
+10/11 cpu_mt_2: 4.474810 s | exact merges PASS
+11/11 cpu_mt_2: 5.399882 s | exact merges PASS
+11/11 cpu_mt_1: 3.973885 s | exact merges PASS
+11/11 cuda_naive: 0.636006 s | exact merges PASS
+11/11 cpu_seq: 3.892575 s | exact merges PASS
+{
+  "cpu_seq": {
+    "histogram_seconds": {
+      "median": 2.4118741004999995,
+      "min": 2.375771057000001,
+      "max": 3.1441186860000028,
+      "stdev": 0.2681085167161221
+    },
+    "argmax_seconds": {
+      "median": 0.3636684315,
+      "min": 0.35251663099999986,
+      "max": 0.45366219100000027,
+      "stdev": 0.038415841938675525
+    },
+    "compact_seconds": {
+      "median": 0.8338463144999999,
+      "min": 0.8185743479999992,
+      "max": 1.119394512000001,
+      "stdev": 0.10761730854561821
+    },
+    "training_seconds": {
+      "median": 3.6134851215,
+      "min": 3.553538731,
+      "max": 4.722344112,
+      "stdev": 0.4132950276494243,
+      "speedup_vs_cpu_seq": 1.0
+    },
+    "subprocess_wall_seconds": {
+      "median": 3.6294181945000332,
+      "min": 3.5693554850000737,
+      "max": 4.738006980000023,
+      "stdev": 0.41343161271950096,
+      "speedup_vs_cpu_seq": 1.0
+    }
+  },
+  "cpu_mt_1": {
+    "histogram_seconds": {
+      "median": 2.135751617,
+      "min": 1.9968360109999985,
+      "max": 2.4904191440000014,
+      "stdev": 0.17262762248307922
+    },
+    "argmax_seconds": {
+      "median": 0.3507035894999999,
+      "min": 0.31929808000000004,
+      "max": 0.43531503699999957,
+      "stdev": 0.048325213891718385
+    },
+    "compact_seconds": {
+      "median": 1.8506941155000014,
+      "min": 1.6374642670000015,
+      "max": 2.2227894950000002,
+      "stdev": 0.21469505341994805
+    },
+    "training_seconds": {
+      "median": 4.3071365870000005,
+      "min": 3.97388503,
+      "max": 5.122734544,
+      "stdev": 0.4126578156616101,
+      "speedup_vs_cpu_seq": 0.8389529908121299
+    },
+    "subprocess_wall_seconds": {
+      "median": 4.326126965999947,
+      "min": 3.989421472999993,
+      "max": 5.139157624000063,
+      "stdev": 0.4123348655232573,
+      "speedup_vs_cpu_seq": 0.8389532306898266
+    }
+  },
+  "cpu_mt_2": {
+    "histogram_seconds": {
+      "median": 2.513349755,
+      "min": 2.4341003379999964,
+      "max": 2.745103106000001,
+      "stdev": 0.10458284682196677
+    },
+    "argmax_seconds": {
+      "median": 0.33937042249999977,
+      "min": 0.32724603399999996,
+      "max": 0.40326310000000015,
+      "stdev": 0.03000011288573755
+    },
+    "compact_seconds": {
+      "median": 1.8214889229999998,
+      "min": 1.6077624019999985,
+      "max": 2.286331228999997,
+      "stdev": 0.26830752505242034
+    },
+    "training_seconds": {
+      "median": 4.7532999095,
+      "min": 4.386946962,
+      "max": 5.399882249,
+      "stdev": 0.373505137410294,
+      "speedup_vs_cpu_seq": 0.7602055814483843
+    },
+    "subprocess_wall_seconds": {
+      "median": 4.772354281499929,
+      "min": 4.403269851000005,
+      "max": 5.416194640999947,
+      "stdev": 0.3735344643461437,
+      "speedup_vs_cpu_seq": 0.7605089606548078
+    }
+  },
+  "cuda_naive": {
+    "histogram_seconds": {
+      "median": 0.0815837305,
+      "min": 0.07771518500000002,
+      "max": 0.10024454299999994,
+      "stdev": 0.00844632785122198
+    },
+    "argmax_seconds": {
+      "median": 0.04931491950000001,
+      "min": 0.04588291400000001,
+      "max": 0.05791603899999998,
+      "stdev": 0.0045357563095070755
+    },
+    "compact_seconds": {
+      "median": 0.21612370250000001,
+      "min": 0.2107823019999997,
+      "max": 0.24762688499999985,
+      "stdev": 0.014044074081129208
+    },
+    "training_seconds": {
+      "median": 0.6489735955,
+      "min": 0.618716214,
+      "max": 0.706637501,
+      "stdev": 0.030414627260189328,
+      "speedup_vs_cpu_seq": 5.568000218431075
+    },
+    "subprocess_wall_seconds": {
+      "median": 0.7422414115000038,
+      "min": 0.7234591420000243,
+      "max": 0.8007301359999701,
+      "stdev": 0.028946407329559498,
+      "speedup_vs_cpu_seq": 4.889808272978602
+    }
+  }
+}
+Evidence: /content/DATA_F02_T03/docs/evidence/F02_T03_colab_benchmark.json
+
+Exit code: 0
