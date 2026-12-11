@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "stage": "validated document split; tokenization pending",
+  "seed": 1337,
+  "trials": 4096,
+  "selected_trial": 3429,
+  "target_document_ratios": {
+    "train": 90,
+    "val": 5,
+    "test": 5
+  },
+  "minimum_bytes": 2000000,
+  "algorithm": "sha256 rank by seed:trial:page_id; minimize absolute byte-ratio deviation, then maximize held-out theme diversity; all themes in train",
+  "input_clean_manifest_sha256": "b0b01a01663b256ecd443de9bb07202c2607a327141b2eae4a85576b8807df6c",
+  "input_clean_articles_sha256": "0cafe564cc2ecb7b109f2682cbcd3383f197c706c6856092fdec079ae965c7a3",
+  "input_raw_manifest_sha256": "b72b91509dba2530cb99d281c2d66bca1b7acbd74ddbc1b5c9debd674a01f921",
+  "policy_sha256": "53fd4ad890638e30639f8c2c3589f0894524cd01eada12bfb534ca07b4b61a86",
+  "documents": 71,
+  "text_bytes": 2861180,
+  "splits": {
+    "train": {
+      "documents": 64,
+      "text_bytes": 2575039,
+      "file_bytes": 2575165,
+      "theme_counts": {
+        "fundamentos": 8,
+        "competiciones": 8,
+        "jugadores": 11,
+        "clubes": 8,
+        "selecciones": 7,
+        "bolivia": 6,
+        "entrenadores": 8,
+        "tactica": 8
+      },
+      "page_ids": [
+        5714,
+        8915,
+        9496,
+        10627,
+        18648,
+        27443,
+        42578,
+        45477,
+        47925,
+        48475,
+        48495,
+        52935,
+        73714,
+        88326,
+        104322,
+        115847,
+        145674,
+        153437,
+        179875,
+        179963,
+        181726,
+        181741,
+        185205,
+        210682,
+        242923,
+        252620,
+        255997,
+        261433,
+        266877,
+        268636,
+        302296,
+        346223,
+        386572,
+        408479,
+        437858,
+        454190,
+        476681,
+        526232,
+        606702,
+        669230,
+        674732,
+        816759,
+        871004,
+        890599,
+        902469,
+        1181426,
+        1194445,
+        1309723,
+        1365736,
+        1382971,
+        1441841,
+        2361215,
+        2773606,
+        3232460,
+        3767916,
+        3835380,
+        4449701,
+        6987104,
+        7315043,
+        7461943,
+        8436476,
+        10249112,
+        10982029,
+        11536090
+      ],
+      "document_percent": 90.14084507042253,
+      "text_percent": 89.99919613586003
+    },
+    "val": {
+      "documents": 4,
+      "text_bytes": 139562,
+      "file_bytes": 139568,
+      "theme_counts": {
+        "entrenadores": 1,
+        "bolivia": 1,
+        "competiciones": 1,
+        "tactica": 1
+      },
+      "page_ids": [
+        59117,
+        301088,
+        550125,
+        4962750
+      ],
+      "document_percent": 5.633802816901408,
+      "text_percent": 4.877777700109745
+    },
+    "test": {
+      "documents": 3,
+      "text_bytes": 146579,
+      "file_bytes": 146583,
+      "theme_counts": {
+        "clubes": 2,
+        "bolivia": 1
+      },
+      "page_ids": [
+        17315,
+        109222,
+        247606
+      ],
+      "document_percent": 4.225352112676056,
+      "text_percent": 5.123026164030225
+    }
+  },
+  "leakage_checks": {
+    "cross_split_pairs_checked": 460,
+    "max_cross_split_jaccard": 0.11179154658981748,
+    "most_similar_page_ids": [
+      386572,
+      4962750
+    ],
+    "max_cross_split_containment": 0.41396176078257,
+    "exact_duplicates": 0,
+    "near_duplicates_above_or_equal_threshold": 0,
+    "jaccard_threshold": 0.85,
+    "shingle_words": 5
+  },
+  "files": {
+    "train.txt": "058b7d2727d05058bfb94b49ce9c82635dbe1eafc40f4ed9ce1d16fafc1da4c0",
+    "train.offsets.tsv": "d831ced0c3fa4144620c7ddc5f21f0fa0dd88a5414530ed2168e763886a2b21e",
+    "train.jsonl": "c690d8f3bcf288e9d2c7e0ac3a187c238ef8f5f1eb8b80ebfa4dcf222dd9f099",
+    "val.txt": "1b929289fa668f243209ce33d0a8f42f314f8170b1968efeac00f1cd3d916f9a",
+    "val.offsets.tsv": "6ae8e6f92b83c5b2c34ab186b5109856012ab21f91c2578ee359aac86dd0c0ec",
+    "val.jsonl": "fbe013bcebc791f56bde2eff5b36b0c3ff30a8ce18113bc836a4720c2ecddc3c",
+    "test.txt": "a557eb0634977f06079329e5c7fd55fa7a4b48c2cc93bdbd9f4de4e41a23c97d",
+    "test.offsets.tsv": "3802191e4570a05a65fe6ab3ba46f93693d01dda744cc35e858ee720d154b823",
+    "test.jsonl": "f5cff26d8c56ec113304a0d4277d54d0b1ecf1ce9accb6b3ca2ded9ab2e7d8b8",
+    "ATTRIBUTION.txt": "7056ffe0556bdb4df984f23fb5e0224527b456e5b68ebda71dd7ad9ae9e5d3ae",
+    "document_index.jsonl": "94a4347a8d9fda31903cfc690238f59f04db2ed9bece445bdd20203442051661"
+  },
+  "boundary_policy": "UTF-8 byte ranges in offsets.tsv; separator LF LF not part of any document; BPE learns train ranges only, no cross-document merges",
+  "limitations": [
+    "Checks document identity, exact hashes and whole-document shingle Jaccard; not proof of absence of shared passages or factual errors.",
+    "Few held-out articles; metrics may be sensitive to topic and length."
+  ]
+}
