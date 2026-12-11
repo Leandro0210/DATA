@@ -1,0 +1,32 @@
+{
+  "expected_source_sha256_lf": {
+    "CMakeLists.txt": "17e6116c027f87775c40b2dde6b46209be0909cc4fb2f7140773f8b29490eaa0",
+    "include/data/bpe_cuda.hpp": "cb0ac2252e5404d11d6a469a40ca226ab9ce3e1735fa8238c1d930913c5550e1",
+    "scripts/benchmark_bpe_cuda.py": "072869c426ae9583755fd94d4c55fb0b8485b23dd91ed649c7fbd2c51e0ed2fd",
+    "src/tokenizer/bpe.cpp": "3d99348c80cb892980617b729279815d5ea6e387915b5c85b4241827128e4377",
+    "src/tokenizer/bpe_cuda.cu": "4a2a7dd43b022c86fdb89c975eae5af7e8e80e16f6ee7e0e08566142d98621a6",
+    "src/tokenizer/bpe_cuda_cli.cpp": "bedb2aa2a9e169d3638e13011374b078dcddd2bae2fab48c408c10d39815ea60",
+    "src/tokenizer/bpe_mt.cpp": "15badcbe59373045d04d93121f068317c72f447046eacc3c8060e3ca3d907b6d",
+    "tests/cuda/test_bpe_cuda.cpp": "5341b434ef07f0eccbd8d2c754df88abc9bf5ed3f804f903d264397acde6253a"
+  },
+  "original_evidence_sha256": {
+    "docs/evidence/F02_T03_colab/COLAB_BUNDLE_MANIFEST.json": "ad7c88acde9e5e185f34ef635843fa53f158447a3b886715fafd0873f0284ff9",
+    "docs/evidence/F02_T03_colab/benchmark.txt": "ab30e0c3fb76c0322d14f3f9803d9340fa65b3e2924c222a053c0a34da1a414b",
+    "docs/evidence/F02_T03_colab/build.txt": "44816c225e52bf89e2af4a2f99ec9fb835a502fd9523b6dbabd93b9aced063c6",
+    "docs/evidence/F02_T03_colab/configure.txt": "90f59519c952c95de3029aba60f0b4ac7d18d908f5b7b1ef05e8485575a9b72c",
+    "docs/evidence/F02_T03_colab/cpu.txt": "b6c18c9785c2c457da49e397142d280b9c21e2230ff60779eeaf5ae10c55b544",
+    "docs/evidence/F02_T03_colab/ctest.txt": "e65dc007d5653e6ccb2c475c9f5a3422cb82915af60780d35c2c38181d5bdd98",
+    "docs/evidence/F02_T03_colab/gpu.txt": "eedd7bf81a00f051606ac0d74db19d1163c06cd2663b80c894c5e0158694cb4e",
+    "docs/evidence/F02_T03_colab/memcheck.txt": "e97c8f8e50a9a0470f48da370e04b65ccc28cff665e35aa36643bb5e277f52a7",
+    "docs/evidence/F02_T03_colab/nvcc.txt": "7e38cadf8ab6ee92a0209ffd17295d6310595f0ea410ce19f42bc14c2d7bdc4a",
+    "docs/evidence/F02_T03_colab/racecheck.txt": "fd2095d7d30e14562662e9bd1d6e7dd029083b029c9446f632f04ec1e328bccc",
+    "docs/evidence/F02_T03_colab/references.txt": "609a7d4d9fd747ad8cb625b27443e2dc69c56010679842a474916d8559b1d0ec",
+    "docs/evidence/F02_T03_colab/smoke_real.json": "090c63e2d148dad0db5cd9b31f13bca71fafcb87f3d199db6e7e9b8d86bc7ad7",
+    "docs/evidence/F02_T03_colab/smoke_real.txt": "bf706ccb4948688e09cf8191c26ca1684afe448963eda6acd4c5e99d07cd955b",
+    "docs/evidence/F02_T03_colab_benchmark.json": "0f62c7470f875b672aaf334a119e05681359cbd9df1b31ed6b233e5e4a98d234"
+  },
+  "source_archive_sha256": "61b3944a795b265b387ba843d44dbad7deb28cedb4346388f07c261c39ad77da",
+  "verified_samples": 40,
+  "verified_smoke": 4,
+  "verified_warmups": 4
+}
