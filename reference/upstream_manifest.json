@@ -1,0 +1,14 @@
+{
+  "repository": "cpjosejesus/lia-221-2026",
+  "branch": "concurrency-parallelism",
+  "commit": "1e1b5a4d366e32bf9132b109d5fcfc67518d95d7",
+  "files": {
+    "final_project/reference/model.py": "b6cb3c99684cc3a0dd9edf8de2d72ffad88b2115",
+    "final_project/reference/train.py": "6e8672d5bb220b7594ffd0dfa7a49cf33f0fddea",
+    "final_project/reference/export.py": "a8df83dadd9d1e0acd534706ad283a4d3483ec2f",
+    "final_project/reference/bench_torch.py": "a75c1ea4fa4c4e9fb22091a8999e5c3093fa73bc",
+    "final_project/reference/README.md": "bc2d9044438200e86a2616a6c227823e16fa24b6",
+    "final_project/server_example/tiny_server.cpp": "dc0e33b4e4d64b258080b39618c5b32f10c151b2",
+    "ec2/common/cuda_compat.h": "4d0f911604d602cf93bfe7bf974a9cd91072a54a"
+  }
+}
