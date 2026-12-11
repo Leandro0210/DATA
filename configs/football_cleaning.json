@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "min_article_bytes": 1000,
+  "shingle_words": 5,
+  "jaccard_threshold": 0.85,
+  "title_overrides": {
+    "Knute Rockne": {"decision": "exclude", "reason": "Entrenador de fútbol americano"},
+    "Bill Walsh": {"decision": "review", "reason": "Nombre ambiguo; comprobar disciplina y biografía"},
+    "Estadio": {"decision": "review", "reason": "Concepto deportivo general, no específico de fútbol asociación"}
+  }
+}

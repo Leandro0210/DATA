@@ -1,0 +1,279 @@
+{
+  "source": "User-provided terminal output, 2026-12-11; not independently rerun",
+  "tests": {
+    "passed": 25,
+    "seconds": 2.571
+  },
+  "verified_identical_files": [
+    "articles.jsonl",
+    "decisions.jsonl",
+    "review.jsonl",
+    "corpus_clean.txt",
+    "ATTRIBUTION.txt"
+  ],
+  "sequential_manifest": {
+    "schema_version": 1,
+    "stage": "cleaning; NOT split or validated for training",
+    "raw_manifest_sha256": "b72b91509dba2530cb99d281c2d66bca1b7acbd74ddbc1b5c9debd674a01f921",
+    "raw_articles_sha256": "c7535ccc170d6a87ea23fc80e32212e226b375361690e959278c080bd21d62d0",
+    "policy_sha256": "53fd4ad890638e30639f8c2c3589f0894524cd01eada12bfb534ca07b4b61a86",
+    "policy": {
+      "schema_version": 1,
+      "min_article_bytes": 1000,
+      "shingle_words": 5,
+      "jaccard_threshold": 0.85,
+      "title_overrides": {
+        "Knute Rockne": {
+          "decision": "exclude",
+          "reason": "Entrenador de fútbol americano"
+        },
+        "Bill Walsh": {
+          "decision": "review",
+          "reason": "Nombre ambiguo; comprobar disciplina y biografía"
+        },
+        "Estadio": {
+          "decision": "review",
+          "reason": "Concepto deportivo general, no específico de fútbol asociación"
+        },
+        "Club Blooming": {
+          "decision": "keep",
+          "reason": "Club boliviano de fútbol asociación; revisar lead de la revisión local antes de ejecutar esta política"
+        },
+        "Roy Keane": {
+          "decision": "keep",
+          "reason": "Futbolista y entrenador de fútbol asociación; revisar lead de la revisión local antes de ejecutar esta política"
+        },
+        "Estadio Presidente Perón": {
+          "decision": "keep",
+          "reason": "Estadio de fútbol asociación; revisar lead de la revisión local antes de ejecutar esta política"
+        }
+      }
+    },
+    "raw_documents": 85,
+    "raw_text_bytes": 3005159,
+    "accepted_documents": 71,
+    "clean_text_bytes": 2861180,
+    "target_bytes": 2000000,
+    "target_reached": true,
+    "decision_counts": {
+      "keep": 71,
+      "exclude": 12,
+      "review": 2
+    },
+    "reason_counts": {
+      "association_football_signal": 68,
+      "other_sport_in_title": 11,
+      "manual_policy: Club boliviano de fútbol asociación; revisar lead de la revisión local antes de ejecutar esta política": 1,
+      "manual_policy: Estadio de fútbol asociación; revisar lead de la revisión local antes de ejecutar esta política": 1,
+      "manual_policy: Entrenador de fútbol americano": 1,
+      "manual_policy: Concepto deportivo general, no específico de fútbol asociación": 1,
+      "manual_policy: Nombre ambiguo; comprobar disciplina y biografía": 1,
+      "manual_policy: Futbolista y entrenador de fútbol asociación; revisar lead de la revisión local antes de ejecutar esta política": 1
+    },
+    "theme_counts": {
+      "fundamentos": 8,
+      "clubes": 10,
+      "selecciones": 7,
+      "competiciones": 9,
+      "jugadores": 11,
+      "entrenadores": 9,
+      "tactica": 9,
+      "bolivia": 8
+    },
+    "theme_bytes": {
+      "bolivia": 321430,
+      "clubes": 638002,
+      "competiciones": 291529,
+      "entrenadores": 127892,
+      "fundamentos": 241474,
+      "jugadores": 574491,
+      "selecciones": 559210,
+      "tactica": 107152
+    },
+    "files": {
+      "articles.jsonl": "0cafe564cc2ecb7b109f2682cbcd3383f197c706c6856092fdec079ae965c7a3",
+      "decisions.jsonl": "97543a626a1d2d943f34ca492eeca44e7233c0db14f7d98d2bf09cd94e834579",
+      "review.jsonl": "b783a310e18ba4714ab95fb5299e0e5f9beaccf3c1d1cbb9058101779ca7b9b7",
+      "corpus_clean.txt": "7e4c0de4c01bda7827598cbd143663bd4a5c678ceb28f39dac3e6424887b4414",
+      "ATTRIBUTION.txt": "7056ffe0556bdb4df984f23fb5e0224527b456e5b68ebda71dd7ad9ae9e5d3ae"
+    },
+    "workers": 1,
+    "timings": {
+      "prepare_seconds": 0.3572120000026189,
+      "deduplicate_seconds": 0.39177429999108426
+    }
+  },
+  "parallel_manifest": {
+    "schema_version": 1,
+    "stage": "cleaning; NOT split or validated for training",
+    "raw_manifest_sha256": "b72b91509dba2530cb99d281c2d66bca1b7acbd74ddbc1b5c9debd674a01f921",
+    "raw_articles_sha256": "c7535ccc170d6a87ea23fc80e32212e226b375361690e959278c080bd21d62d0",
+    "policy_sha256": "53fd4ad890638e30639f8c2c3589f0894524cd01eada12bfb534ca07b4b61a86",
+    "policy": {
+      "schema_version": 1,
+      "min_article_bytes": 1000,
+      "shingle_words": 5,
+      "jaccard_threshold": 0.85,
+      "title_overrides": {
+        "Knute Rockne": {
+          "decision": "exclude",
+          "reason": "Entrenador de fútbol americano"
+        },
+        "Bill Walsh": {
+          "decision": "review",
+          "reason": "Nombre ambiguo; comprobar disciplina y biografía"
+        },
+        "Estadio": {
+          "decision": "review",
+          "reason": "Concepto deportivo general, no específico de fútbol asociación"
+        },
+        "Club Blooming": {
+          "decision": "keep",
+          "reason": "Club boliviano de fútbol asociación; revisar lead de la revisión local antes de ejecutar esta política"
+        },
+        "Roy Keane": {
+          "decision": "keep",
+          "reason": "Futbolista y entrenador de fútbol asociación; revisar lead de la revisión local antes de ejecutar esta política"
+        },
+        "Estadio Presidente Perón": {
+          "decision": "keep",
+          "reason": "Estadio de fútbol asociación; revisar lead de la revisión local antes de ejecutar esta política"
+        }
+      }
+    },
+    "raw_documents": 85,
+    "raw_text_bytes": 3005159,
+    "accepted_documents": 71,
+    "clean_text_bytes": 2861180,
+    "target_bytes": 2000000,
+    "target_reached": true,
+    "decision_counts": {
+      "keep": 71,
+      "exclude": 12,
+      "review": 2
+    },
+    "reason_counts": {
+      "association_football_signal": 68,
+      "other_sport_in_title": 11,
+      "manual_policy: Club boliviano de fútbol asociación; revisar lead de la revisión local antes de ejecutar esta política": 1,
+      "manual_policy: Estadio de fútbol asociación; revisar lead de la revisión local antes de ejecutar esta política": 1,
+      "manual_policy: Entrenador de fútbol americano": 1,
+      "manual_policy: Concepto deportivo general, no específico de fútbol asociación": 1,
+      "manual_policy: Nombre ambiguo; comprobar disciplina y biografía": 1,
+      "manual_policy: Futbolista y entrenador de fútbol asociación; revisar lead de la revisión local antes de ejecutar esta política": 1
+    },
+    "theme_counts": {
+      "fundamentos": 8,
+      "clubes": 10,
+      "selecciones": 7,
+      "competiciones": 9,
+      "jugadores": 11,
+      "entrenadores": 9,
+      "tactica": 9,
+      "bolivia": 8
+    },
+    "theme_bytes": {
+      "bolivia": 321430,
+      "clubes": 638002,
+      "competiciones": 291529,
+      "entrenadores": 127892,
+      "fundamentos": 241474,
+      "jugadores": 574491,
+      "selecciones": 559210,
+      "tactica": 107152
+    },
+    "files": {
+      "articles.jsonl": "0cafe564cc2ecb7b109f2682cbcd3383f197c706c6856092fdec079ae965c7a3",
+      "decisions.jsonl": "97543a626a1d2d943f34ca492eeca44e7233c0db14f7d98d2bf09cd94e834579",
+      "review.jsonl": "b783a310e18ba4714ab95fb5299e0e5f9beaccf3c1d1cbb9058101779ca7b9b7",
+      "corpus_clean.txt": "7e4c0de4c01bda7827598cbd143663bd4a5c678ceb28f39dac3e6424887b4414",
+      "ATTRIBUTION.txt": "7056ffe0556bdb4df984f23fb5e0224527b456e5b68ebda71dd7ad9ae9e5d3ae"
+    },
+    "workers": 4,
+    "timings": {
+      "prepare_seconds": 0.5384465999959502,
+      "deduplicate_seconds": 0.38186590000987053
+    }
+  },
+  "benchmark": {
+    "runs_per_config": 10,
+    "warmup_per_config": 1,
+    "rounds_ok": 11,
+    "statistics": {
+      "1": {
+        "prepare_seconds": {
+          "median": 0.34184909999748925,
+          "min": 0.31153759999142494,
+          "max": 0.3620756999880541,
+          "stdev": 0.015136436669797608,
+          "speedup": 1.0,
+          "efficiency_percent": 100.0
+        },
+        "deduplicate_seconds": {
+          "median": 0.3245664499991108,
+          "min": 0.3115691999992123,
+          "max": 0.4135746999963885,
+          "stdev": 0.029493522408787737
+        },
+        "processing_seconds": {
+          "median": 0.6695704999947338,
+          "min": 0.6287668000004487,
+          "max": 0.7259983999974793,
+          "stdev": 0.027733427660956267,
+          "speedup": 1.0,
+          "efficiency_percent": 100.0
+        }
+      },
+      "2": {
+        "prepare_seconds": {
+          "median": 1.2243499500036705,
+          "min": 0.4543528999929549,
+          "max": 1.2625778000074206,
+          "stdev": 0.3928828716865939,
+          "speedup": 0.27920865271931805,
+          "efficiency_percent": 13.960432635965903
+        },
+        "deduplicate_seconds": {
+          "median": 0.329528449998179,
+          "min": 0.3231196000124328,
+          "max": 0.3994327999971574,
+          "stdev": 0.02580584103314532
+        },
+        "processing_seconds": {
+          "median": 1.5553464999975404,
+          "min": 0.7850440000038361,
+          "max": 1.64056569999957,
+          "stdev": 0.39561907766330584,
+          "speedup": 0.4304960341607434,
+          "efficiency_percent": 21.52480170803717
+        }
+      },
+      "4": {
+        "prepare_seconds": {
+          "median": 0.5405992999949376,
+          "min": 0.4581233999924734,
+          "max": 1.7106010999996215,
+          "stdev": 0.500207734885954,
+          "speedup": 0.6323520951667723,
+          "efficiency_percent": 15.808802379169308
+        },
+        "deduplicate_seconds": {
+          "median": 0.3404996500030393,
+          "min": 0.31903430000238586,
+          "max": 0.4583972999971593,
+          "stdev": 0.04024612814802009
+        },
+        "processing_seconds": {
+          "median": 0.9419401499981177,
+          "min": 0.7880777999962447,
+          "max": 2.045215399994049,
+          "stdev": 0.490834205306802,
+          "speedup": 0.7108418724863483,
+          "efficiency_percent": 17.77104681215871
+        }
+      }
+    },
+    "raw_samples_location": "docs/evidence/F01_T02_benchmark.json",
+    "raw_samples_included": false
+  }
+}

@@ -1,8 +1,14 @@
 # Registro de experimentos
-No existen mediciones científicas todavía. Las pruebas de arranque no son benchmarks.
+Las pruebas de arranque no son benchmarks. F01-T02 incorpora el primer benchmark repetido de procesamiento de corpus.
 
 ## Plantilla para cada experimento
 ID, fecha, pregunta, hipótesis, variable independiente, controles, commit, configuración, hardware, warmup y runs, raw data, resultado y figura, conclusión, siguiente decisión. Registrar resultados negativos y fallos también.
 
 ## F01-T01 — Validación exploratoria de adquisición (2026-12-11)
 Pregunta: ¿se puede adquirir y reanudar un corpus futbolístico preliminar desde Wikipedia con el extractor? Hipótesis: alcanza objetivos de 100000 y 3000000 bytes manteniendo snapshots. Variable: objetivo de bytes; misma cola, configuración y máquina Windows. Una ejecución por objetivo, sin warmup: no es benchmark controlado. Resultado: 220419 bytes/2 documentos en smoke, 3005159 bytes/85 documentos al reanudar; 87 snapshots, 2 descartes por longitud, 0 duplicados exactos detectados. Pruebas offline 9/9. Evidencia: docs/evidence/F01_T01_acquisition.json. Conclusión: extracción y reanudación funcionan según salida; etiquetas no garantizan relevancia. Siguiente: limpieza y revisión temática. Figura/tablas para informe final pendientes de generar con resultados de F01-T02/T03.
+
+## F01-T02 — Diagnóstico de limpieza (2026-12-11)
+Pregunta: ¿acelera la preparación con cuatro procesos? Hipótesis: posible overhead para 85 documentos. Controles: mismos snapshots, política y equipo Windows. Una ejecución por configuración, sin warmup. 0.323014 s (1), 0.540787 s (4), speedup 0.597304, eficiencia 14.9326%; cinco hashes idénticos. Deduplicación serial 0.323144 y 0.371578 s. 68 documentos, 2 815 331 bytes. Evidencia y límites: docs/evidence/F01_T02_baseline.json y docs/VALIDATION_F01_T02_BASELINE.md. Siguiente: revisar falsos negativos y repetir benchmark. Figura final pendiente.
+
+## F01-T02 — EXP-F01: limpieza multiproceso (2026-12-11)
+Pregunta: ¿acelera el procesamiento con 2 o 4 procesos frente a 1? Hipótesis: para este corpus pequeño el overhead puede dominar. Variable independiente: workers; controles: 85 documentos, política revisada y máquina Windows. Python, ProcessPoolExecutor con spawn; deduplicación serial. Un calentamiento y 10 mediciones por configuración, orden alternado; sin E/S ni hashing de verificación dentro del tiempo de procesamiento. 11 rondas OK, equivalencia de resultados. Medianas totales 0.669570500 / 1.555346500 / 0.941940150 s para 1/2/4; speedups 1 / 0.430496 / 0.710842. Dispersión y medianas por etapa: docs/VALIDATION_F01_T02_FINAL.md. Datos crudos: docs/evidence/F01_T02_benchmark.json (generado localmente). Resumen y manifiestos reportados: docs/evidence/F01_T02_final_reported.json. Conclusión: secuencial es preferible aquí; overhead es hipótesis, no causa aislada. Siguiente: F01-T03 con 71 documentos revisados. Figura para el informe pendiente de generar desde el JSON crudo.

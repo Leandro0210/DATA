@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "min_article_bytes": 1000,
+  "shingle_words": 5,
+  "jaccard_threshold": 0.85,
+  "title_overrides": {
+    "Knute Rockne": {
+      "decision": "exclude",
+      "reason": "Entrenador de fútbol americano"
+    },
+    "Bill Walsh": {
+      "decision": "review",
+      "reason": "Nombre ambiguo; comprobar disciplina y biografía"
+    },
+    "Estadio": {
+      "decision": "review",
+      "reason": "Concepto deportivo general, no específico de fútbol asociación"
+    },
+    "Club Blooming": {
+      "decision": "keep",
+      "reason": "Club boliviano de fútbol asociación; revisar lead de la revisión local antes de ejecutar esta política"
+    },
+    "Roy Keane": {
+      "decision": "keep",
+      "reason": "Futbolista y entrenador de fútbol asociación; revisar lead de la revisión local antes de ejecutar esta política"
+    },
+    "Estadio Presidente Perón": {
+      "decision": "keep",
+      "reason": "Estadio de fútbol asociación; revisar lead de la revisión local antes de ejecutar esta política"
+    }
+  }
+}
