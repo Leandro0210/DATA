@@ -26,3 +26,7 @@
 - I002 — F02-T03 compilación CUDA 13.0.88 real en Colab y CTest 7/7 confirmados; memcheck/racecheck 0 en tests BPE.
 - I011 — Compute Sanitizer command not found en Git Bash Windows; no CUDA local. Resuelto para este hito mediante Colab (ambos exit 0), no instalar innecesariamente en Windows.
 - I012 — F02-T03 GPU tiempo total supera suma de fases instrumentadas; arranque/contexto, asignaciones y transferencias son hipótesis, no aisladas. Registrar y medir por separado en optimización.
+
+- I012 — F02-T04 Nsight ejecutado en ambos backends; 1538 cudaMemcpy y 2304 cudaDeviceSynchronize por ejecución, primer cudaMalloc costoso; no aislar causalmente contexto/transferencias.
+- I013 — 2026-12-11. CUDA opt no mejora mediana total vs naive (0.619641 vs 0.569304 s), pese a argmax/compactación menores. Conservar resultados, elegir naive para corpus medido; no asumir causa única ni superioridad universal. Priorizar export tokenizado y entrenamiento.
+- I014 — Logs GPU originales contienen espacios finales; preservar evidencia, excluir sólo logs de comprobación whitespace cuando corresponda; no alterar bytes para hacer pasar diff.

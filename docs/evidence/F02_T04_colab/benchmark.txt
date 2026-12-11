@@ -1,0 +1,241 @@
+$ python scripts/benchmark_bpe_cuda_opt.py --runs 10 --warmup 1
+1/11 cpu_mt_1: 4.126862 s | exact merges PASS
+1/11 cpu_seq: 3.658143 s | exact merges PASS
+1/11 cuda_naive: 0.686180 s | exact merges PASS
+1/11 cpu_mt_2: 5.377478 s | exact merges PASS
+1/11 cuda_opt: 0.607263 s | exact merges PASS
+2/11 cpu_seq: 3.638266 s | exact merges PASS
+2/11 cpu_mt_1: 4.072987 s | exact merges PASS
+2/11 cuda_opt: 0.634811 s | exact merges PASS
+2/11 cuda_naive: 0.534927 s | exact merges PASS
+2/11 cpu_mt_2: 5.175346 s | exact merges PASS
+3/11 cpu_mt_1: 4.023512 s | exact merges PASS
+3/11 cpu_seq: 4.025510 s | exact merges PASS
+3/11 cuda_opt: 0.653009 s | exact merges PASS
+3/11 cuda_naive: 0.526945 s | exact merges PASS
+3/11 cpu_mt_2: 4.456543 s | exact merges PASS
+4/11 cuda_naive: 0.651297 s | exact merges PASS
+4/11 cuda_opt: 0.423764 s | exact merges PASS
+4/11 cpu_mt_1: 4.120836 s | exact merges PASS
+4/11 cpu_seq: 4.751555 s | exact merges PASS
+4/11 cpu_mt_2: 4.425244 s | exact merges PASS
+5/11 cuda_opt: 0.628012 s | exact merges PASS
+5/11 cuda_naive: 0.478407 s | exact merges PASS
+5/11 cpu_mt_1: 4.694773 s | exact merges PASS
+5/11 cpu_mt_2: 4.788029 s | exact merges PASS
+5/11 cpu_seq: 3.630869 s | exact merges PASS
+6/11 cuda_opt: 0.611270 s | exact merges PASS
+6/11 cuda_naive: 0.481714 s | exact merges PASS
+6/11 cpu_mt_1: 5.092911 s | exact merges PASS
+6/11 cpu_seq: 3.562458 s | exact merges PASS
+6/11 cpu_mt_2: 4.467828 s | exact merges PASS
+7/11 cpu_mt_2: 5.327382 s | exact merges PASS
+7/11 cuda_opt: 0.640954 s | exact merges PASS
+7/11 cpu_seq: 3.645426 s | exact merges PASS
+7/11 cpu_mt_1: 4.092540 s | exact merges PASS
+7/11 cuda_naive: 0.658222 s | exact merges PASS
+8/11 cpu_seq: 4.460254 s | exact merges PASS
+8/11 cpu_mt_1: 4.124221 s | exact merges PASS
+8/11 cpu_mt_2: 4.655631 s | exact merges PASS
+8/11 cuda_naive: 0.661898 s | exact merges PASS
+8/11 cuda_opt: 0.456778 s | exact merges PASS
+9/11 cuda_opt: 0.483642 s | exact merges PASS
+9/11 cuda_naive: 0.486792 s | exact merges PASS
+9/11 cpu_mt_2: 4.396010 s | exact merges PASS
+9/11 cpu_seq: 3.526501 s | exact merges PASS
+9/11 cpu_mt_1: 5.001314 s | exact merges PASS
+10/11 cpu_mt_1: 4.026192 s | exact merges PASS
+10/11 cuda_opt: 0.631591 s | exact merges PASS
+10/11 cpu_mt_2: 4.530556 s | exact merges PASS
+10/11 cuda_naive: 0.665074 s | exact merges PASS
+10/11 cpu_seq: 4.294138 s | exact merges PASS
+11/11 cuda_naive: 0.603681 s | exact merges PASS
+11/11 cpu_mt_2: 4.325904 s | exact merges PASS
+11/11 cuda_opt: 0.535967 s | exact merges PASS
+11/11 cpu_mt_1: 5.007501 s | exact merges PASS
+11/11 cpu_seq: 3.614270 s | exact merges PASS
+{
+  "cpu_seq": {
+    "histogram_seconds": {
+      "median": 2.4449671620000024,
+      "min": 2.343076594999998,
+      "max": 3.1940165080000043,
+      "stdev": 0.2939357235761674
+    },
+    "argmax_seconds": {
+      "median": 0.35953225799999977,
+      "min": 0.35413569499999986,
+      "max": 0.39770047799999986,
+      "stdev": 0.016964319889634216
+    },
+    "compact_seconds": {
+      "median": 0.8454807794999999,
+      "min": 0.8239161889999992,
+      "max": 1.157145833000001,
+      "stdev": 0.13509287777924353
+    },
+    "training_seconds": {
+      "median": 3.6418457650000002,
+      "min": 3.526500806,
+      "max": 4.751555432,
+      "stdev": 0.44079770450791955,
+      "speedup_vs_cpu_seq": 1.0,
+      "speedup_vs_cuda_naive": 0.15632293615267914
+    },
+    "subprocess_wall_seconds": {
+      "median": 3.6588030955000477,
+      "min": 3.547581937999894,
+      "max": 4.766598737999857,
+      "stdev": 0.44104620246309245,
+      "speedup_vs_cpu_seq": 1.0,
+      "speedup_vs_cuda_naive": 0.18219466628850386
+    }
+  },
+  "cpu_mt_1": {
+    "histogram_seconds": {
+      "median": 2.129488988999999,
+      "min": 2.046619302,
+      "max": 2.4669264159999993,
+      "stdev": 0.17952840806895817
+    },
+    "argmax_seconds": {
+      "median": 0.32908708249999996,
+      "min": 0.318857203,
+      "max": 0.4725930380000002,
+      "stdev": 0.06152696737674596
+    },
+    "compact_seconds": {
+      "median": 1.6736949219999988,
+      "min": 1.6378125519999995,
+      "max": 2.185405776999999,
+      "stdev": 0.2284341223595876
+    },
+    "training_seconds": {
+      "median": 4.122528495999999,
+      "min": 4.023511983,
+      "max": 5.092910558,
+      "stdev": 0.46284017968158414,
+      "speedup_vs_cpu_seq": 0.8834009925058383,
+      "speedup_vs_cuda_naive": 0.13809583694870353
+    },
+    "subprocess_wall_seconds": {
+      "median": 4.1384511629999,
+      "min": 4.039751942000066,
+      "max": 5.112118817999999,
+      "stdev": 0.46339072235198436,
+      "speedup_vs_cpu_seq": 0.8840996187684471,
+      "speedup_vs_cuda_naive": 0.1610782350073107
+    }
+  },
+  "cpu_mt_2": {
+    "histogram_seconds": {
+      "median": 2.5263062675000008,
+      "min": 2.3901266199999998,
+      "max": 2.7712668150000015,
+      "stdev": 0.11894910833784508
+    },
+    "argmax_seconds": {
+      "median": 0.3377914444999999,
+      "min": 0.32812269500000013,
+      "max": 0.42553834899999976,
+      "stdev": 0.030803581138812246
+    },
+    "compact_seconds": {
+      "median": 1.6559935654999998,
+      "min": 1.592535096999999,
+      "max": 2.1425385170000024,
+      "stdev": 0.21477604298494682
+    },
+    "training_seconds": {
+      "median": 4.4991919315,
+      "min": 4.325903979,
+      "max": 5.327382051,
+      "stdev": 0.342965460625187,
+      "speedup_vs_cpu_seq": 0.8094444114514211,
+      "speedup_vs_cuda_naive": 0.12653472705046342
+    },
+    "subprocess_wall_seconds": {
+      "median": 4.5153943729999355,
+      "min": 4.341786258999946,
+      "max": 5.343060272000002,
+      "stdev": 0.3434301548134902,
+      "speedup_vs_cpu_seq": 0.8102953570075905,
+      "speedup_vs_cuda_naive": 0.14763149216512206
+    }
+  },
+  "cuda_naive": {
+    "histogram_seconds": {
+      "median": 0.07623860950000005,
+      "min": 0.0689170479999999,
+      "max": 0.10068919899999995,
+      "stdev": 0.012233145291601825
+    },
+    "argmax_seconds": {
+      "median": 0.047345369999999956,
+      "min": 0.04133881699999999,
+      "max": 0.05892398200000001,
+      "stdev": 0.006476537117779207
+    },
+    "compact_seconds": {
+      "median": 0.21142913099999994,
+      "min": 0.20015887100000002,
+      "max": 0.24885301100000004,
+      "stdev": 0.018618700349068804
+    },
+    "training_seconds": {
+      "median": 0.5693040229999999,
+      "min": 0.478406612,
+      "max": 0.665074446,
+      "stdev": 0.08094065918526241,
+      "speedup_vs_cpu_seq": 6.39701392905843,
+      "speedup_vs_cuda_naive": 1.0
+    },
+    "subprocess_wall_seconds": {
+      "median": 0.6666144089999761,
+      "min": 0.5706746009998369,
+      "max": 0.7797430409998469,
+      "stdev": 0.08312129039010545,
+      "speedup_vs_cpu_seq": 5.488634878128142,
+      "speedup_vs_cuda_naive": 1.0
+    }
+  },
+  "cuda_opt": {
+    "histogram_seconds": {
+      "median": 0.09399261450000007,
+      "min": 0.06387362200000003,
+      "max": 0.10551968499999997,
+      "stdev": 0.01563769104210337
+    },
+    "argmax_seconds": {
+      "median": 0.032682513999999996,
+      "min": 0.02558105499999998,
+      "max": 0.03513846699999996,
+      "stdev": 0.0031571878504170745
+    },
+    "compact_seconds": {
+      "median": 0.192912959,
+      "min": 0.16383993400000002,
+      "max": 0.2030488239999999,
+      "stdev": 0.015056492271632927
+    },
+    "training_seconds": {
+      "median": 0.619640663,
+      "min": 0.423763829,
+      "max": 0.65300919,
+      "stdev": 0.08679955455083933,
+      "speedup_vs_cpu_seq": 5.877351152792244,
+      "speedup_vs_cuda_naive": 0.9187647890048171
+    },
+    "subprocess_wall_seconds": {
+      "median": 0.7112746704999608,
+      "min": 0.5279575409999779,
+      "max": 0.7605520330000672,
+      "stdev": 0.08141145691836517,
+      "speedup_vs_cpu_seq": 5.14400870331604,
+      "speedup_vs_cuda_naive": 0.9372109490858256
+    }
+  }
+}
+Evidence: /content/DATA_F02_T04/docs/evidence/F02_T04_colab_benchmark.json
+
+Exit code: 0
