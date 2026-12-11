@@ -1,0 +1,376 @@
+{
+  "schema_version": 1,
+  "source": "User terminal output 2026-12-11; full JSON parsed; no new performance runs",
+  "benchmark_canonical_sha256": "85705498fa128db935010af9d179e1c34c6b97a898d8896de388296bc9706b18",
+  "canonicalization": "json.dumps(obj,sort_keys=True,separators=(\",\",\":\"),ensure_ascii=True).encode(\"utf-8\")",
+  "tests": {
+    "ctest_passed": 5,
+    "ctest_total": 5,
+    "ctest_seconds": 5.32,
+    "python_passed": 33,
+    "python_total": 33,
+    "python_seconds": 2.49
+  },
+  "benchmark_metadata": {
+    "schema_version": 1,
+    "runs": 10,
+    "warmup_per_configuration": 1,
+    "order_seed": 1337,
+    "order": [
+      [
+        "cpu_mt_1",
+        "cpu_seq",
+        "cpu_mt_4",
+        "cpu_mt_2",
+        "cpu_mt_16",
+        "cpu_mt_8"
+      ],
+      [
+        "cpu_seq",
+        "cpu_mt_8",
+        "cpu_mt_1",
+        "cpu_mt_16",
+        "cpu_mt_4",
+        "cpu_mt_2"
+      ],
+      [
+        "cpu_mt_4",
+        "cpu_mt_8",
+        "cpu_seq",
+        "cpu_mt_2",
+        "cpu_mt_1",
+        "cpu_mt_16"
+      ],
+      [
+        "cpu_mt_8",
+        "cpu_mt_1",
+        "cpu_mt_2",
+        "cpu_seq",
+        "cpu_mt_4",
+        "cpu_mt_16"
+      ],
+      [
+        "cpu_mt_1",
+        "cpu_seq",
+        "cpu_mt_8",
+        "cpu_mt_2",
+        "cpu_mt_16",
+        "cpu_mt_4"
+      ],
+      [
+        "cpu_mt_16",
+        "cpu_mt_4",
+        "cpu_mt_1",
+        "cpu_seq",
+        "cpu_mt_8",
+        "cpu_mt_2"
+      ],
+      [
+        "cpu_seq",
+        "cpu_mt_16",
+        "cpu_mt_8",
+        "cpu_mt_4",
+        "cpu_mt_2",
+        "cpu_mt_1"
+      ],
+      [
+        "cpu_mt_16",
+        "cpu_mt_4",
+        "cpu_mt_2",
+        "cpu_seq",
+        "cpu_mt_8",
+        "cpu_mt_1"
+      ],
+      [
+        "cpu_mt_1",
+        "cpu_mt_8",
+        "cpu_mt_2",
+        "cpu_mt_16",
+        "cpu_mt_4",
+        "cpu_seq"
+      ],
+      [
+        "cpu_mt_2",
+        "cpu_mt_4",
+        "cpu_seq",
+        "cpu_mt_8",
+        "cpu_mt_1",
+        "cpu_mt_16"
+      ],
+      [
+        "cpu_mt_8",
+        "cpu_mt_16",
+        "cpu_seq",
+        "cpu_mt_2",
+        "cpu_mt_4",
+        "cpu_mt_1"
+      ]
+    ],
+    "platform": "Windows-10-10.0.26300-SP0",
+    "cpu": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+    "logical_cpus": 16,
+    "python": "3.11.9",
+    "git_head": "166a1d9f507244ce3ba384b21fbbc863549e6bba",
+    "git_dirty": true,
+    "executable_sha256": {
+      "cpu_seq": "0a5065499b92465c1b065835e0175deb3a5ee03424b1531d1c880ad5a578f9d1",
+      "cpu_mt": "382bdea0b9a88159b2d45bbbd7e94bfc2633bc8755b09913692dcff6d36f3cd2"
+    },
+    "input_train_sha256": "058b7d2727d05058bfb94b49ce9c82635dbe1eafc40f4ed9ce1d16fafc1da4c0",
+    "input_offsets_sha256": "d831ced0c3fa4144620c7ddc5f21f0fa0dd88a5414530ed2168e763886a2b21e",
+    "merge_sha256": "06fa2360b041dc44f703f641be76f52a8866b2dee01d29236e1ae97d08c04c10",
+    "correctness": "exact TSV bytes and token counts per run",
+    "timing_scope": "training_seconds includes trainer setup and pool shutdown, excludes corpus loading and model saving; wall includes subprocess and I/O; histogram includes private reduction for MT"
+  },
+  "statistics": {
+    "cpu_seq": {
+      "histogram_seconds": {
+        "median": 1.8853315000000004,
+        "min": 1.8337442000000017,
+        "max": 1.9617854000000006,
+        "stdev": 0.04693900970224242
+      },
+      "argmax_seconds": {
+        "median": 0.3440785499999997,
+        "min": 0.3332286,
+        "max": 0.36487320000000006,
+        "stdev": 0.011263864513572261
+      },
+      "compact_seconds": {
+        "median": 0.52682885,
+        "min": 0.5079625000000004,
+        "max": 0.6132402000000001,
+        "stdev": 0.031014339471643258
+      },
+      "training_seconds": {
+        "median": 2.7548597,
+        "min": 2.7044539,
+        "max": 2.9406697,
+        "stdev": 0.07972955534740901,
+        "speedup": 1.0,
+        "efficiency_percent": 100.0
+      },
+      "subprocess_wall_seconds": {
+        "median": 2.8002341500032344,
+        "min": 2.7428484999982174,
+        "max": 2.9864322999928845,
+        "stdev": 0.08032103898912576,
+        "speedup": 1.0,
+        "efficiency_percent": 100.0
+      }
+    },
+    "cpu_mt_1": {
+      "histogram_seconds": {
+        "median": 1.2223021000000012,
+        "min": 1.1145547999999998,
+        "max": 1.4327724,
+        "stdev": 0.09215919955557865
+      },
+      "argmax_seconds": {
+        "median": 0.23601085000000016,
+        "min": 0.21609070000000002,
+        "max": 0.2977903000000001,
+        "stdev": 0.023878535735120866
+      },
+      "compact_seconds": {
+        "median": 0.5629578000000002,
+        "min": 0.5518619000000003,
+        "max": 0.6923427999999997,
+        "stdev": 0.049875014205863495
+      },
+      "training_seconds": {
+        "median": 2.0553669,
+        "min": 1.8897705,
+        "max": 2.398025,
+        "stdev": 0.14837963322051875,
+        "speedup": 1.3403250290738844,
+        "efficiency_percent": 134.03250290738845
+      },
+      "subprocess_wall_seconds": {
+        "median": 2.0935304000013275,
+        "min": 1.926133100001607,
+        "max": 2.4376281000004383,
+        "stdev": 0.14964583185113817,
+        "speedup": 1.337565554338957,
+        "efficiency_percent": 133.7565554338957
+      }
+    },
+    "cpu_mt_2": {
+      "histogram_seconds": {
+        "median": 1.81591325,
+        "min": 1.6843851999999992,
+        "max": 2.553034100000001,
+        "stdev": 0.2545195486675942
+      },
+      "argmax_seconds": {
+        "median": 0.30187945000000016,
+        "min": 0.2738833000000001,
+        "max": 0.37388159999999987,
+        "stdev": 0.02829302991670679
+      },
+      "compact_seconds": {
+        "median": 0.4630841500000008,
+        "min": 0.4395233999999998,
+        "max": 0.4935454000000003,
+        "stdev": 0.016127142088489765
+      },
+      "training_seconds": {
+        "median": 2.6064924,
+        "min": 2.4387862,
+        "max": 3.3836829,
+        "stdev": 0.2751261658192967,
+        "speedup": 1.0569222070242752,
+        "efficiency_percent": 52.84611035121376
+      },
+      "subprocess_wall_seconds": {
+        "median": 2.646692600006645,
+        "min": 2.477943200006848,
+        "max": 3.432197400004952,
+        "stdev": 0.27810807270852467,
+        "speedup": 1.0580126116634034,
+        "efficiency_percent": 52.90063058317017
+      }
+    },
+    "cpu_mt_4": {
+      "histogram_seconds": {
+        "median": 3.996252000000001,
+        "min": 3.6092893000000017,
+        "max": 5.454036799999997,
+        "stdev": 0.5558340712271819
+      },
+      "argmax_seconds": {
+        "median": 0.3619370499999999,
+        "min": 0.29619249999999997,
+        "max": 0.5091742,
+        "stdev": 0.06131169430568242
+      },
+      "compact_seconds": {
+        "median": 0.39109615,
+        "min": 0.3597483000000003,
+        "max": 0.44514050000000005,
+        "stdev": 0.02343747621286137
+      },
+      "training_seconds": {
+        "median": 4.740843699999999,
+        "min": 4.2753563,
+        "max": 6.4211751,
+        "stdev": 0.6341529392624168,
+        "speedup": 0.5810905978613048,
+        "efficiency_percent": 14.52726494653262
+      },
+      "subprocess_wall_seconds": {
+        "median": 4.780939500000386,
+        "min": 4.313861899994663,
+        "max": 6.472712800008594,
+        "stdev": 0.6361163956618463,
+        "speedup": 0.5857079241439905,
+        "efficiency_percent": 14.642698103599763
+      }
+    },
+    "cpu_mt_8": {
+      "histogram_seconds": {
+        "median": 8.511225750000001,
+        "min": 8.026695199999992,
+        "max": 9.221903200000002,
+        "stdev": 0.4193363120822863
+      },
+      "argmax_seconds": {
+        "median": 0.41453529999999983,
+        "min": 0.3485598000000001,
+        "max": 0.46577779999999996,
+        "stdev": 0.04030343361224398
+      },
+      "compact_seconds": {
+        "median": 0.2722947,
+        "min": 0.24790710000000016,
+        "max": 0.3119236000000003,
+        "stdev": 0.01799383707742744
+      },
+      "training_seconds": {
+        "median": 9.2391037,
+        "min": 8.6404504,
+        "max": 10.0075851,
+        "stdev": 0.46181737673023043,
+        "speedup": 0.29817391269241844,
+        "efficiency_percent": 3.7271739086552307
+      },
+      "subprocess_wall_seconds": {
+        "median": 9.28794915000617,
+        "min": 8.686441799989552,
+        "max": 10.045542699997895,
+        "stdev": 0.46053572126933473,
+        "speedup": 0.3014911155065243,
+        "efficiency_percent": 3.7686389438315535
+      }
+    },
+    "cpu_mt_16": {
+      "histogram_seconds": {
+        "median": 17.66292060000001,
+        "min": 16.684668899999995,
+        "max": 20.301830299999995,
+        "stdev": 0.9714713729473827
+      },
+      "argmax_seconds": {
+        "median": 0.4954088500000003,
+        "min": 0.4219723999999999,
+        "max": 0.6715394000000003,
+        "stdev": 0.07063076544383327
+      },
+      "compact_seconds": {
+        "median": 0.29607965000000014,
+        "min": 0.27219280000000007,
+        "max": 0.36506429999999973,
+        "stdev": 0.02586549186349547
+      },
+      "training_seconds": {
+        "median": 18.53692205,
+        "min": 17.4339331,
+        "max": 21.3791326,
+        "stdev": 1.0559833949205066,
+        "speedup": 0.14861473186159294,
+        "efficiency_percent": 0.9288420741349559
+      },
+      "subprocess_wall_seconds": {
+        "median": 18.577835299998696,
+        "min": 17.47018739998748,
+        "max": 21.418985199998133,
+        "stdev": 1.0566268844648776,
+        "speedup": 0.15072984041383072,
+        "efficiency_percent": 0.9420615025864421
+      }
+    }
+  },
+  "mt_scaling": {
+    "cpu_mt_1": {
+      "speedup_vs_mt1": 1.0,
+      "efficiency_vs_mt1_percent": 100.0
+    },
+    "cpu_mt_2": {
+      "speedup_vs_mt1": 0.7885566441705336,
+      "efficiency_vs_mt1_percent": 39.42783220852668
+    },
+    "cpu_mt_4": {
+      "speedup_vs_mt1": 0.4335445397619838,
+      "efficiency_vs_mt1_percent": 10.838613494049596
+    },
+    "cpu_mt_8": {
+      "speedup_vs_mt1": 0.22246388467314207,
+      "efficiency_vs_mt1_percent": 2.780798558414276
+    },
+    "cpu_mt_16": {
+      "speedup_vs_mt1": 0.11087962146337019,
+      "efficiency_vs_mt1_percent": 0.6929976341460636
+    }
+  },
+  "expected_source_sha256_lf": {
+    "CMakeLists.txt": "a05932a6f361d87addd7c3228320fd6ca69091db5f68948baa0d3cd216cafe47",
+    "include/data/bpe_mt.hpp": "cc4614378fe8cdda267047704096752e90e46976e472f58f6b1585e27526e8eb",
+    "src/tokenizer/bpe_mt.cpp": "15badcbe59373045d04d93121f068317c72f447046eacc3c8060e3ca3d907b6d",
+    "src/tokenizer/bpe_mt_cli.cpp": "7f562aa10b1c661996b6b2e720edaa618d6f7710188275d72d568cead8a1d4be",
+    "tests/unit/test_bpe_mt.cpp": "1bdb32c4d365e589276fd071b347da9a4865f64fb65d38d68f605857c6720ad1",
+    "scripts/benchmark_bpe_cpu.py": "6e72cedde531e7c615b328d4b3545d16707a8f28ffbb46aa48ac011a9cad4390"
+  },
+  "measured_samples": 60,
+  "warmup_samples": 6,
+  "tsan": "pending"
+}
