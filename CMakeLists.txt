@@ -88,3 +88,7 @@ if(USE_CUDA)
     add_test(NAME bpe.cuda_optimized COMMAND test_bpe_cuda_opt)
   endif()
 endif()
+
+# F02-T05: frozen-model prompt and corpus codec.
+add_executable(data_bpe_codec src/tokenizer/bpe_codec_cli.cpp)
+target_link_libraries(data_bpe_codec PRIVATE data_bpe)

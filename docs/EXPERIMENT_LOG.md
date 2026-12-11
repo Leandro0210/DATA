@@ -27,3 +27,6 @@ Mismo corpus, algoritmo determinista, Release, Tesla T4 y Xeon 2 vCPU. Base 330a
 
 ## F02-T04 — EXP-F04: CUDA naive vs opt (2026-12-11)
 Hipótesis opt reduce tiempo total; 10 medidas + 1 warmup por 5 configuraciones, T4/Xeon 2 vCPU, mismo host y corpus. 60/60 exactos incluidos smoke; 2 perfiles adicionales exactos. Medianas seq/MT1/MT2/naive/opt 3.641846/4.122528/4.499192/0.569304/0.619641 s; opt 5.877x vs seq, 0.919x vs naive. Hipótesis de ventaja total no apoyada por mediana; argmax y compactación sí reducen tiempo. Nsight 8448 vs 7679 lanzamientos; conteo de pares más lento en opt. Perfil único por backend, no prueba causal. Datos crudos y resumen en docs/evidence/F02_T04*, análisis en docs/VALIDATION_F02_T04.md; ZIP original con perfiles en artifacts (respaldar). Siguiente F02-T05.
+
+## F02-T05 — Diagnóstico de encoding y exportación (2026-12-11)
+Windows Release, vocabulario congelado, 71 documentos y 2861180 bytes. 971386 tokens, 1942772 bytes binarios. Dos exportaciones idénticas, 71/71 round-trip; tiempos internos train/val/test 0.9741183/0.0572307/0.0830246 s (una ejecución, no benchmark formal). Evidencia docs/evidence/F02_T05_export_reported.json. F03 requiere muestreo documental.

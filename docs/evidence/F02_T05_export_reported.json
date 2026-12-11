@@ -1,0 +1,129 @@
+{
+  "evidence_origin": "Terminal Windows 2026-12-11; JSON transcribed by parsing printed objects, canonical manifest SHA-256 matches report. Actual binary files remain on user machine.",
+  "expected_source_sha256_lf": {
+    "CMakeLists.txt": "e808fcfffd600bede0505d55001dcdb1d617f8be6d92922cbd701b9ba8777978",
+    "scripts/export_bpe_dataset.py": "ef6ebd71a4fa6e7be59deeb1ffde99b1022355206d33aa0313f69887aeccb725",
+    "src/tokenizer/bpe_codec_cli.cpp": "44ae337ded38abd42d6c475dbdf1cd71545e00f2b2de6154dcf1a582dad801c4",
+    "tests/unit/test_bpe_export.py": "f982f6e88998579a60a09cc36ff40b0772d2729b562d8edeafe1e4252ca74e4c"
+  },
+  "manifest": {
+    "boundary_policy": "encode independently by document; exclude source LF LF separators; concatenate tokens; offsets in token units; F03 must constrain sampled context+target to one document",
+    "byte_order": "little",
+    "dtype": "uint16",
+    "files": {
+      "ATTRIBUTION.txt": "7056ffe0556bdb4df984f23fb5e0224527b456e5b68ebda71dd7ad9ae9e5d3ae",
+      "merges.tsv": "06fa2360b041dc44f703f641be76f52a8866b2dee01d29236e1ae97d08c04c10",
+      "test.bin": "e6db49ba34d97b8ae3e14e6a4efd0f5fbdf7decae48cd110848b43850d8f0752",
+      "test.offsets.tsv": "d7a613a5da403b201568f6ca84e42df467af856e84c5b8228d5bd54a5825456c",
+      "train.bin": "9c631fa873a8643d85dc9656ae134be927daceea823409763b234be9de051e9f",
+      "train.offsets.tsv": "20e9cbfe2edcc38118f96d20d7c16b893266693b90a63814c833aa8e287296be",
+      "val.bin": "97fe753e6b2497b48fbe949bcf4cd2508012bcb8b4e152c908f2519a62d97bd5",
+      "val.offsets.tsv": "9cc0118c9d91e9bc021fb7c5fd5794e0d6f062a4ce6b955bc61aaf71b6be2e2e"
+    },
+    "layout": "flat, no header",
+    "merge_sha256": "06fa2360b041dc44f703f641be76f52a8866b2dee01d29236e1ae97d08c04c10",
+    "merges": 768,
+    "schema_version": 1,
+    "source_files": {
+      "ATTRIBUTION.txt": "7056ffe0556bdb4df984f23fb5e0224527b456e5b68ebda71dd7ad9ae9e5d3ae",
+      "document_index.jsonl": "94a4347a8d9fda31903cfc690238f59f04db2ed9bece445bdd20203442051661",
+      "test.jsonl": "f5cff26d8c56ec113304a0d4277d54d0b1ecf1ce9accb6b3ca2ded9ab2e7d8b8",
+      "test.offsets.tsv": "3802191e4570a05a65fe6ab3ba46f93693d01dda744cc35e858ee720d154b823",
+      "test.txt": "a557eb0634977f06079329e5c7fd55fa7a4b48c2cc93bdbd9f4de4e41a23c97d",
+      "train.jsonl": "c690d8f3bcf288e9d2c7e0ac3a187c238ef8f5f1eb8b80ebfa4dcf222dd9f099",
+      "train.offsets.tsv": "d831ced0c3fa4144620c7ddc5f21f0fa0dd88a5414530ed2168e763886a2b21e",
+      "train.txt": "058b7d2727d05058bfb94b49ce9c82635dbe1eafc40f4ed9ce1d16fafc1da4c0",
+      "val.jsonl": "fbe013bcebc791f56bde2eff5b36b0c3ff30a8ce18113bc836a4720c2ecddc3c",
+      "val.offsets.tsv": "6ae8e6f92b83c5b2c34ab186b5109856012ab21f91c2578ee359aac86dd0c0ec",
+      "val.txt": "1b929289fa668f243209ce33d0a8f42f314f8170b1968efeac00f1cd3d916f9a"
+    },
+    "splits": {
+      "test": {
+        "binary_bytes": 101898,
+        "bytes_per_token": 2.876975014229916,
+        "documents": 3,
+        "max_document_tokens": 31891,
+        "min_document_tokens": 3853,
+        "roundtrip_documents": 3,
+        "source_bytes": 146579,
+        "tokens": 50949,
+        "windows_context_256": 50181
+      },
+      "train": {
+        "binary_bytes": 1744624,
+        "bytes_per_token": 2.9519701666376252,
+        "documents": 64,
+        "max_document_tokens": 64630,
+        "min_document_tokens": 433,
+        "roundtrip_documents": 64,
+        "source_bytes": 2575039,
+        "tokens": 872312,
+        "windows_context_256": 855928
+      },
+      "val": {
+        "binary_bytes": 96250,
+        "bytes_per_token": 2.8999896103896106,
+        "documents": 4,
+        "max_document_tokens": 17729,
+        "min_document_tokens": 2069,
+        "roundtrip_documents": 4,
+        "source_bytes": 139562,
+        "tokens": 48125,
+        "windows_context_256": 47101
+      }
+    },
+    "stage": "frozen BPE dataset export",
+    "vocab_size": 1024
+  },
+  "report": {
+    "codec_sha256": "dc1d18981ac835eeec01afe292af680866c11325b9ba335df09f41fce39ffd3b",
+    "manifest_sha256": "b5c911a380ea025f293f75b9eadb12233c0fd2de8e57c1debab8e0e539ab4236",
+    "schema_version": 1,
+    "timing_scope": "single diagnostic pass; encode_seconds excludes I/O and model loading; roundtrip validation includes Python decoding and per-document hashes",
+    "timings": {
+      "test": {
+        "encode_bytes_per_second": 1765488.7828426755,
+        "encode_seconds": 0.0830246,
+        "roundtrip_validation_seconds": 0.02878549999149982,
+        "subprocess_wall_seconds": 0.13750019999861252
+      },
+      "train": {
+        "encode_bytes_per_second": 2643456.138746187,
+        "encode_seconds": 0.9741183,
+        "roundtrip_validation_seconds": 0.3304383999929996,
+        "subprocess_wall_seconds": 1.0607279999967432
+      },
+      "val": {
+        "encode_bytes_per_second": 2438586.283236095,
+        "encode_seconds": 0.0572307,
+        "roundtrip_validation_seconds": 0.026805499990587123,
+        "subprocess_wall_seconds": 0.11368660000152886
+      }
+    }
+  },
+  "validation": {
+    "byte_identical_output_files": 8,
+    "ctest_passed": 5,
+    "ctest_total_seconds": 1.64,
+    "independent_exports": 2,
+    "printed_manifests_equal": 4,
+    "prompt": {
+      "exact_roundtrip": true,
+      "text": "La selecci\u00f3n boliviana de f\u00fatbol",
+      "tokens": [
+        445,
+        475,
+        98,
+        867,
+        275,
+        328,
+        102,
+        962
+      ],
+      "utf8_bytes": 34
+    },
+    "python_tests_passed": 41,
+    "python_total_seconds": 5.004,
+    "verify_only_passed": true
+  }
+}
