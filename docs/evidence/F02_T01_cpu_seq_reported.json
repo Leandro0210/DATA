@@ -1,0 +1,32 @@
+{
+  "backend": "cpu_seq",
+  "documents": 64,
+  "vocab_size": 1024,
+  "merges": 768,
+  "input_tokens": 2575039,
+  "output_tokens": 872312,
+  "histogram_seconds": 2.291927300000001,
+  "argmax_seconds": 0.4445054999999997,
+  "compact_seconds": 0.6656362000000003,
+  "training_seconds": 3.4047464,
+  "subprocess_wall_seconds": 7.734038999988115,
+  "schema_version": 1,
+  "input_train_sha256": "058b7d2727d05058bfb94b49ce9c82635dbe1eafc40f4ed9ce1d16fafc1da4c0",
+  "input_offsets_sha256": "d831ced0c3fa4144620c7ddc5f21f0fa0dd88a5414530ed2168e763886a2b21e",
+  "merge_sha256": "06fa2360b041dc44f703f641be76f52a8866b2dee01d29236e1ae97d08c04c10",
+  "compression_ratio_bytes_per_token": 2.9519701666376252,
+  "repeat_verified": true,
+  "repeat_metrics": {
+    "backend": "cpu_seq",
+    "documents": 64,
+    "vocab_size": 1024,
+    "merges": 768,
+    "input_tokens": 2575039,
+    "output_tokens": 872312,
+    "histogram_seconds": 2.2510300000000005,
+    "argmax_seconds": 0.4306339,
+    "compact_seconds": 0.6912164000000008,
+    "training_seconds": 3.3753018,
+    "subprocess_wall_seconds": 3.4787185000022873
+  }
+}
