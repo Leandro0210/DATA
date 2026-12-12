@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "base_merge": "508ebbb",
+  "terminal_log_sha256": "84834e7da0c6dae7e261580f0bbbb50c0443b1a4285ebbe6b23498ea47f169e1",
+  "windows_report": {
+    "schema_version": 1,
+    "platform": "Windows-10-10.0.26300-SP0",
+    "python": "3.11.9",
+    "executable_sha256": "1a98291f3b4c647310ab0d11c656b229362bf8ec8ff5f48da22fb45fb96bb56f",
+    "input_manifest_sha256": "e7af3cc25785640c53cd1ba6eae8467d1ffb293cdb1d4b3df75bdcadf5a53164",
+    "source_sha256_lf": {
+      "CMakeLists.txt": "4c55a1af9bbe9fae68c2a2582787afb46f3e9608b4b477fd1796f4284fad4bc5",
+      "include/data/config.hpp": "4e57472fec3eb650787844594b4551b5475a45b8b26e5f24e147b101094b8667",
+      "src/core/config.cpp": "eb45e7adac3615cb7bc4676c5b71da9f27c2c0fcb10386af6f674865615d171f",
+      "include/data/weights.hpp": "1e43540031c849d90281374791b20eee82afe142f24ee2d0924cfee4d0eb139c",
+      "src/inference/weights.cpp": "5353db449e66be9e9eb0c45b2a25ad2a22dd522e3936d63009603a4c08390c23",
+      "src/inference/weights_cli.cpp": "d6e2291f585711aa37d4457a375cf6090d2edaf34e1ec30e0a04ac5175efc7dc",
+      "tests/unit/test_weights.cpp": "730f96998f505f6bd863f166666c8a3ade448b196820fe31efe87cd007008546",
+      "scripts/verify_tllm_loader.py": "eac5f56606c4163835d815ad98b2c5bbca900daa08e788c128955c4bb828c2a9"
+    },
+    "models": {
+      "trained": {
+        "config": {
+          "vocab_size": 1024,
+          "d_model": 256,
+          "n_layers": 6,
+          "n_heads": 4,
+          "context": 256,
+          "conv_width": 4,
+          "window": 0
+        },
+        "parameters": 5077504,
+        "bytes": 20310052,
+        "tensors_verified": 100,
+        "weights_sha256": "01bf50b1e6af6ef517625fe23d6f5b98406fa9db920557b16b8f3d4984b40b3a",
+        "roundtrip_sha256": "01bf50b1e6af6ef517625fe23d6f5b98406fa9db920557b16b8f3d4984b40b3a"
+      },
+      "tiny_random": {
+        "config": {
+          "vocab_size": 1024,
+          "d_model": 32,
+          "n_layers": 2,
+          "n_heads": 4,
+          "context": 32,
+          "conv_width": 4,
+          "window": 0
+        },
+        "parameters": 59712,
+        "bytes": 238884,
+        "tensors_verified": 36,
+        "weights_sha256": "5956f4daa6134435cb09ec264b45774dcaaa8f6fe008f5bdc6e5cbd518698e02",
+        "roundtrip_sha256": "5956f4daa6134435cb09ec264b45774dcaaa8f6fe008f5bdc6e5cbd518698e02"
+      },
+      "tiny_window8": {
+        "config": {
+          "vocab_size": 1024,
+          "d_model": 32,
+          "n_layers": 2,
+          "n_heads": 4,
+          "context": 32,
+          "conv_width": 4,
+          "window": 8
+        },
+        "parameters": 59712,
+        "bytes": 238884,
+        "tensors_verified": 36,
+        "weights_sha256": "24c49143628272645f366bc77fdb444c89050d51af5ea1a600946a23f97cc61a",
+        "roundtrip_sha256": "24c49143628272645f366bc77fdb444c89050d51af5ea1a600946a23f97cc61a"
+      }
+    },
+    "total_tensors_verified": 172
+  },
+  "linux_report_sha256_lf": "d029100a1925d2175facec1d0e10592206dac07a1cf198baa6c31600d4970068",
+  "windows_tests_reported": {
+    "ctest_passed": 6,
+    "ctest_total": 6,
+    "ctest_seconds": 2.65,
+    "python_passed": 41,
+    "python_total": 41,
+    "python_seconds": 5.692
+  },
+  "artifact_audit_sha256": {
+    "trained/weights_audit.json": "6aa62a87188ef349ceb0cc471615b32c47c72d6e8e05f5222a51eff6b18aa24e",
+    "tiny_random/weights_audit.json": "44b4c77807ab214ceb8615063650b5c6e88a7cd29c855445ee202c699f9391a9",
+    "tiny_window8/weights_audit.json": "ed17564c4ed7f166ee0b78b9a1780b8b021c7b175f7699ca7d72ae3d550e9aba"
+  }
+}

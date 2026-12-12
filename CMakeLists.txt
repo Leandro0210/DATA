@@ -92,3 +92,14 @@ endif()
 # F02-T05: frozen-model prompt and corpus codec.
 add_executable(data_bpe_codec src/tokenizer/bpe_codec_cli.cpp)
 target_link_libraries(data_bpe_codec PRIVATE data_bpe)
+
+# F04-T01: shared inference weights, independent of PyTorch/CUDA.
+add_library(data_weights src/inference/weights.cpp)
+target_link_libraries(data_weights PUBLIC data_core)
+add_executable(data_weights_info src/inference/weights_cli.cpp)
+target_link_libraries(data_weights_info PRIVATE data_weights)
+if(BUILD_TESTING)
+  add_executable(test_weights tests/unit/test_weights.cpp)
+  target_link_libraries(test_weights PRIVATE data_weights)
+  add_test(NAME inference.tllm_weights COMMAND test_weights)
+endif()
