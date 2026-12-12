@@ -42,3 +42,6 @@ Colab CPU, PyTorch 2.14.1+cu130, 2 threads; 6/6 tests; 3 TLLM models, 172 tensor
 
 ## F04-T01 — Loader correctness (2026-12-12)
 Windows MinGW Release: CTest 6/6, Python 41/41. Linux diagnostic 5/5 CTest, 41/41 Python and synthetic UBSan PASS. Three frozen TLLM files, 172 tensors, 5196928 values: round-trip and per-tensor SHA-256 exact on both platforms. Eight source digests and manifest agree. Original reports and validation metadata in docs/evidence/F04_T01*. Correctness only, no load benchmark or inference.
+
+## F04-T02 — CPU mathematical correctness (2026-12-12)
+Windows Release CTest 7/7, Python 41/41; Linux Release diagnostic CTest 6/6, Python 41/41, synthetic UBSan PASS. Six model/prompt cases, 96 stages, 100928 scalars on both platforms. Max absolute error Windows 7.628330077835699e-6, Linux 6.6775280762598754e-6. Max combined tolerance fraction 0.0047491425056128715 and 0.004390058620000862 respectively. Eleven source digests, frozen fixture and model hashes agree. First block only plus diagnostic tied projection, no throughput inference claim.
