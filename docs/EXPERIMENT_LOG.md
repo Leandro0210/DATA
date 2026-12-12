@@ -33,3 +33,6 @@ Windows Release, vocabulario congelado, 71 documentos y 2861180 bytes. 971386 to
 
 ## F03-T01 - Transformer smoke and resume (2026-12-11 Bolivia / 2026-12-12 UTC)
 T4 FP32, 5077504 parameters, 4 steps batch 2 context 256, official pinned model. Windows 10 pass + 2 skipped, Colab 12/12. Baseline val 7.003827095, step 2 6.964178324, resumed step 4 6.918870926; perplexity 1100.838119 -> 1011.177655. 2048 prediction positions. No quality/throughput benchmark. Evidence docs/evidence/F03_T01_ColabEvidence.zip and F03_T01_validation.json. Checkpoint hashes reported, bytes not included. AMP and full run pending.
+
+## F03-T02 — Full GPU training (2026-12-11 Bolivia / 2026-12-12 UTC)
+Tesla T4, PyTorch 2.14.1+cu130, AMP FP16, batch32/context256, 3000 steps, 24 576 000 prediction positions; 0 AMP skips. Preflight independiente 8 pasos. 19/19 pruebas. Baseline validation loss 6.984643722, mejor 3.124548566 (paso 750, PPL 22.749623), final 4.447543216 (PPL 85.416835), train final 0.564391420. Evidencia de sobreajuste; seleccionar best exclusivamente por validation. Tiempo registrado 162.179517 s; wrapper 165.680193 s incluye evaluación y auditoría. Pico allocated 699.256 MiB/reserved 786 MiB. Una ejecución, no benchmark formal. Archivo best.pt verificado directamente, ckpt.pt final solo reportado; test excluido.

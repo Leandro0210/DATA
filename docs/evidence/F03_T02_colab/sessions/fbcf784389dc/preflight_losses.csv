@@ -1,0 +1,2 @@
+step,train_loss,val_loss,val_perplexity,lr,elapsed_s,tokens_seen,amp_skipped_steps
+8,6.980427801609039,6.972532081604004,1066.920863867289,8e-05,2.719320527999969,65536,0

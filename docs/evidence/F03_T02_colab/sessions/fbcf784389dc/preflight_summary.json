@@ -1,0 +1,46 @@
+{
+  "mode": "base",
+  "completed_steps": 8,
+  "parameters": 5077504,
+  "train_tokens": 872312,
+  "val_tokens": 48125,
+  "train_windows": 855928,
+  "val_windows": 47101,
+  "best_step": 8,
+  "best_val_loss": 6.972532081604004,
+  "best_val_perplexity": 1066.920863867289,
+  "amp_skipped_steps": 0,
+  "identity": {
+    "model": {
+      "vocab_size": 1024,
+      "d_model": 256,
+      "n_layers": 6,
+      "n_heads": 4,
+      "context": 256,
+      "conv_width": 4,
+      "window": 0
+    },
+    "training": {
+      "steps": 3000,
+      "batch": 32,
+      "lr": 0.001,
+      "min_lr": 0.0001,
+      "warmup": 100,
+      "weight_decay": 0.1,
+      "eval_every": 250,
+      "eval_batches": 20,
+      "seed": 1337,
+      "amp": true
+    },
+    "dataset_manifest_sha256": "b5c911a380ea025f293f75b9eadb12233c0fd2de8e57c1debab8e0e539ab4236",
+    "model_blob": "b6cb3c99684cc3a0dd9edf8de2d72ffad88b2115",
+    "device": "cuda",
+    "smoke": false,
+    "torch": "2.14.1+cu130",
+    "gpu": "Tesla T4",
+    "trainer_sha256": "03c4c727627265dbd8a97494f33a1952368af7f088785b30662a53f3bb41ef0a",
+    "sampler_sha256": "fd774722a2bfe6eae82259f3557b8bc3b859d2155b5dfc61a3ad47c6724d9f3d"
+  },
+  "checkpoint_sha256": "9343dc42b241bf59a4dfa9d20ae4a117d67b976dab786220fe687dff858c0d1e",
+  "best_sha256": "51269b5ffa152c30430b899b8c2a3338faf357c32f35172b25556a9c11ca95ad"
+}

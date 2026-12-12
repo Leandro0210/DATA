@@ -1,0 +1,168 @@
+test_audit_checkpoint_bytes (test_full_training.TestFullTraining.test_audit_checkpoint_bytes) ... ok
+test_bad_history (test_full_training.TestFullTraining.test_bad_history) ... ok
+test_best_is_not_last (test_full_training.TestFullTraining.test_best_is_not_last) ... ok
+test_chunk_boundaries (test_full_training.TestFullTraining.test_chunk_boundaries) ... ok
+test_missing_step (test_full_training.TestFullTraining.test_missing_step) ... ok
+test_pinned_sources (test_full_training.TestFullTraining.test_pinned_sources) ... ok
+test_wrong_best (test_full_training.TestFullTraining.test_wrong_best) ... ok
+test_batch_shift (test_training_pipeline.TestSplit.test_batch_shift) ... ok
+test_corruption (test_training_pipeline.TestSplit.test_corruption) ... ok
+test_document_digest (test_training_pipeline.TestSplit.test_document_digest) ... ok
+test_split (test_training_pipeline.TestSplit.test_split) ... ok
+test_test_reserved (test_training_pipeline.TestSplit.test_test_reserved) ... ok
+test_resume_smoke (test_training_pipeline.TestTrainer.test_resume_smoke) ... {"step": 2, "train_loss": 2.7589346170425415, "val_loss": 2.790449380874634, "val_perplexity": 16.28833782487354, "lr": 0.001, "elapsed_s": 0.4221458339999913, "tokens_seen": 16, "amp_skipped_steps": 0}
+{
+  "mode": "smoke",
+  "completed_steps": 2,
+  "parameters": 272,
+  "train_tokens": 16,
+  "val_tokens": 16,
+  "train_windows": 12,
+  "val_windows": 12,
+  "best_step": 2,
+  "best_val_loss": 2.790449380874634,
+  "best_val_perplexity": 16.28833782487354,
+  "amp_skipped_steps": 0,
+  "identity": {
+    "model": {
+      "vocab_size": 1024,
+      "d_model": 256,
+      "n_layers": 6,
+      "n_heads": 4,
+      "context": 4,
+      "conv_width": 4,
+      "window": 0
+    },
+    "training": {
+      "steps": 4,
+      "batch": 2,
+      "lr": 0.001,
+      "min_lr": 0.0001,
+      "warmup": 1,
+      "weight_decay": 0.1,
+      "eval_every": 2,
+      "eval_batches": 2,
+      "seed": 1337,
+      "amp": false
+    },
+    "dataset_manifest_sha256": "synthetic",
+    "model_blob": "b6cb3c99684cc3a0dd9edf8de2d72ffad88b2115",
+    "device": "cpu",
+    "smoke": true,
+    "torch": "2.14.1+cu130",
+    "gpu": null,
+    "trainer_sha256": "03c4c727627265dbd8a97494f33a1952368af7f088785b30662a53f3bb41ef0a",
+    "sampler_sha256": "fd774722a2bfe6eae82259f3557b8bc3b859d2155b5dfc61a3ad47c6724d9f3d"
+  },
+  "checkpoint_sha256": "71da09df29b2e4c34ee1090131899cdbd1f6654b8f569331b0a56fe7ae8522a9",
+  "best_sha256": "f1f7421d4576ac9e4f3678c1249af92cb542e096f98f67725af37d4da4af7199"
+}
+{"step": 4, "train_loss": 2.997239112854004, "val_loss": 2.78552782535553, "val_perplexity": 16.208370808421503, "lr": 0.0003250000000000001, "elapsed_s": 0.42705921199996055, "tokens_seen": 32, "amp_skipped_steps": 0}
+{
+  "mode": "smoke",
+  "completed_steps": 4,
+  "parameters": 272,
+  "train_tokens": 16,
+  "val_tokens": 16,
+  "train_windows": 12,
+  "val_windows": 12,
+  "best_step": 4,
+  "best_val_loss": 2.78552782535553,
+  "best_val_perplexity": 16.208370808421503,
+  "amp_skipped_steps": 0,
+  "identity": {
+    "model": {
+      "vocab_size": 1024,
+      "d_model": 256,
+      "n_layers": 6,
+      "n_heads": 4,
+      "context": 4,
+      "conv_width": 4,
+      "window": 0
+    },
+    "training": {
+      "steps": 4,
+      "batch": 2,
+      "lr": 0.001,
+      "min_lr": 0.0001,
+      "warmup": 1,
+      "weight_decay": 0.1,
+      "eval_every": 2,
+      "eval_batches": 2,
+      "seed": 1337,
+      "amp": false
+    },
+    "dataset_manifest_sha256": "synthetic",
+    "model_blob": "b6cb3c99684cc3a0dd9edf8de2d72ffad88b2115",
+    "device": "cpu",
+    "smoke": true,
+    "torch": "2.14.1+cu130",
+    "gpu": null,
+    "trainer_sha256": "03c4c727627265dbd8a97494f33a1952368af7f088785b30662a53f3bb41ef0a",
+    "sampler_sha256": "fd774722a2bfe6eae82259f3557b8bc3b859d2155b5dfc61a3ad47c6724d9f3d"
+  },
+  "checkpoint_sha256": "17c737f77d8c2df05a8dbf0c9f47cf9f2356fc281fabda39285cbc8e103a12ea",
+  "best_sha256": "8dd8653bd366cbd36251f2d3f3f95391b0ea8a264caeabfb64e2eed20a7eca58"
+}
+{"step": 2, "train_loss": 2.7589346170425415, "val_loss": 2.790449380874634, "val_perplexity": 16.28833782487354, "lr": 0.001, "elapsed_s": 0.007889248000026328, "tokens_seen": 16, "amp_skipped_steps": 0}
+{"step": 4, "train_loss": 2.997239112854004, "val_loss": 2.78552782535553, "val_perplexity": 16.208370808421503, "lr": 0.0003250000000000001, "elapsed_s": 0.02397584100003769, "tokens_seen": 32, "amp_skipped_steps": 0}
+{
+  "mode": "smoke",
+  "completed_steps": 4,
+  "parameters": 272,
+  "train_tokens": 16,
+  "val_tokens": 16,
+  "train_windows": 12,
+  "val_windows": 12,
+  "best_step": 4,
+  "best_val_loss": 2.78552782535553,
+  "best_val_perplexity": 16.208370808421503,
+  "amp_skipped_steps": 0,
+  "identity": {
+    "model": {
+      "vocab_size": 1024,
+      "d_model": 256,
+      "n_layers": 6,
+      "n_heads": 4,
+      "context": 4,
+      "conv_width": 4,
+      "window": 0
+    },
+    "training": {
+      "steps": 4,
+      "batch": 2,
+      "lr": 0.001,
+      "min_lr": 0.0001,
+      "warmup": 1,
+      "weight_decay": 0.1,
+      "eval_every": 2,
+      "eval_batches": 2,
+      "seed": 1337,
+      "amp": false
+    },
+    "dataset_manifest_sha256": "synthetic",
+    "model_blob": "b6cb3c99684cc3a0dd9edf8de2d72ffad88b2115",
+    "device": "cpu",
+    "smoke": true,
+    "torch": "2.14.1+cu130",
+    "gpu": null,
+    "trainer_sha256": "03c4c727627265dbd8a97494f33a1952368af7f088785b30662a53f3bb41ef0a",
+    "sampler_sha256": "fd774722a2bfe6eae82259f3557b8bc3b859d2155b5dfc61a3ad47c6724d9f3d"
+  },
+  "checkpoint_sha256": "7be6a1ea46ae50e6ec0829c90fe518bb84fdc76361b97fbaba2647b16fbe3884",
+  "best_sha256": "8dd8653bd366cbd36251f2d3f3f95391b0ea8a264caeabfb64e2eed20a7eca58"
+}
+ok
+test_exact_rank_mapping (test_training_pipeline.TestWindows.test_exact_rank_mapping) ... ok
+test_invalid_ranges (test_training_pipeline.TestWindows.test_invalid_ranges) ... ok
+test_invalid_rank (test_training_pipeline.TestWindows.test_invalid_rank) ... ok
+test_last_valid_position (test_training_pipeline.TestWindows.test_last_valid_position) ... ok
+test_lr (test_training_pipeline.TestWindows.test_lr) ... ok
+test_rng_replay (test_training_pipeline.TestWindows.test_rng_replay) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 8.264s
+
+OK
+
+EXIT_CODE=0
