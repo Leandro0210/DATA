@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "git_head": "36a66b9a6127a2319ff54404a4c6dd18023e3aed",
+  "git_dirty": true,
+  "dataset_manifest_sha256": "b5c911a380ea025f293f75b9eadb12233c0fd2de8e57c1debab8e0e539ab4236",
+  "files": {
+    "configs/training_base.json": "2f9e5ea67965d08d51ac59b8fa63b9a638d9d0692a4e7fd230a0e48fc72999b6",
+    "data/processed/football_small_v1_tokens/ATTRIBUTION.txt": "7056ffe0556bdb4df984f23fb5e0224527b456e5b68ebda71dd7ad9ae9e5d3ae",
+    "data/processed/football_small_v1_tokens/manifest.json": "b5c911a380ea025f293f75b9eadb12233c0fd2de8e57c1debab8e0e539ab4236",
+    "data/processed/football_small_v1_tokens/merges.tsv": "06fa2360b041dc44f703f641be76f52a8866b2dee01d29236e1ae97d08c04c10",
+    "data/processed/football_small_v1_tokens/train.bin": "9c631fa873a8643d85dc9656ae134be927daceea823409763b234be9de051e9f",
+    "data/processed/football_small_v1_tokens/train.offsets.tsv": "20e9cbfe2edcc38118f96d20d7c16b893266693b90a63814c833aa8e287296be",
+    "data/processed/football_small_v1_tokens/val.bin": "97fe753e6b2497b48fbe949bcf4cd2508012bcb8b4e152c908f2519a62d97bd5",
+    "data/processed/football_small_v1_tokens/val.offsets.tsv": "9cc0118c9d91e9bc021fb7c5fd5794e0d6f062a4ce6b955bc61aaf71b6be2e2e",
+    "docs/F03_T01_TRAINING.md": "d6b9ab0114debd7fe1a65cbffb36450b6c83b2297816079bcd768efb1e8dcc9d",
+    "docs/evidence/F02_T05_export_reported.json": "2f2b313d6923c94c1c16410dc701b3ac4e5071318a03b1f359fcb13854ded4a5",
+    "notebooks/03_transformer_pipeline.ipynb": "71fb61dff8c6534272294453df23a672ac5d7b9544c66ceaa4b65093322c5c4b",
+    "reference/upstream/ec2/common/cuda_compat.h": "1d5fa1dafacbbd1eddb42ff6e3b4f7c707ddd50268d909b6f9990a122b92cad8",
+    "reference/upstream/final_project/reference/README.md": "2c2600d7bd58f0f7d96efc87f41b57358f304929bd0238f7b7343660808a23e8",
+    "reference/upstream/final_project/reference/bench_torch.py": "407320710419c003df7534466b02a2d98a7c4396355342a8550d7a9bc3ac48de",
+    "reference/upstream/final_project/reference/export.py": "b14055aaf2159b81ce2265f0c043a1683b27946ddbc56f7317a615db9a01d6eb",
+    "reference/upstream/final_project/reference/model.py": "f54dc8e6a7dee0f6c4409b9dd6998a37922042d6d2c65b1d09dbba3f2d4c8f97",
+    "reference/upstream/final_project/reference/train.py": "4f200e7323e8e35fcc2915d7e9773e7a360628bea6a4dbbf6ca87a08e8897451",
+    "reference/upstream/final_project/server_example/tiny_server.cpp": "c84220151fea10529acbdfea56ca210c2aa78682ac218f159b7753368cb9f53a",
+    "reference/upstream_manifest.json": "a92ded9bb342efcf21cc1515b80e5b21fe2ba9abc8683474644a66d469635c47",
+    "scripts/import_references.py": "52479dd38fb5591f3304b6cdb9b3b9f51055a0c44327844ad3d627d1a77941d2",
+    "scripts/package_training_colab.py": "ed479b891fc6dfab0b4e55540882e980c4d8e3bbc22195e0abca7a70cfad25b1",
+    "scripts/train_transformer.py": "03c4c727627265dbd8a97494f33a1952368af7f088785b30662a53f3bb41ef0a",
+    "scripts/training_data.py": "fd774722a2bfe6eae82259f3557b8bc3b859d2155b5dfc61a3ad47c6724d9f3d",
+    "tests/training/test_training_pipeline.py": "210a0954b96f1d456283fd26b65ec3be381389e3972d9d39b34653854e2f1c1c"
+  }
+}

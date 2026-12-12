@@ -1,0 +1,159 @@
+test_batch_shift (test_training_pipeline.TestSplit.test_batch_shift) ... ok
+test_corruption (test_training_pipeline.TestSplit.test_corruption) ... ok
+test_document_digest (test_training_pipeline.TestSplit.test_document_digest) ... ok
+test_split (test_training_pipeline.TestSplit.test_split) ... ok
+test_test_reserved (test_training_pipeline.TestSplit.test_test_reserved) ... ok
+test_resume_smoke (test_training_pipeline.TestTrainer.test_resume_smoke) ... {"step": 2, "train_loss": 2.7589346170425415, "val_loss": 2.790449380874634, "val_perplexity": 16.28833782487354, "lr": 0.001, "elapsed_s": 0.34300309200000356, "tokens_seen": 16, "amp_skipped_steps": 0}
+{
+  "mode": "smoke",
+  "completed_steps": 2,
+  "parameters": 272,
+  "train_tokens": 16,
+  "val_tokens": 16,
+  "train_windows": 12,
+  "val_windows": 12,
+  "best_step": 2,
+  "best_val_loss": 2.790449380874634,
+  "best_val_perplexity": 16.28833782487354,
+  "amp_skipped_steps": 0,
+  "identity": {
+    "model": {
+      "vocab_size": 1024,
+      "d_model": 256,
+      "n_layers": 6,
+      "n_heads": 4,
+      "context": 4,
+      "conv_width": 4,
+      "window": 0
+    },
+    "training": {
+      "steps": 4,
+      "batch": 2,
+      "lr": 0.001,
+      "min_lr": 0.0001,
+      "warmup": 1,
+      "weight_decay": 0.1,
+      "eval_every": 2,
+      "eval_batches": 2,
+      "seed": 1337,
+      "amp": false
+    },
+    "dataset_manifest_sha256": "synthetic",
+    "model_blob": "b6cb3c99684cc3a0dd9edf8de2d72ffad88b2115",
+    "device": "cpu",
+    "smoke": true,
+    "torch": "2.14.1+cu130",
+    "gpu": null,
+    "trainer_sha256": "03c4c727627265dbd8a97494f33a1952368af7f088785b30662a53f3bb41ef0a",
+    "sampler_sha256": "fd774722a2bfe6eae82259f3557b8bc3b859d2155b5dfc61a3ad47c6724d9f3d"
+  },
+  "checkpoint_sha256": "fe02a47897161ecd1cf2d895b34e56bc42390579cfcb1c0e375a861ea3192c3e",
+  "best_sha256": "f1f7421d4576ac9e4f3678c1249af92cb542e096f98f67725af37d4da4af7199"
+}
+{"step": 4, "train_loss": 2.997239112854004, "val_loss": 2.78552782535553, "val_perplexity": 16.208370808421503, "lr": 0.0003250000000000001, "elapsed_s": 0.3455776880000485, "tokens_seen": 32, "amp_skipped_steps": 0}
+{
+  "mode": "smoke",
+  "completed_steps": 4,
+  "parameters": 272,
+  "train_tokens": 16,
+  "val_tokens": 16,
+  "train_windows": 12,
+  "val_windows": 12,
+  "best_step": 4,
+  "best_val_loss": 2.78552782535553,
+  "best_val_perplexity": 16.208370808421503,
+  "amp_skipped_steps": 0,
+  "identity": {
+    "model": {
+      "vocab_size": 1024,
+      "d_model": 256,
+      "n_layers": 6,
+      "n_heads": 4,
+      "context": 4,
+      "conv_width": 4,
+      "window": 0
+    },
+    "training": {
+      "steps": 4,
+      "batch": 2,
+      "lr": 0.001,
+      "min_lr": 0.0001,
+      "warmup": 1,
+      "weight_decay": 0.1,
+      "eval_every": 2,
+      "eval_batches": 2,
+      "seed": 1337,
+      "amp": false
+    },
+    "dataset_manifest_sha256": "synthetic",
+    "model_blob": "b6cb3c99684cc3a0dd9edf8de2d72ffad88b2115",
+    "device": "cpu",
+    "smoke": true,
+    "torch": "2.14.1+cu130",
+    "gpu": null,
+    "trainer_sha256": "03c4c727627265dbd8a97494f33a1952368af7f088785b30662a53f3bb41ef0a",
+    "sampler_sha256": "fd774722a2bfe6eae82259f3557b8bc3b859d2155b5dfc61a3ad47c6724d9f3d"
+  },
+  "checkpoint_sha256": "4d8f9e6d1032ca3ee6d5382f14fdcb10f6daad66e60536bbecf832942f0ead85",
+  "best_sha256": "8dd8653bd366cbd36251f2d3f3f95391b0ea8a264caeabfb64e2eed20a7eca58"
+}
+{"step": 2, "train_loss": 2.7589346170425415, "val_loss": 2.790449380874634, "val_perplexity": 16.28833782487354, "lr": 0.001, "elapsed_s": 0.0025666970000202127, "tokens_seen": 16, "amp_skipped_steps": 0}
+{"step": 4, "train_loss": 2.997239112854004, "val_loss": 2.78552782535553, "val_perplexity": 16.208370808421503, "lr": 0.0003250000000000001, "elapsed_s": 0.007201721000001271, "tokens_seen": 32, "amp_skipped_steps": 0}
+ok
+test_exact_rank_mapping (test_training_pipeline.TestWindows.test_exact_rank_mapping) ... ok
+test_invalid_ranges (test_training_pipeline.TestWindows.test_invalid_ranges) ... ok
+test_invalid_rank (test_training_pipeline.TestWindows.test_invalid_rank) ... ok
+test_last_valid_position (test_training_pipeline.TestWindows.test_last_valid_position) ... ok
+test_lr (test_training_pipeline.TestWindows.test_lr) ... ok
+test_rng_replay (test_training_pipeline.TestWindows.test_rng_replay) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 7.939s
+
+OK
+{
+  "mode": "smoke",
+  "completed_steps": 4,
+  "parameters": 272,
+  "train_tokens": 16,
+  "val_tokens": 16,
+  "train_windows": 12,
+  "val_windows": 12,
+  "best_step": 4,
+  "best_val_loss": 2.78552782535553,
+  "best_val_perplexity": 16.208370808421503,
+  "amp_skipped_steps": 0,
+  "identity": {
+    "model": {
+      "vocab_size": 1024,
+      "d_model": 256,
+      "n_layers": 6,
+      "n_heads": 4,
+      "context": 4,
+      "conv_width": 4,
+      "window": 0
+    },
+    "training": {
+      "steps": 4,
+      "batch": 2,
+      "lr": 0.001,
+      "min_lr": 0.0001,
+      "warmup": 1,
+      "weight_decay": 0.1,
+      "eval_every": 2,
+      "eval_batches": 2,
+      "seed": 1337,
+      "amp": false
+    },
+    "dataset_manifest_sha256": "synthetic",
+    "model_blob": "b6cb3c99684cc3a0dd9edf8de2d72ffad88b2115",
+    "device": "cpu",
+    "smoke": true,
+    "torch": "2.14.1+cu130",
+    "gpu": null,
+    "trainer_sha256": "03c4c727627265dbd8a97494f33a1952368af7f088785b30662a53f3bb41ef0a",
+    "sampler_sha256": "fd774722a2bfe6eae82259f3557b8bc3b859d2155b5dfc61a3ad47c6724d9f3d"
+  },
+  "checkpoint_sha256": "c5233ff4a37abd55ce3a5224c4d16cd9cc24a662d254b3f1e201a95227e96968",
+  "best_sha256": "8dd8653bd366cbd36251f2d3f3f95391b0ea8a264caeabfb64e2eed20a7eca58"
+}

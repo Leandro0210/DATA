@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "original_zip_sha256": "4437f750a6e0a382dee4081b8bf620a8a6be068a8b85ef1f2701d51ef9b4f367",
+  "evidence_sha256_lf": {
+    "COLAB_BUNDLE_MANIFEST.json": "33eefad4b1f1402cd5f6763d434af7790b2a556fc68b98a47f99ab047115a9c0",
+    "baseline.json": "0fb851b79e072ff50c4fd7bab4a6d72e1466d1dafb3277e4aa01657664bb424d",
+    "config.json": "01d1f6575df291ad374cef5e7bab4f33669228a6a835ab9a223125e3dfc139f2",
+    "environment.txt": "206775f5b50f45e3c10b4aef63c4aa8af6b0f787a3e8d6a4a7ffdd6f888ff6bc",
+    "first_baseline.json": "0fb851b79e072ff50c4fd7bab4a6d72e1466d1dafb3277e4aa01657664bb424d",
+    "first_config.json": "01d1f6575df291ad374cef5e7bab4f33669228a6a835ab9a223125e3dfc139f2",
+    "first_history.json": "24e0d4ba4abf51a3eb53ec440e2db4db37d8a1f2129fea8aa873724d4d94452b",
+    "first_summary.json": "e0c71e7656ac9a452bd1b7ad6da7290aa43beeb24e437890a0e21407b514b998",
+    "gpu.txt": "532cff3fabd666f72bd20b037dc042ca7d4ffe294ce43a162a52cb1f49d2d43c",
+    "history.json": "e2143602f519628aecadc17cae47c1fd42aab6162248a10f47b671c92ff81ddc",
+    "losses.csv": "e15cf2f11036735b50758ad8325d74219814b2025fcaeae712e1b5d47e4e26f4",
+    "references.txt": "1858d4524b36490f54c7b612b57a5033d14e3fc15a15c7abdaa781080c665d4d",
+    "smoke_first.txt": "46f00655db2b7c3ae8e334c6f0625562b154f06af52cfd2f5d0a1686fe739e07",
+    "smoke_resume.txt": "53da0ae7f60830f6f3f8060ed2acab9550c0234ad10d09d1658cff90328780b2",
+    "summary.json": "7a7fe01b29d82dd4ed43d8e679dd0170f5ecea0ffab5f1e7ea2b5d245c145c12",
+    "tests.txt": "75b21b8c3703697fd676492ab7c57def5c7a54b9d0c91979efdbf739e35a657e"
+  },
+  "bundle_files": {
+    "configs/training_base.json": "2f9e5ea67965d08d51ac59b8fa63b9a638d9d0692a4e7fd230a0e48fc72999b6",
+    "data/processed/football_small_v1_tokens/ATTRIBUTION.txt": "7056ffe0556bdb4df984f23fb5e0224527b456e5b68ebda71dd7ad9ae9e5d3ae",
+    "data/processed/football_small_v1_tokens/manifest.json": "b5c911a380ea025f293f75b9eadb12233c0fd2de8e57c1debab8e0e539ab4236",
+    "data/processed/football_small_v1_tokens/merges.tsv": "06fa2360b041dc44f703f641be76f52a8866b2dee01d29236e1ae97d08c04c10",
+    "data/processed/football_small_v1_tokens/train.bin": "9c631fa873a8643d85dc9656ae134be927daceea823409763b234be9de051e9f",
+    "data/processed/football_small_v1_tokens/train.offsets.tsv": "20e9cbfe2edcc38118f96d20d7c16b893266693b90a63814c833aa8e287296be",
+    "data/processed/football_small_v1_tokens/val.bin": "97fe753e6b2497b48fbe949bcf4cd2508012bcb8b4e152c908f2519a62d97bd5",
+    "data/processed/football_small_v1_tokens/val.offsets.tsv": "9cc0118c9d91e9bc021fb7c5fd5794e0d6f062a4ce6b955bc61aaf71b6be2e2e",
+    "docs/F03_T01_TRAINING.md": "d6b9ab0114debd7fe1a65cbffb36450b6c83b2297816079bcd768efb1e8dcc9d",
+    "docs/evidence/F02_T05_export_reported.json": "2f2b313d6923c94c1c16410dc701b3ac4e5071318a03b1f359fcb13854ded4a5",
+    "notebooks/03_transformer_pipeline.ipynb": "71fb61dff8c6534272294453df23a672ac5d7b9544c66ceaa4b65093322c5c4b",
+    "reference/upstream/ec2/common/cuda_compat.h": "1d5fa1dafacbbd1eddb42ff6e3b4f7c707ddd50268d909b6f9990a122b92cad8",
+    "reference/upstream/final_project/reference/README.md": "2c2600d7bd58f0f7d96efc87f41b57358f304929bd0238f7b7343660808a23e8",
+    "reference/upstream/final_project/reference/bench_torch.py": "407320710419c003df7534466b02a2d98a7c4396355342a8550d7a9bc3ac48de",
+    "reference/upstream/final_project/reference/export.py": "b14055aaf2159b81ce2265f0c043a1683b27946ddbc56f7317a615db9a01d6eb",
+    "reference/upstream/final_project/reference/model.py": "f54dc8e6a7dee0f6c4409b9dd6998a37922042d6d2c65b1d09dbba3f2d4c8f97",
+    "reference/upstream/final_project/reference/train.py": "4f200e7323e8e35fcc2915d7e9773e7a360628bea6a4dbbf6ca87a08e8897451",
+    "reference/upstream/final_project/server_example/tiny_server.cpp": "c84220151fea10529acbdfea56ca210c2aa78682ac218f159b7753368cb9f53a",
+    "reference/upstream_manifest.json": "a92ded9bb342efcf21cc1515b80e5b21fe2ba9abc8683474644a66d469635c47",
+    "scripts/import_references.py": "52479dd38fb5591f3304b6cdb9b3b9f51055a0c44327844ad3d627d1a77941d2",
+    "scripts/package_training_colab.py": "ed479b891fc6dfab0b4e55540882e980c4d8e3bbc22195e0abca7a70cfad25b1",
+    "scripts/train_transformer.py": "03c4c727627265dbd8a97494f33a1952368af7f088785b30662a53f3bb41ef0a",
+    "scripts/training_data.py": "fd774722a2bfe6eae82259f3557b8bc3b859d2155b5dfc61a3ad47c6724d9f3d",
+    "tests/training/test_training_pipeline.py": "210a0954b96f1d456283fd26b65ec3be381389e3972d9d39b34653854e2f1c1c"
+  },
+  "windows": {
+    "tests_passed": 10,
+    "skipped": 2,
+    "seconds": 0.095,
+    "bundle_files": 24
+  },
+  "colab": {
+    "tests_passed": 12,
+    "seconds": 7.939,
+    "baseline": {
+      "step": 0,
+      "val_loss": 7.003827095031738,
+      "perplexity": 1100.8381190001928
+    },
+    "history": [
+      {
+        "step": 2,
+        "train_loss": 6.971266269683838,
+        "val_loss": 6.9641783237457275,
+        "val_perplexity": 1058.0451895495228,
+        "lr": 0.001,
+        "elapsed_s": 0.3333027769999717,
+        "tokens_seen": 1024,
+        "amp_skipped_steps": 0
+      },
+      {
+        "step": 4,
+        "train_loss": 6.942093133926392,
+        "val_loss": 6.91887092590332,
+        "val_perplexity": 1011.1776552657296,
+        "lr": 0.0003250000000000001,
+        "elapsed_s": 0.7008185710000134,
+        "tokens_seen": 2048,
+        "amp_skipped_steps": 0
+      }
+    ],
+    "first_summary": {
+      "mode": "smoke",
+      "completed_steps": 2,
+      "parameters": 5077504,
+      "train_tokens": 872312,
+      "val_tokens": 48125,
+      "train_windows": 855928,
+      "val_windows": 47101,
+      "best_step": 2,
+      "best_val_loss": 6.9641783237457275,
+      "best_val_perplexity": 1058.0451895495228,
+      "amp_skipped_steps": 0,
+      "identity": {
+        "model": {
+          "vocab_size": 1024,
+          "d_model": 256,
+          "n_layers": 6,
+          "n_heads": 4,
+          "context": 256,
+          "conv_width": 4,
+          "window": 0
+        },
+        "training": {
+          "steps": 4,
+          "batch": 2,
+          "lr": 0.001,
+          "min_lr": 0.0001,
+          "warmup": 1,
+          "weight_decay": 0.1,
+          "eval_every": 2,
+          "eval_batches": 2,
+          "seed": 1337,
+          "amp": false
+        },
+        "dataset_manifest_sha256": "b5c911a380ea025f293f75b9eadb12233c0fd2de8e57c1debab8e0e539ab4236",
+        "model_blob": "b6cb3c99684cc3a0dd9edf8de2d72ffad88b2115",
+        "device": "cuda",
+        "smoke": true,
+        "torch": "2.14.1+cu130",
+        "gpu": "Tesla T4",
+        "trainer_sha256": "03c4c727627265dbd8a97494f33a1952368af7f088785b30662a53f3bb41ef0a",
+        "sampler_sha256": "fd774722a2bfe6eae82259f3557b8bc3b859d2155b5dfc61a3ad47c6724d9f3d"
+      },
+      "checkpoint_sha256": "7c363d0efbdddd6d9b2617335de9608a4939d38d740ce8001a153543127d2e3c",
+      "best_sha256": "94140e874ad52ac685780ecdc291b00d877d729551122afd4613a821c2e9dff0"
+    },
+    "summary": {
+      "mode": "smoke",
+      "completed_steps": 4,
+      "parameters": 5077504,
+      "train_tokens": 872312,
+      "val_tokens": 48125,
+      "train_windows": 855928,
+      "val_windows": 47101,
+      "best_step": 4,
+      "best_val_loss": 6.91887092590332,
+      "best_val_perplexity": 1011.1776552657296,
+      "amp_skipped_steps": 0,
+      "identity": {
+        "model": {
+          "vocab_size": 1024,
+          "d_model": 256,
+          "n_layers": 6,
+          "n_heads": 4,
+          "context": 256,
+          "conv_width": 4,
+          "window": 0
+        },
+        "training": {
+          "steps": 4,
+          "batch": 2,
+          "lr": 0.001,
+          "min_lr": 0.0001,
+          "warmup": 1,
+          "weight_decay": 0.1,
+          "eval_every": 2,
+          "eval_batches": 2,
+          "seed": 1337,
+          "amp": false
+        },
+        "dataset_manifest_sha256": "b5c911a380ea025f293f75b9eadb12233c0fd2de8e57c1debab8e0e539ab4236",
+        "model_blob": "b6cb3c99684cc3a0dd9edf8de2d72ffad88b2115",
+        "device": "cuda",
+        "smoke": true,
+        "torch": "2.14.1+cu130",
+        "gpu": "Tesla T4",
+        "trainer_sha256": "03c4c727627265dbd8a97494f33a1952368af7f088785b30662a53f3bb41ef0a",
+        "sampler_sha256": "fd774722a2bfe6eae82259f3557b8bc3b859d2155b5dfc61a3ad47c6724d9f3d"
+      },
+      "checkpoint_sha256": "67444caa849b7239feca845810f838bfeff788cfdb1319bc3961e5f04474c4cc",
+      "best_sha256": "0b31d00cf2f392956a4c0778603fb09b4377cdb58d6cadf58312e6610523a77e"
+    }
+  },
+  "limitations": [
+    "No checkpoints in evidence ZIP; their digests are reported, not independently verified.",
+    "GPU resume demonstrated; bitwise equality with uninterrupted official GPU run not tested.",
+    "AMP and full batch 32 not tested.",
+    "Smoke is not a quality or throughput benchmark."
+  ]
+}

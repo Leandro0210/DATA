@@ -1,0 +1,8 @@
+OK existing: final_project/reference/model.py
+OK existing: final_project/reference/train.py
+OK existing: final_project/reference/export.py
+OK existing: final_project/reference/bench_torch.py
+OK existing: final_project/reference/README.md
+OK existing: final_project/server_example/tiny_server.cpp
+OK existing: ec2/common/cuda_compat.h
+PASS: 7 pinned course files
