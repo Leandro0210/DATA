@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "scope": "Linux CPU diagnostic, course header absent, no CUDA; sanitizers on synthetic fixtures only",
+  "commands": {
+    "configure": {
+      "command": "cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DUSE_CUDA=OFF -DREQUIRE_COURSE_REFERENCE=OFF",
+      "exit": 0,
+      "output": "CMake Warning at CMakeLists.txt:31 (message):\n  Reference unavailable; CUDA emulation test omitted (diagnostic only).\n\n\n-- Configuring done (0.0s)\n-- Generating done (0.1s)\n-- Build files have been written to: /tmp/f05repo/build\n"
+    },
+    "build": {
+      "command": "cmake --build build --parallel 4",
+      "exit": 0,
+      "output": "[  7%] Built target data_bpe\n[  7%] Built target data_core\n[ 21%] Built target test_bpe\n[ 21%] Built target data_bpe_cli\n[ 21%] Built target data_bpe_codec\n[ 21%] Built target data_bpe_mt\n[ 28%] Built target test_config\n[ 28%] Built target data_weights\n[ 31%] Built target data_info\n[ 35%] Built target data_bpe_mt_cli\n[ 45%] Built target data_cpu_ops\n[ 45%] Built target test_bpe_mt\n[ 45%] Built target test_weights\n[ 49%] Built target data_weights_info\n[ 52%] Built target data_cpu_ops_probe\n[ 63%] Built target test_cpu_ops\n[ 64%] Built target data_cpu_transformer\n[ 64%] Built target data_cpu_ops_mt\n[ 68%] Built target data_cpu_transformer_cli\n[ 71%] Built target data_cpu_ops_mt_probe\n[ 75%] Built target data_cpu_cache\n[ 78%] Built target test_cpu_transformer\n[ 84%] Built target test_cpu_ops_mt\n[ 82%] Building CXX object CMakeFiles/data_cpu_transformer_mt.dir/src/inference/cpu_transformer_mt.cpp.o\n[ 87%] Built target test_cpu_cache\n[ 91%] Built target data_cpu_cache_cli\n[ 92%] Linking CXX static library libdata_cpu_transformer_mt.a\n[ 92%] Built target data_cpu_transformer_mt\n[ 96%] Building CXX object CMakeFiles/test_cpu_transformer_mt.dir/tests/unit/test_cpu_transformer_mt.cpp.o\n[ 96%] Building CXX object CMakeFiles/data_cpu_transformer_mt_cli.dir/src/inference/cpu_transformer_mt_cli.cpp.o\n[ 98%] Linking CXX executable data_cpu_transformer_mt_cli\n[ 98%] Built target data_cpu_transformer_mt_cli\n[100%] Linking CXX executable test_cpu_transformer_mt\n[100%] Built target test_cpu_transformer_mt\n"
+    },
+    "ctest": {
+      "command": "ctest --test-dir build --output-on-failure",
+      "exit": 0,
+      "output": "Internal ctest changing into directory: /tmp/f05repo/build\nTest project /tmp/f05repo/build\n      Start  1: foundation.config\n 1/10 Test  #1: foundation.config ................   Passed    0.00 sec\n      Start  2: foundation.cli\n 2/10 Test  #2: foundation.cli ...................   Passed    0.00 sec\n      Start  3: bpe.cpu_sequential\n 3/10 Test  #3: bpe.cpu_sequential ...............   Passed    0.02 sec\n      Start  4: bpe.cpu_multithreaded\n 4/10 Test  #4: bpe.cpu_multithreaded ............   Passed    0.40 sec\n      Start  5: inference.tllm_weights\n 5/10 Test  #5: inference.tllm_weights ...........   Passed    0.01 sec\n      Start  6: inference.cpu_operations\n 6/10 Test  #6: inference.cpu_operations .........   Passed    0.00 sec\n      Start  7: inference.cpu_transformer\n 7/10 Test  #7: inference.cpu_transformer ........   Passed    0.00 sec\n      Start  8: inference.cpu_cache\n 8/10 Test  #8: inference.cpu_cache ..............   Passed    0.00 sec\n      Start  9: inference.cpu_operations_mt\n 9/10 Test  #9: inference.cpu_operations_mt ......   Passed    0.04 sec\n      Start 10: inference.cpu_transformer_mt\n10/10 Test #10: inference.cpu_transformer_mt .....   Passed    0.75 sec\n\n100% tests passed, 0 tests failed out of 10\n\nTotal Test time (real) =   1.23 sec\n"
+    },
+    "python": {
+      "command": "python -m unittest discover -s tests/unit -p 'test_*.py'",
+      "exit": 0,
+      "output": "...........API retry: HTTP Error 429: rate limit; waiting 30.0s\n..API retry: maxlag: ; waiting 10.0s\n..1 accepted | 9 bytes | 1\n{\n  \"schema_version\": 1,\n  \"created_at_utc\": \"2026-12-12T18:59:51.918537+00:00\",\n  \"source_api\": \"https://es.wikipedia.org/w/api.php\",\n  \"candidate_count\": 2,\n  \"snapshots\": 1,\n  \"accepted_documents\": 1,\n  \"excluded_short\": 0,\n  \"excluded_exact_duplicates\": 0,\n  \"text_bytes\": 9,\n  \"target_bytes\": 1000,\n  \"target_reached\": false,\n  \"min_article_bytes\": 1,\n  \"requests_this_run\": 1,\n  \"theme_counts\": {\n    \"clubes\": 1\n  },\n  \"stage\": \"raw acquisition, NOT a validated training corpus\"\n}\n2 accepted | 18 bytes | 2\n{\n  \"schema_version\": 1,\n  \"created_at_utc\": \"2026-12-12T18:59:51.920564+00:00\",\n  \"source_api\": \"https://es.wikipedia.org/w/api.php\",\n  \"candidate_count\": 2,\n  \"snapshots\": 2,\n  \"accepted_documents\": 2,\n  \"excluded_short\": 0,\n  \"excluded_exact_duplicates\": 0,\n  \"text_bytes\": 18,\n  \"target_bytes\": 1000,\n  \"target_reached\": false,\n  \"min_article_bytes\": 1,\n  \"requests_this_run\": 1,\n  \"theme_counts\": {\n    \"clubes\": 2\n  },\n  \"stage\": \"raw acquisition, NOT a validated training corpus\"\n}\n.Discovery 1: 2 candidates\nDiscovery 2: 2 candidates\n..............round 1/3 OK\nround 2/3 OK\nround 3/3 OK\n...........\n----------------------------------------------------------------------\nRan 41 tests in 5.927s\n\nOK\n"
+    },
+    "verifier": {
+      "command": "python scripts/verify_cpu_transformer_mt.py --out docs/evidence/F05_T02_transformer_mt_linux.json",
+      "exit": 0,
+      "output": "PASS: trained: all five worker counts, full forward, prefill, trace, greedy\nPASS: tiny_random: all five worker counts, full forward, prefill, trace, greedy\nPASS: tiny_window8: all five worker counts, full forward, prefill, trace, greedy\nPASS: 390 vectors, 399360 logits, 1638400 full logits, 80 greedy sequences, 1855 tokens; max abs PyTorch=1.33951294e-05, seq=0; report: docs/evidence/F05_T02_transformer_mt_linux.json\n"
+    },
+    "ubsan": {
+      "compile_command": "g++ -std=c++17 -O1 -g -fsanitize=undefined -fno-sanitize-recover=undefined -pthread -Iinclude src/core/config.cpp src/inference/weights.cpp src/inference/cpu_ops.cpp src/inference/cpu_transformer.cpp src/inference/cpu_cache.cpp src/inference/thread_pool.cpp src/inference/cpu_ops_mt.cpp src/inference/cpu_transformer_mt.cpp tests/unit/test_cpu_transformer_mt.cpp -o /tmp/f05t02_ubsan",
+      "compile_exit": 0,
+      "run_command": "/tmp/f05t02_ubsan",
+      "run_exit": 0,
+      "output": "PASS: 45 worker/width/window combinations, concurrent states, all splits, invalid input, reset, context and greedy\n",
+      "binary_sha256": "0996ede9e957cf7c775b147c0d46c9404b7de4ac205dcdd69ef95037b6468bdc"
+    },
+    "tsan": {
+      "compile_command": "g++ -std=c++17 -O1 -g -fsanitize=thread -pthread -Iinclude src/core/config.cpp src/inference/weights.cpp src/inference/cpu_ops.cpp src/inference/cpu_transformer.cpp src/inference/cpu_cache.cpp src/inference/thread_pool.cpp src/inference/cpu_ops_mt.cpp src/inference/cpu_transformer_mt.cpp tests/unit/test_cpu_transformer_mt.cpp -o /tmp/f05t02_tsan",
+      "compile_exit": 0,
+      "run_command": "timeout 40 /tmp/f05t02_tsan",
+      "run_exit": 0,
+      "output": "PASS: 45 worker/width/window combinations, concurrent states, all splits, invalid input, reset, context and greedy\n",
+      "binary_sha256": "ab950fb4a362ddd9111c0fa63195a03f35364d1431cb2fdb700d671c6607b6cc"
+    },
+    "strict": {
+      "compile_commands": [
+        "g++ -std=c++17 -O2 -Wall -Wextra -Wpedantic -Werror -Iinclude -c src/inference/cpu_transformer_mt.cpp -o /tmp/mt.o",
+        "g++ -std=c++17 -O2 -Wall -Wextra -Wpedantic -Werror -Iinclude -c src/inference/cpu_transformer_mt_cli.cpp -o /tmp/mtcli.o",
+        "g++ -std=c++17 -O2 -Wall -Wextra -Wpedantic -Werror -Iinclude -c tests/unit/test_cpu_transformer_mt.cpp -o /tmp/mttest.o"
+      ],
+      "exit": 0,
+      "output": "No compiler diagnostics for these three translation units."
+    }
+  }
+}
