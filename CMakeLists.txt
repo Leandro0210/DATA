@@ -164,3 +164,18 @@ endif()
 # F05-T03: in-process controlled CPU scaling measurements.
 add_executable(data_cpu_benchmark src/inference/cpu_benchmark.cpp)
 target_link_libraries(data_cpu_benchmark PRIVATE data_cpu_cache data_cpu_transformer_mt)
+
+# F06-T01: own naive FP32 CUDA primitives; GPU weights and activations.
+if(USE_CUDA)
+  add_library(data_cuda_ops src/inference/cuda_ops.cu)
+  target_link_libraries(data_cuda_ops PUBLIC data_weights)
+  target_compile_options(data_cuda_ops PRIVATE $<$<COMPILE_LANGUAGE:CUDA>:--fmad=false>)
+  add_executable(data_cuda_ops_probe src/inference/cuda_ops_probe.cpp)
+  target_link_libraries(data_cuda_ops_probe PRIVATE data_cuda_ops data_cpu_ops)
+  if(BUILD_TESTING)
+    add_executable(test_cuda_ops tests/cuda/test_cuda_ops.cpp)
+    target_link_libraries(test_cuda_ops PRIVATE data_cuda_ops data_cpu_ops)
+    add_test(NAME inference.cuda_operations COMMAND test_cuda_ops)
+    set_tests_properties(inference.cuda_operations PROPERTIES TIMEOUT 120)
+  endif()
+endif()

@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "scope": "CPU-only regression and host syntax checks; no GPU tests",
+  "base_merge": "5fc6859",
+  "previous_source_hashes_verified": 37,
+  "ctest": {
+    "passed": 10,
+    "total": 10,
+    "seconds": 0.91,
+    "course_emulation": "omitted: header unavailable"
+  },
+  "python": {
+    "passed": 51,
+    "total": 51,
+    "seconds": 5.443
+  },
+  "host_cpp_syntax": "PASS: g++ C++17 -Wall -Wextra -Wpedantic -Werror -fsyntax-only",
+  "frozen_expected_gpu_stages": 90,
+  "frozen_expected_values_per_comparison": 97920,
+  "gpu_validation": "pending"
+}
