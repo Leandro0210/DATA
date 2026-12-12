@@ -1,0 +1,870 @@
+{
+  "schema_version": 1,
+  "completed_steps": 3000,
+  "best_step": 750,
+  "best_val_loss": 3.1245485663414003,
+  "best_val_perplexity": 22.749622829612605,
+  "amp_skipped_steps": 0,
+  "optimizer_updates": 3000,
+  "dataset_manifest_sha256": "b5c911a380ea025f293f75b9eadb12233c0fd2de8e57c1debab8e0e539ab4236",
+  "parameters": 5077504,
+  "tensors": [
+    {
+      "name": "tok_emb.weight",
+      "shape": [
+        1024,
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 262144
+    },
+    {
+      "name": "pos_emb.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 65536
+    },
+    {
+      "name": "blocks.0.ln1.weight",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    },
+    {
+      "name": "blocks.0.ln1.bias",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    },
+    {
+      "name": "blocks.0.conv.weight",
+      "shape": [
+        256,
+        4
+      ],
+      "dtype": "torch.float32",
+      "numel": 1024
+    },
+    {
+      "name": "blocks.0.conv.bias",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    },
+    {
+      "name": "blocks.0.ln2.weight",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    },
+    {
+      "name": "blocks.0.ln2.bias",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    },
+    {
+      "name": "blocks.0.attn.qkv.weight",
+      "shape": [
+        768,
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 196608
+    },
+    {
+      "name": "blocks.0.attn.qkv.bias",
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32",
+      "numel": 768
+    },
+    {
+      "name": "blocks.0.attn.proj.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 65536
+    },
+    {
+      "name": "blocks.0.attn.proj.bias",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    },
+    {
+      "name": "blocks.0.ln3.weight",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    },
+    {
+      "name": "blocks.0.ln3.bias",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    },
+    {
+      "name": "blocks.0.fc1.weight",
+      "shape": [
+        1024,
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 262144
+    },
+    {
+      "name": "blocks.0.fc1.bias",
+      "shape": [
+        1024
+      ],
+      "dtype": "torch.float32",
+      "numel": 1024
+    },
+    {
+      "name": "blocks.0.fc2.weight",
+      "shape": [
+        256,
+        1024
+      ],
+      "dtype": "torch.float32",
+      "numel": 262144
+    },
+    {
+      "name": "blocks.0.fc2.bias",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    },
+    {
+      "name": "blocks.1.ln1.weight",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    },
+    {
+      "name": "blocks.1.ln1.bias",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    },
+    {
+      "name": "blocks.1.conv.weight",
+      "shape": [
+        256,
+        4
+      ],
+      "dtype": "torch.float32",
+      "numel": 1024
+    },
+    {
+      "name": "blocks.1.conv.bias",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    },
+    {
+      "name": "blocks.1.ln2.weight",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    },
+    {
+      "name": "blocks.1.ln2.bias",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    },
+    {
+      "name": "blocks.1.attn.qkv.weight",
+      "shape": [
+        768,
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 196608
+    },
+    {
+      "name": "blocks.1.attn.qkv.bias",
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32",
+      "numel": 768
+    },
+    {
+      "name": "blocks.1.attn.proj.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 65536
+    },
+    {
+      "name": "blocks.1.attn.proj.bias",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    },
+    {
+      "name": "blocks.1.ln3.weight",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    },
+    {
+      "name": "blocks.1.ln3.bias",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    },
+    {
+      "name": "blocks.1.fc1.weight",
+      "shape": [
+        1024,
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 262144
+    },
+    {
+      "name": "blocks.1.fc1.bias",
+      "shape": [
+        1024
+      ],
+      "dtype": "torch.float32",
+      "numel": 1024
+    },
+    {
+      "name": "blocks.1.fc2.weight",
+      "shape": [
+        256,
+        1024
+      ],
+      "dtype": "torch.float32",
+      "numel": 262144
+    },
+    {
+      "name": "blocks.1.fc2.bias",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    },
+    {
+      "name": "blocks.2.ln1.weight",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    },
+    {
+      "name": "blocks.2.ln1.bias",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    },
+    {
+      "name": "blocks.2.conv.weight",
+      "shape": [
+        256,
+        4
+      ],
+      "dtype": "torch.float32",
+      "numel": 1024
+    },
+    {
+      "name": "blocks.2.conv.bias",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    },
+    {
+      "name": "blocks.2.ln2.weight",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    },
+    {
+      "name": "blocks.2.ln2.bias",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    },
+    {
+      "name": "blocks.2.attn.qkv.weight",
+      "shape": [
+        768,
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 196608
+    },
+    {
+      "name": "blocks.2.attn.qkv.bias",
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32",
+      "numel": 768
+    },
+    {
+      "name": "blocks.2.attn.proj.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 65536
+    },
+    {
+      "name": "blocks.2.attn.proj.bias",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    },
+    {
+      "name": "blocks.2.ln3.weight",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    },
+    {
+      "name": "blocks.2.ln3.bias",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    },
+    {
+      "name": "blocks.2.fc1.weight",
+      "shape": [
+        1024,
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 262144
+    },
+    {
+      "name": "blocks.2.fc1.bias",
+      "shape": [
+        1024
+      ],
+      "dtype": "torch.float32",
+      "numel": 1024
+    },
+    {
+      "name": "blocks.2.fc2.weight",
+      "shape": [
+        256,
+        1024
+      ],
+      "dtype": "torch.float32",
+      "numel": 262144
+    },
+    {
+      "name": "blocks.2.fc2.bias",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    },
+    {
+      "name": "blocks.3.ln1.weight",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    },
+    {
+      "name": "blocks.3.ln1.bias",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    },
+    {
+      "name": "blocks.3.conv.weight",
+      "shape": [
+        256,
+        4
+      ],
+      "dtype": "torch.float32",
+      "numel": 1024
+    },
+    {
+      "name": "blocks.3.conv.bias",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    },
+    {
+      "name": "blocks.3.ln2.weight",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    },
+    {
+      "name": "blocks.3.ln2.bias",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    },
+    {
+      "name": "blocks.3.attn.qkv.weight",
+      "shape": [
+        768,
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 196608
+    },
+    {
+      "name": "blocks.3.attn.qkv.bias",
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32",
+      "numel": 768
+    },
+    {
+      "name": "blocks.3.attn.proj.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 65536
+    },
+    {
+      "name": "blocks.3.attn.proj.bias",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    },
+    {
+      "name": "blocks.3.ln3.weight",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    },
+    {
+      "name": "blocks.3.ln3.bias",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    },
+    {
+      "name": "blocks.3.fc1.weight",
+      "shape": [
+        1024,
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 262144
+    },
+    {
+      "name": "blocks.3.fc1.bias",
+      "shape": [
+        1024
+      ],
+      "dtype": "torch.float32",
+      "numel": 1024
+    },
+    {
+      "name": "blocks.3.fc2.weight",
+      "shape": [
+        256,
+        1024
+      ],
+      "dtype": "torch.float32",
+      "numel": 262144
+    },
+    {
+      "name": "blocks.3.fc2.bias",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    },
+    {
+      "name": "blocks.4.ln1.weight",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    },
+    {
+      "name": "blocks.4.ln1.bias",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    },
+    {
+      "name": "blocks.4.conv.weight",
+      "shape": [
+        256,
+        4
+      ],
+      "dtype": "torch.float32",
+      "numel": 1024
+    },
+    {
+      "name": "blocks.4.conv.bias",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    },
+    {
+      "name": "blocks.4.ln2.weight",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    },
+    {
+      "name": "blocks.4.ln2.bias",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    },
+    {
+      "name": "blocks.4.attn.qkv.weight",
+      "shape": [
+        768,
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 196608
+    },
+    {
+      "name": "blocks.4.attn.qkv.bias",
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32",
+      "numel": 768
+    },
+    {
+      "name": "blocks.4.attn.proj.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 65536
+    },
+    {
+      "name": "blocks.4.attn.proj.bias",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    },
+    {
+      "name": "blocks.4.ln3.weight",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    },
+    {
+      "name": "blocks.4.ln3.bias",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    },
+    {
+      "name": "blocks.4.fc1.weight",
+      "shape": [
+        1024,
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 262144
+    },
+    {
+      "name": "blocks.4.fc1.bias",
+      "shape": [
+        1024
+      ],
+      "dtype": "torch.float32",
+      "numel": 1024
+    },
+    {
+      "name": "blocks.4.fc2.weight",
+      "shape": [
+        256,
+        1024
+      ],
+      "dtype": "torch.float32",
+      "numel": 262144
+    },
+    {
+      "name": "blocks.4.fc2.bias",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    },
+    {
+      "name": "blocks.5.ln1.weight",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    },
+    {
+      "name": "blocks.5.ln1.bias",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    },
+    {
+      "name": "blocks.5.conv.weight",
+      "shape": [
+        256,
+        4
+      ],
+      "dtype": "torch.float32",
+      "numel": 1024
+    },
+    {
+      "name": "blocks.5.conv.bias",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    },
+    {
+      "name": "blocks.5.ln2.weight",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    },
+    {
+      "name": "blocks.5.ln2.bias",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    },
+    {
+      "name": "blocks.5.attn.qkv.weight",
+      "shape": [
+        768,
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 196608
+    },
+    {
+      "name": "blocks.5.attn.qkv.bias",
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32",
+      "numel": 768
+    },
+    {
+      "name": "blocks.5.attn.proj.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 65536
+    },
+    {
+      "name": "blocks.5.attn.proj.bias",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    },
+    {
+      "name": "blocks.5.ln3.weight",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    },
+    {
+      "name": "blocks.5.ln3.bias",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    },
+    {
+      "name": "blocks.5.fc1.weight",
+      "shape": [
+        1024,
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 262144
+    },
+    {
+      "name": "blocks.5.fc1.bias",
+      "shape": [
+        1024
+      ],
+      "dtype": "torch.float32",
+      "numel": 1024
+    },
+    {
+      "name": "blocks.5.fc2.weight",
+      "shape": [
+        256,
+        1024
+      ],
+      "dtype": "torch.float32",
+      "numel": 262144
+    },
+    {
+      "name": "blocks.5.fc2.bias",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    },
+    {
+      "name": "ln_f.weight",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    },
+    {
+      "name": "ln_f.bias",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "numel": 256
+    }
+  ],
+  "artifacts": {
+    "ckpt.pt": {
+      "sha256": "2bcfbbeb0be248167490ab079b8e91a452e81b52a319562ab8da1995afc86957",
+      "bytes": 81399379
+    },
+    "best.pt": {
+      "sha256": "c7ed7cbfe363f8e5a400a0ece104261a1884218fa84ccc4b286c51d8f32b05e3",
+      "bytes": 20339575
+    }
+  },
+  "mode": "train",
+  "start_step": 0,
+  "resume": false,
+  "wall_seconds_this_invocation": 165.68019336099997,
+  "peak_allocated_bytes": 733222912,
+  "peak_reserved_bytes": 824180736,
+  "gpu_total_memory_bytes": 15637086208,
+  "gpu": "Tesla T4",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "source_sha256": {
+    "scripts/train_transformer.py": "03c4c727627265dbd8a97494f33a1952368af7f088785b30662a53f3bb41ef0a",
+    "scripts/training_data.py": "fd774722a2bfe6eae82259f3557b8bc3b859d2155b5dfc61a3ad47c6724d9f3d",
+    "configs/training_base.json": "2f9e5ea67965d08d51ac59b8fa63b9a638d9d0692a4e7fd230a0e48fc72999b6"
+  }
+}

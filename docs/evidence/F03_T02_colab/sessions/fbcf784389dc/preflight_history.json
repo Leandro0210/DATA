@@ -1,0 +1,12 @@
+[
+  {
+    "step": 8,
+    "train_loss": 6.980427801609039,
+    "val_loss": 6.972532081604004,
+    "val_perplexity": 1066.920863867289,
+    "lr": 8e-05,
+    "elapsed_s": 2.719320527999969,
+    "tokens_seen": 65536,
+    "amp_skipped_steps": 0
+  }
+]

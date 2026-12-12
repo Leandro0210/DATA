@@ -1,0 +1,6 @@
+Linux-6.6.159+-x86_64-with-glibc2.39 3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]
+2.14.1+cu130 13.0
+Tesla T4
+_CudaDeviceProperties(name='Tesla T4', major=7, minor=5, total_memory=14912MB, multi_processor_count=40, uuid=db4e644e-7d29-2d3a-5ab1-2c218dda8d01, pci_bus_id=0, pci_device_id=4, pci_domain_id=0, L2_cache_size=4MB)
+
+EXIT_CODE=0
