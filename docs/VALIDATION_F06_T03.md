@@ -1,0 +1,14 @@
+# F06-T03 — Validation (2026-12-12)
+
+Base main `7194bdd`, branch `feature/cuda-transformer-kv-cache`.
+
+F06-T03 PASS real T4 SM75: NVCC 13.0.88, driver 580.82.07, GCC 13.3.0, Python 3.13.18, Compute Sanitizer 2025.3.1.0. Colab 17/17 CTest (3.50 s), 57/57 Python (0.986 s); Windows CPU-only 11/11 CTest (2.79 s), 57/57 Python (7.151 s). 15/15 runner commands exit 0. Full CUDA naive Transformer with resident weights, per-request persistent KV/conv history, incremental decode and host greedy. 78 vectors (15 official, 14 incremental prefill, 14 cached prefill, 35 decode), 79872 logits per reference, 327680 additional full forward logits vs CPU, 16 greedy sequences/371 frozen IDs, 24 invalid CLI cases, nine synthetic width/window combinations. All 487424 scalar comparisons independently recomputed exactly from captured GPU/CPU logits and frozen PyTorch references; max abs PyTorch 1.1446596680286802e-5, CPU 9.499999999107445e-6, full CPU 1.2400000001022704e-5; max tolerance fractions 0.006310180467388625, 0.004490076368715185, 0.006086557692510024 respectively. All 78 argmax match. Full context last-row consistency checked from captures; repeat determinism reported by verifier. Synthetic memcheck/racecheck/initcheck and trained memcheck zero reported errors; trained trace 5120 finite logits, five argmax IDs match frozen football greedy continuation, position 12, cache 3164160 bytes. 28 source hashes, 11 frozen artifacts and 154/161 bundle members independently matched (143 raw, 11 newline-equivalent); seven course files absent locally, strict user audit required. Original ZIP retained, Colab executable hashes recorded but binaries not received. No formal performance claim.
+
+## Reproduction
+
+- `docs/evidence/F06_T03_ColabEvidence.zip`: original uploaded evidence (19 members), including raw logits, runner logs and manifest.
+- `docs/evidence/F06_T03_cuda_transformer_colab.json`: original report copy.
+- `docs/evidence/F06_T03_validation.json`: SHA-256 pins, numeric maxima, Windows terminal digest and reported counts.
+- `python -X utf8 scripts/verify_f06_t03_evidence.py`: strict offline audit; no CUDA or rebuild required. Local reconstruction used `--allow-missing-course` only because seven teacher files were absent; never use that option as merge gate.
+- 487424 comparisons count 79872 GPU/PyTorch + 79872 GPU/CPU + 327680 full GPU/CPU. Full matrices are not independently compared with PyTorch. The sanitized football trace is a distinct prompt, checked for finite logits, cache state and frozen argmax IDs, not claimed identical to another raw trace.
+- Greedy IDs are compared to frozen references, with CPU/GPU equality reported by the runner; invalid rejection and repeat results are recorded by the original verifier, not rerun in the offline audit. Sanitizer results apply only to executed scenarios. No changes to algorithms, weights or tolerances.

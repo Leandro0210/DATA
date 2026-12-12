@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "task": "F06-T03",
+  "base_merge": "7194bdd",
+  "base_feature_commit": "b81a005",
+  "merge_log_sha256": "5f52c3fb6a250f4b6004eb866d2434af21d3f01bf6367e101e83782d635627d4",
+  "scope": "CPU-only regression, serial host emulation and CPU surrogate verifier; no CUDA compilation or GPU execution",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.13.5",
+  "ctest": {
+    "passed": 10,
+    "total": 10,
+    "seconds": 1.11,
+    "course_emulation_omitted": true
+  },
+  "python_tests": {
+    "passed": 57,
+    "total": 57,
+    "seconds": 7.12
+  },
+  "host_strict_syntax": {
+    "passed": true,
+    "flags": "-std=c++17 -Wall -Wextra -Wpedantic -Werror -fsyntax-only",
+    "files": [
+      "src/inference/cuda_transformer_cli.cpp",
+      "tests/cuda/test_cuda_transformer.cpp"
+    ]
+  },
+  "serial_host_emulation": {
+    "passed": true,
+    "synthetic_combinations": 9,
+    "ubsan": true,
+    "method": "temporary launch syntax removal, one logical thread, CPU malloc/memcpy/free, no CUDA runtime"
+  },
+  "harness_cpu_surrogate": {
+    "vectors": 78,
+    "values_per_reference": 79872,
+    "full_values_vs_cpu": 327680,
+    "greedy_sequences": 16,
+    "greedy_tokens": 371,
+    "invalid": 24,
+    "raw_gpu_placeholder_equals_cpu": true,
+    "not_gpu_evidence": true
+  },
+  "prior_source_pins_verified": 20,
+  "prior_bundle_members_verified": 137,
+  "prior_course_members_missing_locally": 7,
+  "frozen_artifact_sha256": {
+    "manifest.json": "e7af3cc25785640c53cd1ba6eae8467d1ffb293cdb1d4b3df75bdcadf5a53164",
+    "trained/weights.bin": "01bf50b1e6af6ef517625fe23d6f5b98406fa9db920557b16b8f3d4984b40b3a",
+    "trained/reference.json": "5cd9a940ecbea1c1f6d8bab8c7707b35cdf913e48a76b5393f39605b61333ecc",
+    "trained/incremental_reference.json": "844b916760b8634766c41696f92c2dbda4360710866299079be5251c8d27551b",
+    "tiny_random/weights.bin": "5956f4daa6134435cb09ec264b45774dcaaa8f6fe008f5bdc6e5cbd518698e02",
+    "tiny_random/reference.json": "0865e4282affb2ebdc5e566952da785f76a33830eadb5364dc18ec98752a5f30",
+    "tiny_random/incremental_reference.json": "bd5b236654415c80a3d53af2d6f54ab7585f041433cdc00216e52c77143027c0",
+    "tiny_window8/weights.bin": "24c49143628272645f366bc77fdb444c89050d51af5ea1a600946a23f97cc61a",
+    "tiny_window8/reference.json": "5b994491d7e7640510a5bb7e51aedaa6410c458b02f09ace7378c6898a5e444a",
+    "tiny_window8/incremental_reference.json": "4833d632bb4bac73dc80a19874c29abadc39eefc8b0ce3a3f048073d72d4fafc",
+    "trained/generation.json": "340699c90625b5efd3a3806f78ee83aef81eee820504795cd7bee4ae066372aa"
+  },
+  "python_notebook_syntax_verified": true,
+  "nvcc_available": false,
+  "cuda_tests_executed": false,
+  "source_sha256_lf": {
+    "CMakeLists.txt": "94acb84360ede0c673ec128fb2e461e4ab5e7fcf827f73092eab079c9d4d276d",
+    "include/data/cuda_transformer.hpp": "426574dd0057cdb391190bf15422074621350916be2fe560766bc7ab6a86f718",
+    "src/inference/cuda_transformer.cu": "2c9f46f27d43588586aa67322b61a9bd71783ac54d3b728f85d53940511420cd",
+    "src/inference/cuda_transformer_cli.cpp": "d760a5ef6385403f3ec8210bcb1cd0af03ff2b882fb942c4aeadae34b2ecf602",
+    "tests/cuda/test_cuda_transformer.cpp": "1e917d297fdbb66b72cf95a0c9375ff9dc6919db081592239991b5569057353d",
+    "scripts/verify_cuda_transformer.py": "168970d4f0c3c7dac84e38e6ac14a532cf990a0c017e7b700f841be6dc712d76",
+    "scripts/package_cuda_transformer_colab.py": "11300d50cb79a252350eda2523e988663b19f197b7e55db5cb29b2b9d195284c",
+    "scripts/run_cuda_transformer_colab.py": "271f090e9ff27d8d20e3c27bc08646a3be5b8b84ff6c6b443fca8122b4c8faad",
+    "tests/unit/test_cuda_transformer_verifier.py": "4929dda33c5c73bc51d1f39b7830a74c050db53b415a0b7dee6cc1fe04699bb2",
+    "notebooks/08_cuda_transformer_naive.ipynb": "a3303f6840c6d0987697f8c915661e348bba169e97295d8469bf1d134129c857"
+  }
+}
