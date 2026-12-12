@@ -1,0 +1,2605 @@
+{
+  "schema_version": 1,
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "python": "3.13.18",
+  "atol": 0.001,
+  "rtol": 0.0001,
+  "executable_sha256": {
+    "data_cuda_transformer_cli": "01cf36f3483e86d9983cf4bcb0dba6ee1aeda85498879f55696d4228bc2897c1",
+    "data_cpu_transformer_cli": "d2256b9c8c7d7242dfa465477f6d3bf2f53b46f02fd23012ec698547872be289",
+    "data_cpu_cache_cli": "28500d858e4a386c9368c389386e0095d15286db0bc315fb64b86ea3520dd266"
+  },
+  "artifact_sha256": {
+    "manifest.json": "e7af3cc25785640c53cd1ba6eae8467d1ffb293cdb1d4b3df75bdcadf5a53164",
+    "trained/weights.bin": "01bf50b1e6af6ef517625fe23d6f5b98406fa9db920557b16b8f3d4984b40b3a",
+    "trained/reference.json": "5cd9a940ecbea1c1f6d8bab8c7707b35cdf913e48a76b5393f39605b61333ecc",
+    "trained/incremental_reference.json": "844b916760b8634766c41696f92c2dbda4360710866299079be5251c8d27551b",
+    "tiny_random/weights.bin": "5956f4daa6134435cb09ec264b45774dcaaa8f6fe008f5bdc6e5cbd518698e02",
+    "tiny_random/reference.json": "0865e4282affb2ebdc5e566952da785f76a33830eadb5364dc18ec98752a5f30",
+    "tiny_random/incremental_reference.json": "bd5b236654415c80a3d53af2d6f54ab7585f041433cdc00216e52c77143027c0",
+    "tiny_window8/weights.bin": "24c49143628272645f366bc77fdb444c89050d51af5ea1a600946a23f97cc61a",
+    "tiny_window8/reference.json": "5b994491d7e7640510a5bb7e51aedaa6410c458b02f09ace7378c6898a5e444a",
+    "tiny_window8/incremental_reference.json": "4833d632bb4bac73dc80a19874c29abadc39eefc8b0ce3a3f048073d72d4fafc",
+    "trained/generation.json": "340699c90625b5efd3a3806f78ee83aef81eee820504795cd7bee4ae066372aa"
+  },
+  "source_sha256_lf": {
+    "CMakeLists.txt": "94acb84360ede0c673ec128fb2e461e4ab5e7fcf827f73092eab079c9d4d276d",
+    "include/data/config.hpp": "4e57472fec3eb650787844594b4551b5475a45b8b26e5f24e147b101094b8667",
+    "src/core/config.cpp": "eb45e7adac3615cb7bc4676c5b71da9f27c2c0fcb10386af6f674865615d171f",
+    "include/data/weights.hpp": "1e43540031c849d90281374791b20eee82afe142f24ee2d0924cfee4d0eb139c",
+    "src/inference/weights.cpp": "5353db449e66be9e9eb0c45b2a25ad2a22dd522e3936d63009603a4c08390c23",
+    "include/data/cpu_ops.hpp": "0b49d67aafee5f393d976ed49071caf9c7893108e7af17094adc270d549d15d2",
+    "src/inference/cpu_ops.cpp": "bb96e61076ae63880121b1291cf514868dd8b2e26aa6bcd445191887e306be4f",
+    "include/data/cpu_transformer.hpp": "896edccac5bf6422ad4e2803de798256656f4ab8e0ea7a319b472e268f9470c8",
+    "src/inference/cpu_transformer.cpp": "af9275ff539b85b02e4aca8535c4d471a010585f90c35b7cd5701f0118b6d1b0",
+    "src/inference/cpu_transformer_cli.cpp": "e280df0492c0b08f9d31320cf55aff329487dd77124541efff93175ec6508a76",
+    "tests/unit/test_cpu_transformer.cpp": "fdd6b479ab7caee78a363881342251bcff17b79ac923479e13905acc78215d3f",
+    "scripts/verify_cpu_transformer.py": "2d0babdd1a4f199cf9b4cb34050159fcd7654c9fd62da3aa6971fa6515daf0c2",
+    "scripts/verify_cpu_ops.py": "a5d1fdd785bb1cb89a67a552992ccf89329da5992da032394b363cd03b442a62",
+    "scripts/verify_tllm_loader.py": "eac5f56606c4163835d815ad98b2c5bbca900daa08e788c128955c4bb828c2a9",
+    "include/data/cpu_cache.hpp": "9970a51ea43187d0c39dd1659e9dbc590843ab5d3d72c38a3662e598df4a8e31",
+    "src/inference/cpu_cache.cpp": "a8f09cdcb0c153b56a3ca80e920f7901e43a771943ddc7e75d79e98a4dd01c22",
+    "src/inference/cpu_cache_cli.cpp": "c7ebc7d50790227a91dce2829db5e64418f49ab187e38e701340c2e8f655f614",
+    "tests/unit/test_cpu_cache.cpp": "8ab3303e66455eba6eb85f1a8d87d4a4ef368c059a1412a85a548455eb8557a9",
+    "scripts/verify_cpu_cache.py": "cdb3274f04065d25a6bc3ff4bbb85cca043e4bd0d2f8c6060f4148b20513bad1",
+    "include/data/cuda_ops.hpp": "2ba8acdbb2948349fd27f5aecddaee6ce3a72e3c7d5820a9fadd24b245a031fd",
+    "src/inference/cuda_ops.cu": "e020c8e725c393e568c7038fcb0aa42c93953cad31835a2acbbb05b981c32f41",
+    "include/data/cuda_attention.hpp": "7a301718dfd82613f2afdcc04add69c8b1e537b5aeb5babaa063d40bcfd4d45c",
+    "src/inference/cuda_attention.cu": "3b36cd10cc7fb08dfc20b692b5ccd52b9c44e922ff79a95473f49157464317fd",
+    "include/data/cuda_transformer.hpp": "426574dd0057cdb391190bf15422074621350916be2fe560766bc7ab6a86f718",
+    "src/inference/cuda_transformer.cu": "2c9f46f27d43588586aa67322b61a9bd71783ac54d3b728f85d53940511420cd",
+    "src/inference/cuda_transformer_cli.cpp": "d760a5ef6385403f3ec8210bcb1cd0af03ff2b882fb942c4aeadae34b2ecf602",
+    "tests/cuda/test_cuda_transformer.cpp": "1e917d297fdbb66b72cf95a0c9375ff9dc6919db081592239991b5569057353d",
+    "scripts/verify_cuda_transformer.py": "168970d4f0c3c7dac84e38e6ac14a532cf990a0c017e7b700f841be6dc712d76"
+  },
+  "vectors": [
+    {
+      "model": "trained",
+      "family": "official",
+      "case": 0,
+      "position": 1,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 1.143732910158235e-05,
+        "rmse": 1.9101033649199354e-06,
+        "max_tolerance_fraction": 0.005553853898226028
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 5.700000000885552e-06,
+        "rmse": 9.516291223174023e-07,
+        "max_tolerance_fraction": 0.002753516147556115
+      },
+      "argmax": 305
+    },
+    {
+      "model": "trained",
+      "family": "official",
+      "case": 1,
+      "position": 8,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 8.110983886311374e-06,
+        "rmse": 2.062299975949427e-06,
+        "max_tolerance_fraction": 0.004545687694209795
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 5.719999999875824e-06,
+        "rmse": 9.622694315064508e-07,
+        "max_tolerance_fraction": 0.003237686504200455
+      },
+      "argmax": 305
+    },
+    {
+      "model": "trained",
+      "family": "official",
+      "case": 2,
+      "position": 32,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 7.644311523336e-06,
+        "rmse": 1.71638869925729e-06,
+        "max_tolerance_fraction": 0.0039568457682394535
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 7.700000001165108e-06,
+        "rmse": 1.2582905309307707e-06,
+        "max_tolerance_fraction": 0.0035550292188844595
+      },
+      "argmax": 407
+    },
+    {
+      "model": "trained",
+      "family": "official",
+      "case": 3,
+      "position": 128,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 6.6729785155317245e-06,
+        "rmse": 1.437057871748668e-06,
+        "max_tolerance_fraction": 0.004492728304968765
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 4.769999999432173e-06,
+        "rmse": 1.0443569445477855e-06,
+        "max_tolerance_fraction": 0.0032764890659038363
+      },
+      "argmax": 271
+    },
+    {
+      "model": "trained",
+      "family": "official",
+      "case": 4,
+      "position": 256,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 8.557421875110549e-06,
+        "rmse": 1.3011931508948501e-06,
+        "max_tolerance_fraction": 0.004574184052956636
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 7.16000000000605e-06,
+        "rmse": 1.474726194396821e-06,
+        "max_tolerance_fraction": 0.004490076368715185
+      },
+      "argmax": 463
+    },
+    {
+      "model": "trained",
+      "family": "incremental_prefill",
+      "case": 0,
+      "position": 1,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 5.2491357420692e-06,
+        "rmse": 1.22986393084427e-06,
+        "max_tolerance_fraction": 0.003348458946742698
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 5.2500000000677005e-06,
+        "rmse": 1.1154208415770751e-06,
+        "max_tolerance_fraction": 0.0029732824593421366
+      },
+      "argmax": 32
+    },
+    {
+      "model": "trained",
+      "family": "incremental_prefill",
+      "case": 1,
+      "position": 8,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 6.194219970723225e-06,
+        "rmse": 1.4419410242090717e-06,
+        "max_tolerance_fraction": 0.004108168474084641
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 5.010000000194026e-06,
+        "rmse": 1.2072854318769619e-06,
+        "max_tolerance_fraction": 0.0038980694702752693
+      },
+      "argmax": 312
+    },
+    {
+      "model": "trained",
+      "family": "incremental_prefill",
+      "case": 2,
+      "position": 32,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 7.612695313241602e-06,
+        "rmse": 1.579021761034892e-06,
+        "max_tolerance_fraction": 0.0044323808789842115
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 5.800000000277805e-06,
+        "rmse": 1.2407890765491334e-06,
+        "max_tolerance_fraction": 0.003006330248583759
+      },
+      "argmax": 959
+    },
+    {
+      "model": "trained",
+      "family": "incremental_prefill",
+      "case": 3,
+      "position": 128,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 6.679228516048852e-06,
+        "rmse": 1.2856839740172322e-06,
+        "max_tolerance_fraction": 0.003425900171833328
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 5.719999998987646e-06,
+        "rmse": 1.0456318604842809e-06,
+        "max_tolerance_fraction": 0.0029176898290716124
+      },
+      "argmax": 285
+    },
+    {
+      "model": "trained",
+      "family": "incremental_prefill",
+      "case": 4,
+      "position": 255,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 9.541608886109998e-06,
+        "rmse": 1.9368271552367344e-06,
+        "max_tolerance_fraction": 0.004945706327578236
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 7.630000000702353e-06,
+        "rmse": 1.1316663119079568e-06,
+        "max_tolerance_fraction": 0.00399201285638589
+      },
+      "argmax": 282
+    },
+    {
+      "model": "trained",
+      "family": "incremental_prefill",
+      "case": 5,
+      "position": 256,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 1.1446596680286802e-05,
+        "rmse": 2.149278383837877e-06,
+        "max_tolerance_fraction": 0.0061510085295964365
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 7.629999998925996e-06,
+        "rmse": 1.5651693088043644e-06,
+        "max_tolerance_fraction": 0.004119287615110737
+      },
+      "argmax": 316
+    },
+    {
+      "model": "trained",
+      "family": "cached_prefill",
+      "case": 0,
+      "position": 1,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 5.2491357420692e-06,
+        "rmse": 1.22986393084427e-06,
+        "max_tolerance_fraction": 0.003348458946742698
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 5.2500000000677005e-06,
+        "rmse": 1.1154208415770751e-06,
+        "max_tolerance_fraction": 0.0029732824593421366
+      },
+      "argmax": 32
+    },
+    {
+      "model": "trained",
+      "family": "decode",
+      "case": 0,
+      "position": 2,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 4.765815429408349e-06,
+        "rmse": 1.367304607861914e-06,
+        "max_tolerance_fraction": 0.0033903813224038164
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 3.3400000001293506e-06,
+        "rmse": 8.38873423898417e-07,
+        "max_tolerance_fraction": 0.0023405399882576866
+      },
+      "argmax": 281
+    },
+    {
+      "model": "trained",
+      "family": "decode",
+      "case": 0,
+      "position": 3,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 7.6310046388528e-06,
+        "rmse": 1.234221178030317e-06,
+        "max_tolerance_fraction": 0.004279026336630677
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 3.8099999999374745e-06,
+        "rmse": 9.179090105197441e-07,
+        "max_tolerance_fraction": 0.002348082272298824
+      },
+      "argmax": 337
+    },
+    {
+      "model": "trained",
+      "family": "decode",
+      "case": 0,
+      "position": 4,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 5.242777099567775e-06,
+        "rmse": 1.2518419335149948e-06,
+        "max_tolerance_fraction": 0.003818785847072532
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 6.199999999623174e-06,
+        "rmse": 1.1717371461236463e-06,
+        "max_tolerance_fraction": 0.004033009259458277
+      },
+      "argmax": 649
+    },
+    {
+      "model": "trained",
+      "family": "decode",
+      "case": 0,
+      "position": 5,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 7.1556616214607516e-06,
+        "rmse": 1.6993358893163709e-06,
+        "max_tolerance_fraction": 0.004482146507498293
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 5.48000000000215e-06,
+        "rmse": 1.5238917042426708e-06,
+        "max_tolerance_fraction": 0.004484247681556923
+      },
+      "argmax": 704
+    },
+    {
+      "model": "trained",
+      "family": "cached_prefill",
+      "case": 1,
+      "position": 8,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 6.194219970723225e-06,
+        "rmse": 1.4419410242090717e-06,
+        "max_tolerance_fraction": 0.004108168474084641
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 5.010000000194026e-06,
+        "rmse": 1.2072854318769619e-06,
+        "max_tolerance_fraction": 0.0038980694702752693
+      },
+      "argmax": 312
+    },
+    {
+      "model": "trained",
+      "family": "decode",
+      "case": 1,
+      "position": 9,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 5.724863281209025e-06,
+        "rmse": 1.4659134782540919e-06,
+        "max_tolerance_fraction": 0.004498727191161354
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 5.72999999981505e-06,
+        "rmse": 1.1687984342141183e-06,
+        "max_tolerance_fraction": 0.0036942438533115528
+      },
+      "argmax": 40
+    },
+    {
+      "model": "trained",
+      "family": "decode",
+      "case": 1,
+      "position": 10,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 6.674699706721299e-06,
+        "rmse": 1.6842705406785687e-06,
+        "max_tolerance_fraction": 0.00423755797402154
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 6.680000000258701e-06,
+        "rmse": 1.4725092730347764e-06,
+        "max_tolerance_fraction": 0.0035340750777389522
+      },
+      "argmax": 444
+    },
+    {
+      "model": "trained",
+      "family": "decode",
+      "case": 1,
+      "position": 11,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 7.660876464754551e-06,
+        "rmse": 1.4980398981940345e-06,
+        "max_tolerance_fraction": 0.003547075830134678
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 9.499999999107445e-06,
+        "rmse": 1.7067229855853228e-06,
+        "max_tolerance_fraction": 0.004434160138240611
+      },
+      "argmax": 383
+    },
+    {
+      "model": "trained",
+      "family": "decode",
+      "case": 1,
+      "position": 12,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 7.5980712885836965e-06,
+        "rmse": 1.4187940476941534e-06,
+        "max_tolerance_fraction": 0.0037766228233163395
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 5.700000000885552e-06,
+        "rmse": 1.190676338643175e-06,
+        "max_tolerance_fraction": 0.0027010979896441097
+      },
+      "argmax": 268
+    },
+    {
+      "model": "trained",
+      "family": "cached_prefill",
+      "case": 2,
+      "position": 32,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 7.612695313241602e-06,
+        "rmse": 1.579021761034892e-06,
+        "max_tolerance_fraction": 0.0044323808789842115
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 5.800000000277805e-06,
+        "rmse": 1.2407890765491334e-06,
+        "max_tolerance_fraction": 0.003006330248583759
+      },
+      "argmax": 959
+    },
+    {
+      "model": "trained",
+      "family": "decode",
+      "case": 2,
+      "position": 33,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 6.677395019138999e-06,
+        "rmse": 1.3131549089057174e-06,
+        "max_tolerance_fraction": 0.00364653129706651
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 7.150000000066825e-06,
+        "rmse": 1.3155079288802412e-06,
+        "max_tolerance_fraction": 0.004150599866355227
+      },
+      "argmax": 323
+    },
+    {
+      "model": "trained",
+      "family": "decode",
+      "case": 2,
+      "position": 34,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 5.725538329670599e-06,
+        "rmse": 1.5423312060681063e-06,
+        "max_tolerance_fraction": 0.003544630034864326
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 6.6699999994312975e-06,
+        "rmse": 1.1520187066517646e-06,
+        "max_tolerance_fraction": 0.003594645552565504
+      },
+      "argmax": 316
+    },
+    {
+      "model": "trained",
+      "family": "decode",
+      "case": 2,
+      "position": 35,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 9.495129393854995e-06,
+        "rmse": 1.7446443716095045e-06,
+        "max_tolerance_fraction": 0.0043985166282403555
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 8.600000001024455e-06,
+        "rmse": 1.19907530787735e-06,
+        "max_tolerance_fraction": 0.004009181623108813
+      },
+      "argmax": 114
+    },
+    {
+      "model": "trained",
+      "family": "decode",
+      "case": 2,
+      "position": 36,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 5.2412927242784235e-06,
+        "rmse": 1.3154497891134758e-06,
+        "max_tolerance_fraction": 0.0033455795475783034
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 4.759999999492948e-06,
+        "rmse": 1.1817648132876774e-06,
+        "max_tolerance_fraction": 0.0031485360629593395
+      },
+      "argmax": 473
+    },
+    {
+      "model": "trained",
+      "family": "cached_prefill",
+      "case": 3,
+      "position": 128,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 6.679228516048852e-06,
+        "rmse": 1.2856839740172322e-06,
+        "max_tolerance_fraction": 0.003425900171833328
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 5.719999998987646e-06,
+        "rmse": 1.0456318604842809e-06,
+        "max_tolerance_fraction": 0.0029176898290716124
+      },
+      "argmax": 285
+    },
+    {
+      "model": "trained",
+      "family": "decode",
+      "case": 3,
+      "position": 129,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 6.67320068359345e-06,
+        "rmse": 1.389256205913928e-06,
+        "max_tolerance_fraction": 0.00427692943549785
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 3.8199999998767e-06,
+        "rmse": 8.764966503941553e-07,
+        "max_tolerance_fraction": 0.0024669932273025928
+      },
+      "argmax": 305
+    },
+    {
+      "model": "trained",
+      "family": "decode",
+      "case": 3,
+      "position": 130,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 6.079795593305626e-06,
+        "rmse": 1.6138497386920258e-06,
+        "max_tolerance_fraction": 0.005668464191675288
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 5.720000000764003e-06,
+        "rmse": 1.4195404363661942e-06,
+        "max_tolerance_fraction": 0.0034950785803185376
+      },
+      "argmax": 335
+    },
+    {
+      "model": "trained",
+      "family": "decode",
+      "case": 3,
+      "position": 131,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 7.629660643715397e-06,
+        "rmse": 1.8741261720205777e-06,
+        "max_tolerance_fraction": 0.006310180467388625
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 4.770000000320351e-06,
+        "rmse": 1.1559353193452495e-06,
+        "max_tolerance_fraction": 0.003379099102633034
+      },
+      "argmax": 259
+    },
+    {
+      "model": "trained",
+      "family": "decode",
+      "case": 3,
+      "position": 132,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 6.2012622068507994e-06,
+        "rmse": 1.7081130114337695e-06,
+        "max_tolerance_fraction": 0.004211825561242357
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 4.289999999684824e-06,
+        "rmse": 9.545607714297926e-07,
+        "max_tolerance_fraction": 0.002809381393669791
+      },
+      "argmax": 305
+    },
+    {
+      "model": "trained",
+      "family": "cached_prefill",
+      "case": 4,
+      "position": 255,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 9.541608886109998e-06,
+        "rmse": 1.9368271552367344e-06,
+        "max_tolerance_fraction": 0.004945706327578236
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 7.630000000702353e-06,
+        "rmse": 1.1316663119079568e-06,
+        "max_tolerance_fraction": 0.00399201285638589
+      },
+      "argmax": 282
+    },
+    {
+      "model": "trained",
+      "family": "decode",
+      "case": 4,
+      "position": 256,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 5.24555664060955e-06,
+        "rmse": 1.4923433140845664e-06,
+        "max_tolerance_fraction": 0.0036444477361378164
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 4.770000000320351e-06,
+        "rmse": 1.168225734762061e-06,
+        "max_tolerance_fraction": 0.002611887131764655
+      },
+      "argmax": 264
+    },
+    {
+      "model": "trained",
+      "family": "cached_prefill",
+      "case": 5,
+      "position": 256,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 1.1446596680286802e-05,
+        "rmse": 2.149278383837877e-06,
+        "max_tolerance_fraction": 0.0061510085295964365
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 7.629999998925996e-06,
+        "rmse": 1.5651693088043644e-06,
+        "max_tolerance_fraction": 0.004119287615110737
+      },
+      "argmax": 316
+    },
+    {
+      "model": "tiny_random",
+      "family": "official",
+      "case": 0,
+      "position": 1,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 1.19348800675656e-07,
+        "rmse": 2.261965217407385e-08,
+        "max_tolerance_fraction": 0.00011612193531820568
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "max_tolerance_fraction": 0.0
+      },
+      "argmax": 192
+    },
+    {
+      "model": "tiny_random",
+      "family": "official",
+      "case": 1,
+      "position": 8,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 8.94557876662816e-08,
+        "rmse": 1.745608508603211e-08,
+        "max_tolerance_fraction": 8.797831544552367e-05
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 3.0000000039720476e-08,
+        "rmse": 3.165829401838159e-09,
+        "max_tolerance_fraction": 2.9622571881953084e-05
+      },
+      "argmax": 941
+    },
+    {
+      "model": "tiny_random",
+      "family": "official",
+      "case": 2,
+      "position": 32,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 8.19151946968022e-08,
+        "rmse": 1.818605030017823e-08,
+        "max_tolerance_fraction": 8.121679132352545e-05
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "max_tolerance_fraction": 0.0
+      },
+      "argmax": 397
+    },
+    {
+      "model": "tiny_random",
+      "family": "official",
+      "case": 3,
+      "position": 32,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 8.963151548746495e-08,
+        "rmse": 1.7181819524189013e-08,
+        "max_tolerance_fraction": 8.70149209815695e-05
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 5.900000005221173e-08,
+        "rmse": 8.704120965666024e-09,
+        "max_tolerance_fraction": 5.7366574800668494e-05
+      },
+      "argmax": 397
+    },
+    {
+      "model": "tiny_random",
+      "family": "official",
+      "case": 4,
+      "position": 32,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 8.902279663436374e-08,
+        "rmse": 2.19577361103126e-08,
+        "max_tolerance_fraction": 8.668453353520679e-05
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "max_tolerance_fraction": 0.0
+      },
+      "argmax": 446
+    },
+    {
+      "model": "tiny_random",
+      "family": "incremental_prefill",
+      "case": 0,
+      "position": 1,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 8.970323178703055e-08,
+        "rmse": 2.047967217890851e-08,
+        "max_tolerance_fraction": 8.699883242528405e-05
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "max_tolerance_fraction": 0.0
+      },
+      "argmax": 654
+    },
+    {
+      "model": "tiny_random",
+      "family": "incremental_prefill",
+      "case": 1,
+      "position": 8,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 8.975831602975326e-08,
+        "rmse": 1.8701814650748892e-08,
+        "max_tolerance_fraction": 8.803485869067059e-05
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 5.999999999617422e-08,
+        "rmse": 1.2761499332837612e-08,
+        "max_tolerance_fraction": 5.8699131572679016e-05
+      },
+      "argmax": 970
+    },
+    {
+      "model": "tiny_random",
+      "family": "incremental_prefill",
+      "case": 2,
+      "position": 31,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 1.0441302489283544e-07,
+        "rmse": 3.429238011123955e-08,
+        "max_tolerance_fraction": 0.00010271615769211578
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "max_tolerance_fraction": 0.0
+      },
+      "argmax": 281
+    },
+    {
+      "model": "tiny_random",
+      "family": "incremental_prefill",
+      "case": 3,
+      "position": 32,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 1.041356124942272e-07,
+        "rmse": 2.7205536611365336e-08,
+        "max_tolerance_fraction": 0.00010223080645076923
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 3.0000000039720476e-08,
+        "rmse": 5.2744607788101e-09,
+        "max_tolerance_fraction": 2.9646603803192128e-05
+      },
+      "argmax": 526
+    },
+    {
+      "model": "tiny_random",
+      "family": "cached_prefill",
+      "case": 0,
+      "position": 1,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 8.970323178703055e-08,
+        "rmse": 2.047967217890851e-08,
+        "max_tolerance_fraction": 8.699883242528405e-05
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "max_tolerance_fraction": 0.0
+      },
+      "argmax": 654
+    },
+    {
+      "model": "tiny_random",
+      "family": "decode",
+      "case": 0,
+      "position": 2,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 8.977551269051531e-08,
+        "rmse": 1.7066054011215377e-08,
+        "max_tolerance_fraction": 8.670353394011653e-05
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "max_tolerance_fraction": 0.0
+      },
+      "argmax": 1012
+    },
+    {
+      "model": "tiny_random",
+      "family": "decode",
+      "case": 0,
+      "position": 3,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 8.961917113969875e-08,
+        "rmse": 2.1824432058439284e-08,
+        "max_tolerance_fraction": 8.689863958078862e-05
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 5.999999999617422e-08,
+        "rmse": 1.5255885973599218e-08,
+        "max_tolerance_fraction": 5.8745007519357764e-05
+      },
+      "argmax": 597
+    },
+    {
+      "model": "tiny_random",
+      "family": "decode",
+      "case": 0,
+      "position": 4,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 8.918792726575475e-08,
+        "rmse": 1.8659774673089663e-08,
+        "max_tolerance_fraction": 8.659109795552359e-05
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 1.5000000019860238e-08,
+        "rmse": 1.7277180811337687e-09,
+        "max_tolerance_fraction": 1.4877296224524444e-05
+      },
+      "argmax": 838
+    },
+    {
+      "model": "tiny_random",
+      "family": "decode",
+      "case": 0,
+      "position": 5,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 6.004333497067194e-08,
+        "rmse": 1.7233453242285167e-08,
+        "max_tolerance_fraction": 5.8695796150079734e-05
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "max_tolerance_fraction": 0.0
+      },
+      "argmax": 693
+    },
+    {
+      "model": "tiny_random",
+      "family": "cached_prefill",
+      "case": 1,
+      "position": 8,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 8.975831602975326e-08,
+        "rmse": 1.8701814650748892e-08,
+        "max_tolerance_fraction": 8.803485869067059e-05
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 5.999999999617422e-08,
+        "rmse": 1.2761499332837612e-08,
+        "max_tolerance_fraction": 5.8699131572679016e-05
+      },
+      "argmax": 970
+    },
+    {
+      "model": "tiny_random",
+      "family": "decode",
+      "case": 1,
+      "position": 9,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 7.428753662219734e-08,
+        "rmse": 1.705820414985794e-08,
+        "max_tolerance_fraction": 7.337884296009959e-05
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 3.00000000119649e-08,
+        "rmse": 2.6226991033212424e-09,
+        "max_tolerance_fraction": 2.9541477269316083e-05
+      },
+      "argmax": 126
+    },
+    {
+      "model": "tiny_random",
+      "family": "decode",
+      "case": 1,
+      "position": 10,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 8.989430239081386e-08,
+        "rmse": 2.1985946927340934e-08,
+        "max_tolerance_fraction": 8.764060928457941e-05
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "max_tolerance_fraction": 0.0
+      },
+      "argmax": 226
+    },
+    {
+      "model": "tiny_random",
+      "family": "decode",
+      "case": 1,
+      "position": 11,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 5.992088319972666e-08,
+        "rmse": 1.595465323164917e-08,
+        "max_tolerance_fraction": 5.8327900703039157e-05
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 3.00000000119649e-08,
+        "rmse": 4.492504990265135e-09,
+        "max_tolerance_fraction": 2.965044329240322e-05
+      },
+      "argmax": 301
+    },
+    {
+      "model": "tiny_random",
+      "family": "decode",
+      "case": 1,
+      "position": 12,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 8.901785275572394e-08,
+        "rmse": 1.8779879209658698e-08,
+        "max_tolerance_fraction": 8.653199643469702e-05
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "max_tolerance_fraction": 0.0
+      },
+      "argmax": 531
+    },
+    {
+      "model": "tiny_random",
+      "family": "cached_prefill",
+      "case": 2,
+      "position": 31,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 1.0441302489283544e-07,
+        "rmse": 3.429238011123955e-08,
+        "max_tolerance_fraction": 0.00010271615769211578
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "max_tolerance_fraction": 0.0
+      },
+      "argmax": 281
+    },
+    {
+      "model": "tiny_random",
+      "family": "decode",
+      "case": 2,
+      "position": 32,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 1.0474961090189971e-07,
+        "rmse": 2.0282639232667524e-08,
+        "max_tolerance_fraction": 0.00010251056641480477
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 6.00000000239298e-08,
+        "rmse": 1.4945593153425198e-08,
+        "max_tolerance_fraction": 5.867115829890041e-05
+      },
+      "argmax": 397
+    },
+    {
+      "model": "tiny_random",
+      "family": "cached_prefill",
+      "case": 3,
+      "position": 32,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 1.041356124942272e-07,
+        "rmse": 2.7205536611365336e-08,
+        "max_tolerance_fraction": 0.00010223080645076923
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 3.0000000039720476e-08,
+        "rmse": 5.2744607788101e-09,
+        "max_tolerance_fraction": 2.9646603803192128e-05
+      },
+      "argmax": 526
+    },
+    {
+      "model": "tiny_window8",
+      "family": "official",
+      "case": 0,
+      "position": 1,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 1.19348800675656e-07,
+        "rmse": 2.261965217407385e-08,
+        "max_tolerance_fraction": 0.00011612193531820568
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "max_tolerance_fraction": 0.0
+      },
+      "argmax": 192
+    },
+    {
+      "model": "tiny_window8",
+      "family": "official",
+      "case": 1,
+      "position": 8,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 8.94557876662816e-08,
+        "rmse": 1.745608508603211e-08,
+        "max_tolerance_fraction": 8.797831544552367e-05
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 3.0000000039720476e-08,
+        "rmse": 3.165829401838159e-09,
+        "max_tolerance_fraction": 2.9622571881953084e-05
+      },
+      "argmax": 941
+    },
+    {
+      "model": "tiny_window8",
+      "family": "official",
+      "case": 2,
+      "position": 32,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 6.008541869606532e-08,
+        "rmse": 1.4221739162407228e-08,
+        "max_tolerance_fraction": 5.872519758667171e-05
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 2.9999999984209325e-08,
+        "rmse": 4.418211274525273e-09,
+        "max_tolerance_fraction": 2.9676809511435005e-05
+      },
+      "argmax": 397
+    },
+    {
+      "model": "tiny_window8",
+      "family": "official",
+      "case": 3,
+      "position": 32,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 5.976152039899318e-08,
+        "rmse": 1.4654274451037586e-08,
+        "max_tolerance_fraction": 5.86850604165323e-05
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 1.8599999998536454e-08,
+        "rmse": 2.1062216104944296e-09,
+        "max_tolerance_fraction": 1.851483602898963e-05
+      },
+      "argmax": 397
+    },
+    {
+      "model": "tiny_window8",
+      "family": "official",
+      "case": 4,
+      "position": 32,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 8.909788512534433e-08,
+        "rmse": 2.2708885229749026e-08,
+        "max_tolerance_fraction": 8.732728845945845e-05
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 8.89999999809099e-08,
+        "rmse": 1.507789718782027e-08,
+        "max_tolerance_fraction": 8.615649133057973e-05
+      },
+      "argmax": 446
+    },
+    {
+      "model": "tiny_window8",
+      "family": "incremental_prefill",
+      "case": 0,
+      "position": 1,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 8.970323178703055e-08,
+        "rmse": 2.047967217890851e-08,
+        "max_tolerance_fraction": 8.699883242528405e-05
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "max_tolerance_fraction": 0.0
+      },
+      "argmax": 654
+    },
+    {
+      "model": "tiny_window8",
+      "family": "incremental_prefill",
+      "case": 1,
+      "position": 8,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 8.975831602975326e-08,
+        "rmse": 1.8701814650748892e-08,
+        "max_tolerance_fraction": 8.803485869067059e-05
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 5.999999999617422e-08,
+        "rmse": 1.2761499332837612e-08,
+        "max_tolerance_fraction": 5.8699131572679016e-05
+      },
+      "argmax": 970
+    },
+    {
+      "model": "tiny_window8",
+      "family": "incremental_prefill",
+      "case": 2,
+      "position": 31,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 8.973580933879788e-08,
+        "rmse": 2.479227814893829e-08,
+        "max_tolerance_fraction": 8.90260085301757e-05
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 2.9999999984209325e-08,
+        "rmse": 1.6064389172615065e-09,
+        "max_tolerance_fraction": 2.919297605953815e-05
+      },
+      "argmax": 281
+    },
+    {
+      "model": "tiny_window8",
+      "family": "incremental_prefill",
+      "case": 3,
+      "position": 32,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 8.98125076254086e-08,
+        "rmse": 2.0323897558010914e-08,
+        "max_tolerance_fraction": 8.766987002747262e-05
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 2.999999999808711e-08,
+        "rmse": 3.322575320238855e-09,
+        "max_tolerance_fraction": 2.9689312670432748e-05
+      },
+      "argmax": 526
+    },
+    {
+      "model": "tiny_window8",
+      "family": "cached_prefill",
+      "case": 0,
+      "position": 1,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 8.970323178703055e-08,
+        "rmse": 2.047967217890851e-08,
+        "max_tolerance_fraction": 8.699883242528405e-05
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "max_tolerance_fraction": 0.0
+      },
+      "argmax": 654
+    },
+    {
+      "model": "tiny_window8",
+      "family": "decode",
+      "case": 0,
+      "position": 2,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 8.977551269051531e-08,
+        "rmse": 1.7066054011215377e-08,
+        "max_tolerance_fraction": 8.670353394011653e-05
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "max_tolerance_fraction": 0.0
+      },
+      "argmax": 1012
+    },
+    {
+      "model": "tiny_window8",
+      "family": "decode",
+      "case": 0,
+      "position": 3,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 8.961917113969875e-08,
+        "rmse": 2.1824432058439284e-08,
+        "max_tolerance_fraction": 8.689863958078862e-05
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 5.999999999617422e-08,
+        "rmse": 1.5255885973599218e-08,
+        "max_tolerance_fraction": 5.8745007519357764e-05
+      },
+      "argmax": 597
+    },
+    {
+      "model": "tiny_window8",
+      "family": "decode",
+      "case": 0,
+      "position": 4,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 8.918792726575475e-08,
+        "rmse": 1.8659774673089663e-08,
+        "max_tolerance_fraction": 8.659109795552359e-05
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 1.5000000019860238e-08,
+        "rmse": 1.7277180811337687e-09,
+        "max_tolerance_fraction": 1.4877296224524444e-05
+      },
+      "argmax": 838
+    },
+    {
+      "model": "tiny_window8",
+      "family": "decode",
+      "case": 0,
+      "position": 5,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 6.004333497067194e-08,
+        "rmse": 1.7233453242285167e-08,
+        "max_tolerance_fraction": 5.8695796150079734e-05
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "max_tolerance_fraction": 0.0
+      },
+      "argmax": 693
+    },
+    {
+      "model": "tiny_window8",
+      "family": "cached_prefill",
+      "case": 1,
+      "position": 8,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 8.975831602975326e-08,
+        "rmse": 1.8701814650748892e-08,
+        "max_tolerance_fraction": 8.803485869067059e-05
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 5.999999999617422e-08,
+        "rmse": 1.2761499332837612e-08,
+        "max_tolerance_fraction": 5.8699131572679016e-05
+      },
+      "argmax": 970
+    },
+    {
+      "model": "tiny_window8",
+      "family": "decode",
+      "case": 1,
+      "position": 9,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 5.993351745448017e-08,
+        "rmse": 1.6542390745834207e-08,
+        "max_tolerance_fraction": 5.856889120448781e-05
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "max_tolerance_fraction": 0.0
+      },
+      "argmax": 126
+    },
+    {
+      "model": "tiny_window8",
+      "family": "decode",
+      "case": 1,
+      "position": 10,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 5.993696594597253e-08,
+        "rmse": 1.664383052607131e-08,
+        "max_tolerance_fraction": 5.8948357552322757e-05
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 1.5000000019860238e-08,
+        "rmse": 2.239995574825903e-09,
+        "max_tolerance_fraction": 1.4882555105895125e-05
+      },
+      "argmax": 226
+    },
+    {
+      "model": "tiny_window8",
+      "family": "decode",
+      "case": 1,
+      "position": 11,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 8.97206192118638e-08,
+        "rmse": 1.9762956459083164e-08,
+        "max_tolerance_fraction": 8.8592519265156e-05
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 3.0000000039720476e-08,
+        "rmse": 4.822624445044122e-09,
+        "max_tolerance_fraction": 2.9690769424976026e-05
+      },
+      "argmax": 301
+    },
+    {
+      "model": "tiny_window8",
+      "family": "decode",
+      "case": 1,
+      "position": 12,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 6.00630645775091e-08,
+        "rmse": 1.8831922205377966e-08,
+        "max_tolerance_fraction": 5.9134230813303413e-05
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "max_tolerance_fraction": 0.0
+      },
+      "argmax": 531
+    },
+    {
+      "model": "tiny_window8",
+      "family": "cached_prefill",
+      "case": 2,
+      "position": 31,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 8.973580933879788e-08,
+        "rmse": 2.479227814893829e-08,
+        "max_tolerance_fraction": 8.90260085301757e-05
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 2.9999999984209325e-08,
+        "rmse": 1.6064389172615065e-09,
+        "max_tolerance_fraction": 2.919297605953815e-05
+      },
+      "argmax": 281
+    },
+    {
+      "model": "tiny_window8",
+      "family": "decode",
+      "case": 2,
+      "position": 32,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 8.96341552647506e-08,
+        "rmse": 1.9174552296327757e-08,
+        "max_tolerance_fraction": 8.808151090047205e-05
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 3.0000000039720476e-08,
+        "rmse": 2.426142709309209e-09,
+        "max_tolerance_fraction": 2.925445754385819e-05
+      },
+      "argmax": 397
+    },
+    {
+      "model": "tiny_window8",
+      "family": "cached_prefill",
+      "case": 3,
+      "position": 32,
+      "pytorch": {
+        "values": 1024,
+        "max_abs": 8.98125076254086e-08,
+        "rmse": 2.0323897558010914e-08,
+        "max_tolerance_fraction": 8.766987002747262e-05
+      },
+      "sequential": {
+        "values": 1024,
+        "max_abs": 2.999999999808711e-08,
+        "rmse": 3.322575320238855e-09,
+        "max_tolerance_fraction": 2.9689312670432748e-05
+      },
+      "argmax": 526
+    }
+  ],
+  "greedy": [
+    {
+      "model": "trained",
+      "family": "official",
+      "case": 0,
+      "prompt_length": 1,
+      "generated_ids": [
+        305,
+        640,
+        262,
+        562,
+        846,
+        288,
+        839,
+        448,
+        736,
+        673,
+        262,
+        609,
+        54,
+        263,
+        524,
+        390,
+        277,
+        83,
+        970,
+        563,
+        259,
+        347,
+        343,
+        263,
+        277,
+        364,
+        448,
+        310,
+        77,
+        287,
+        613,
+        457,
+        484,
+        262,
+        118,
+        1011,
+        453,
+        277,
+        83,
+        366,
+        76,
+        267,
+        729,
+        315,
+        571,
+        109,
+        563,
+        326,
+        263,
+        299
+      ],
+      "position": 50,
+      "cache_bytes": 3164160
+    },
+    {
+      "model": "trained",
+      "family": "official",
+      "case": 1,
+      "prompt_length": 8,
+      "generated_ids": [
+        305,
+        888,
+        271,
+        776,
+        299,
+        104,
+        366,
+        524,
+        346,
+        332,
+        116,
+        428,
+        473,
+        382,
+        104,
+        259,
+        776,
+        299,
+        104,
+        366,
+        524,
+        346,
+        332,
+        116,
+        428,
+        473,
+        382,
+        104,
+        259,
+        776,
+        299,
+        104,
+        366,
+        524,
+        346,
+        332,
+        116,
+        428,
+        473,
+        382,
+        104,
+        259,
+        776,
+        299,
+        104,
+        366,
+        524,
+        346,
+        332,
+        116
+      ],
+      "position": 57,
+      "cache_bytes": 3164160
+    },
+    {
+      "model": "trained",
+      "family": "official",
+      "case": 2,
+      "prompt_length": 32,
+      "generated_ids": [
+        407,
+        346,
+        277,
+        364,
+        392,
+        470,
+        256,
+        345,
+        963,
+        256,
+        364,
+        108,
+        593,
+        256,
+        112,
+        339,
+        659,
+        297,
+        310,
+        745,
+        297,
+        321,
+        360,
+        595,
+        271,
+        310,
+        745,
+        438,
+        263,
+        299,
+        395,
+        104,
+        450,
+        256,
+        116,
+        382,
+        274,
+        335,
+        306,
+        426,
+        685,
+        106,
+        259,
+        268,
+        745,
+        297,
+        321,
+        360,
+        595,
+        271
+      ],
+      "position": 81,
+      "cache_bytes": 3164160
+    },
+    {
+      "model": "trained",
+      "family": "official",
+      "case": 3,
+      "prompt_length": 128,
+      "generated_ids": [
+        271,
+        640,
+        748,
+        281,
+        446,
+        273,
+        448,
+        310,
+        77,
+        287,
+        296,
+        262,
+        600,
+        56,
+        263,
+        870,
+        268,
+        477,
+        306,
+        336,
+        259,
+        273,
+        112,
+        312,
+        309,
+        109,
+        317,
+        256,
+        306,
+        935,
+        727,
+        364,
+        392,
+        105,
+        514,
+        453,
+        277,
+        558,
+        465,
+        344,
+        890,
+        330,
+        268,
+        597,
+        425,
+        443,
+        635,
+        404,
+        310,
+        972
+      ],
+      "position": 177,
+      "cache_bytes": 3164160
+    },
+    {
+      "model": "trained",
+      "family": "official",
+      "case": 4,
+      "prompt_length": 256,
+      "generated_ids": [
+        463
+      ],
+      "position": 256,
+      "cache_bytes": 3164160
+    },
+    {
+      "model": "trained",
+      "family": "football_prompt",
+      "case": 0,
+      "prompt_length": 8,
+      "generated_ids": [
+        263,
+        299,
+        431,
+        1009,
+        764,
+        513,
+        256,
+        66,
+        867,
+        256,
+        316,
+        48,
+        45,
+        513,
+        321,
+        433,
+        420,
+        66,
+        867,
+        256,
+        316,
+        48,
+        45,
+        513,
+        321,
+        433,
+        420,
+        66,
+        867,
+        256,
+        316,
+        48,
+        45,
+        513,
+        321,
+        433,
+        420,
+        66,
+        867,
+        256,
+        40,
+        48,
+        45,
+        48,
+        41,
+        397,
+        85,
+        114,
+        845,
+        450
+      ],
+      "position": 57,
+      "cache_bytes": 3164160
+    },
+    {
+      "model": "tiny_random",
+      "family": "official",
+      "case": 0,
+      "prompt_length": 1,
+      "generated_ids": [
+        192,
+        1012,
+        783,
+        838,
+        417,
+        193,
+        1004,
+        305,
+        550,
+        79,
+        382,
+        631,
+        869,
+        290,
+        417,
+        371,
+        677,
+        996,
+        948,
+        965,
+        1012,
+        963,
+        3,
+        955,
+        963,
+        225,
+        447,
+        323,
+        783,
+        220,
+        532,
+        783
+      ],
+      "position": 32,
+      "cache_bytes": 17152
+    },
+    {
+      "model": "tiny_random",
+      "family": "official",
+      "case": 1,
+      "prompt_length": 8,
+      "generated_ids": [
+        941,
+        901,
+        9,
+        25,
+        443,
+        869,
+        532,
+        182,
+        346,
+        828,
+        952,
+        297,
+        299,
+        87,
+        963,
+        851,
+        965,
+        75,
+        885,
+        447,
+        323,
+        931,
+        245,
+        893,
+        279
+      ],
+      "position": 32,
+      "cache_bytes": 17152
+    },
+    {
+      "model": "tiny_random",
+      "family": "official",
+      "case": 2,
+      "prompt_length": 32,
+      "generated_ids": [
+        397
+      ],
+      "position": 32,
+      "cache_bytes": 17152
+    },
+    {
+      "model": "tiny_random",
+      "family": "official",
+      "case": 3,
+      "prompt_length": 32,
+      "generated_ids": [
+        397
+      ],
+      "position": 32,
+      "cache_bytes": 17152
+    },
+    {
+      "model": "tiny_random",
+      "family": "official",
+      "case": 4,
+      "prompt_length": 32,
+      "generated_ids": [
+        446
+      ],
+      "position": 32,
+      "cache_bytes": 17152
+    },
+    {
+      "model": "tiny_window8",
+      "family": "official",
+      "case": 0,
+      "prompt_length": 1,
+      "generated_ids": [
+        192,
+        1012,
+        783,
+        838,
+        417,
+        193,
+        1004,
+        305,
+        550,
+        79,
+        382,
+        631,
+        869,
+        290,
+        417,
+        371,
+        677,
+        996,
+        948,
+        965,
+        1012,
+        963,
+        3,
+        955,
+        963,
+        225,
+        447,
+        323,
+        783,
+        220,
+        532,
+        783
+      ],
+      "position": 32,
+      "cache_bytes": 17152
+    },
+    {
+      "model": "tiny_window8",
+      "family": "official",
+      "case": 1,
+      "prompt_length": 8,
+      "generated_ids": [
+        941,
+        901,
+        9,
+        25,
+        443,
+        869,
+        532,
+        182,
+        346,
+        828,
+        952,
+        297,
+        299,
+        87,
+        963,
+        851,
+        965,
+        75,
+        885,
+        447,
+        323,
+        931,
+        245,
+        893,
+        279
+      ],
+      "position": 32,
+      "cache_bytes": 17152
+    },
+    {
+      "model": "tiny_window8",
+      "family": "official",
+      "case": 2,
+      "prompt_length": 32,
+      "generated_ids": [
+        397
+      ],
+      "position": 32,
+      "cache_bytes": 17152
+    },
+    {
+      "model": "tiny_window8",
+      "family": "official",
+      "case": 3,
+      "prompt_length": 32,
+      "generated_ids": [
+        397
+      ],
+      "position": 32,
+      "cache_bytes": 17152
+    },
+    {
+      "model": "tiny_window8",
+      "family": "official",
+      "case": 4,
+      "prompt_length": 32,
+      "generated_ids": [
+        446
+      ],
+      "position": 32,
+      "cache_bytes": 17152
+    }
+  ],
+  "full_cases": [
+    {
+      "model": "trained",
+      "context": 256,
+      "values": 262144,
+      "max_abs": 1.2400000001022704e-05,
+      "rmse": 1.193672322966236e-06,
+      "max_tolerance_fraction": 0.006086557692510024,
+      "repeat_exact": true
+    },
+    {
+      "model": "tiny_random",
+      "context": 32,
+      "values": 32768,
+      "max_abs": 8.89999999809099e-08,
+      "rmse": 5.374137043708253e-09,
+      "max_tolerance_fraction": 8.662487103416693e-05,
+      "repeat_exact": true
+    },
+    {
+      "model": "tiny_window8",
+      "context": 32,
+      "values": 32768,
+      "max_abs": 8.89999999809099e-08,
+      "rmse": 6.838339737830062e-09,
+      "max_tolerance_fraction": 8.662487103416693e-05,
+      "repeat_exact": true
+    }
+  ],
+  "invalid": [
+    {
+      "model": "trained",
+      "args": [
+        "prefill"
+      ]
+    },
+    {
+      "model": "trained",
+      "args": [
+        "prefill",
+        "-1"
+      ]
+    },
+    {
+      "model": "trained",
+      "args": [
+        "prefill",
+        "1024"
+      ]
+    },
+    {
+      "model": "trained",
+      "args": [
+        "prefill",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "model": "trained",
+      "args": [
+        "trace",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "model": "trained",
+      "args": [
+        "trace",
+        "2",
+        "0"
+      ]
+    },
+    {
+      "model": "trained",
+      "args": [
+        "greedy",
+        "1"
+      ]
+    },
+    {
+      "model": "trained",
+      "args": [
+        "wrong",
+        "1",
+        "0"
+      ]
+    },
+    {
+      "model": "tiny_random",
+      "args": [
+        "prefill"
+      ]
+    },
+    {
+      "model": "tiny_random",
+      "args": [
+        "prefill",
+        "-1"
+      ]
+    },
+    {
+      "model": "tiny_random",
+      "args": [
+        "prefill",
+        "1024"
+      ]
+    },
+    {
+      "model": "tiny_random",
+      "args": [
+        "prefill",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "model": "tiny_random",
+      "args": [
+        "trace",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "model": "tiny_random",
+      "args": [
+        "trace",
+        "2",
+        "0"
+      ]
+    },
+    {
+      "model": "tiny_random",
+      "args": [
+        "greedy",
+        "1"
+      ]
+    },
+    {
+      "model": "tiny_random",
+      "args": [
+        "wrong",
+        "1",
+        "0"
+      ]
+    },
+    {
+      "model": "tiny_window8",
+      "args": [
+        "prefill"
+      ]
+    },
+    {
+      "model": "tiny_window8",
+      "args": [
+        "prefill",
+        "-1"
+      ]
+    },
+    {
+      "model": "tiny_window8",
+      "args": [
+        "prefill",
+        "1024"
+      ]
+    },
+    {
+      "model": "tiny_window8",
+      "args": [
+        "prefill",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "model": "tiny_window8",
+      "args": [
+        "trace",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "model": "tiny_window8",
+      "args": [
+        "trace",
+        "2",
+        "0"
+      ]
+    },
+    {
+      "model": "tiny_window8",
+      "args": [
+        "greedy",
+        "1"
+      ]
+    },
+    {
+      "model": "tiny_window8",
+      "args": [
+        "wrong",
+        "1",
+        "0"
+      ]
+    }
+  ],
+  "vectors_verified": 78,
+  "values_verified": 79872,
+  "full_values_verified": 327680,
+  "greedy_sequences": 16,
+  "greedy_tokens": 371,
+  "max_abs_pytorch": 1.1446596680286802e-05,
+  "max_abs_sequential": 9.499999999107445e-06,
+  "max_abs_full": 1.2400000001022704e-05
+}
