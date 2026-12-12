@@ -39,3 +39,6 @@ Tesla T4, PyTorch 2.14.1+cu130, AMP FP16, batch32/context256, 3000 steps, 24 576
 
 ## F03-T03 — Export and test evaluation (2026-12-12)
 Colab CPU, PyTorch 2.14.1+cu130, 2 threads; 6/6 tests; 3 TLLM models, 172 tensors audited byte for byte. Independent CPU full forward 64 vectors within atol=1e-3, rtol=1e-4. Test loss 3.2263648640733678, PPL 25.187928804880418, 50946 targets, 3 documents, reset context by non-overlapping blocks. Greedy 50 new tokens repetitive. No quality/performance benchmark, no test-based tuning.
+
+## F04-T01 — Loader correctness (2026-12-12)
+Windows MinGW Release: CTest 6/6, Python 41/41. Linux diagnostic 5/5 CTest, 41/41 Python and synthetic UBSan PASS. Three frozen TLLM files, 172 tensors, 5196928 values: round-trip and per-tensor SHA-256 exact on both platforms. Eight source digests and manifest agree. Original reports and validation metadata in docs/evidence/F04_T01*. Correctness only, no load benchmark or inference.
