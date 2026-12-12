@@ -45,3 +45,6 @@ Windows MinGW Release: CTest 6/6, Python 41/41. Linux diagnostic 5/5 CTest, 41/4
 
 ## F04-T02 — CPU mathematical correctness (2026-12-12)
 Windows Release CTest 7/7, Python 41/41; Linux Release diagnostic CTest 6/6, Python 41/41, synthetic UBSan PASS. Six model/prompt cases, 96 stages, 100928 scalars on both platforms. Max absolute error Windows 7.628330077835699e-6, Linux 6.6775280762598754e-6. Max combined tolerance fraction 0.0047491425056128715 and 0.004390058620000862 respectively. Eleven source digests, frozen fixture and model hashes agree. First block only plus diagnostic tied projection, no throughput inference claim.
+
+## F04-T03 — Sequential Transformer forward (2026-12-12)
+Windows Release CTest 8/8, Python 41/41; Linux diagnostic CTest 7/7, Python 41/41, synthetic UBSan PASS. 29 reference vectors/29696 logits on each platform, argmax exact. Max abs Windows 1.3337329100693296e-5, Linux 1.0537329100693296e-5. Independent Linux full-matrix PyTorch check: 327680 logits, max abs 1.431770019522105e-5. Captured prompt 1024 logits Windows vs Linux max abs 4.7699999985439945e-6, argmax 263. Correctness only; no KV cache, no performance claim.

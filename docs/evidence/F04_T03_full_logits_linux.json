@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "torch": "2.10.0+cpu",
+  "threads": 2,
+  "executable_sha256": "82880f1cc1159b79c733a052f935908a7d651c003fb6864c2359a795e781bcf9",
+  "script_sha256": "81df73c164fadd77947cfa00005138bd049019228bdda21df9d3060bffe77ac5",
+  "artifact_sha256": {
+    "manifest.json": "e7af3cc25785640c53cd1ba6eae8467d1ffb293cdb1d4b3df75bdcadf5a53164",
+    "trained/weights.bin": "01bf50b1e6af6ef517625fe23d6f5b98406fa9db920557b16b8f3d4984b40b3a",
+    "trained/reference.json": "5cd9a940ecbea1c1f6d8bab8c7707b35cdf913e48a76b5393f39605b61333ecc",
+    "trained/incremental_reference.json": "844b916760b8634766c41696f92c2dbda4360710866299079be5251c8d27551b",
+    "tiny_random/weights.bin": "5956f4daa6134435cb09ec264b45774dcaaa8f6fe008f5bdc6e5cbd518698e02",
+    "tiny_random/reference.json": "0865e4282affb2ebdc5e566952da785f76a33830eadb5364dc18ec98752a5f30",
+    "tiny_random/incremental_reference.json": "bd5b236654415c80a3d53af2d6f54ab7585f041433cdc00216e52c77143027c0",
+    "tiny_window8/weights.bin": "24c49143628272645f366bc77fdb444c89050d51af5ea1a600946a23f97cc61a",
+    "tiny_window8/reference.json": "5b994491d7e7640510a5bb7e51aedaa6410c458b02f09ace7378c6898a5e444a",
+    "tiny_window8/incremental_reference.json": "4833d632bb4bac73dc80a19874c29abadc39eefc8b0ce3a3f048073d72d4fafc",
+    "trained/model.pt": "a9a0bdcf0976499da305ca0ea7e67ec53db05c40e62d03007f6e95fba44b63c5",
+    "tiny_random/model.pt": "e57d7b24ec14dfda5e1c9869245e072add7d072d93b5ae53139744830627f8db",
+    "tiny_window8/model.pt": "cddd344348af29255ac56c2d446b759a33a97640d617f68a6416de4817c7100d"
+  },
+  "atol": 0.001,
+  "rtol": 0.0001,
+  "cases": [
+    {
+      "model": "trained",
+      "shape": [
+        256,
+        1024
+      ],
+      "values": 262144,
+      "max_abs": 1.431770019522105e-05,
+      "rmse": 1.7401648043747143e-06,
+      "max_tolerance_fraction": 0.008815033111961853
+    },
+    {
+      "model": "tiny_random",
+      "shape": [
+        32,
+        1024
+      ],
+      "values": 32768,
+      "max_abs": 1.196285858151569e-07,
+      "rmse": 2.005899258881843e-08,
+      "max_tolerance_fraction": 0.00011619535306878362
+    },
+    {
+      "model": "tiny_window8",
+      "shape": [
+        32,
+        1024
+      ],
+      "values": 32768,
+      "max_abs": 1.1957777407145542e-07,
+      "rmse": 1.977487232338724e-08,
+      "max_tolerance_fraction": 0.0001161954371475947
+    }
+  ],
+  "values_verified": 327680,
+  "max_abs": 1.431770019522105e-05
+}
