@@ -160,3 +160,7 @@ if(BUILD_TESTING)
   add_test(NAME inference.cpu_transformer_mt COMMAND test_cpu_transformer_mt)
   set_tests_properties(inference.cpu_transformer_mt PROPERTIES TIMEOUT 120)
 endif()
+
+# F05-T03: in-process controlled CPU scaling measurements.
+add_executable(data_cpu_benchmark src/inference/cpu_benchmark.cpp)
+target_link_libraries(data_cpu_benchmark PRIVATE data_cpu_cache data_cpu_transformer_mt)
