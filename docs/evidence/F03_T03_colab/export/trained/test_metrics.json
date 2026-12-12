@@ -1,0 +1,26 @@
+{
+  "policy": "Each adjacent target once within document; context reset at non-overlapping blocks <=256; first token excluded; no fitting or selection",
+  "targets": 50946,
+  "loss": 3.2263648640733678,
+  "perplexity": 25.187928804880418,
+  "documents": [
+    {
+      "page_id": 17315,
+      "targets": 31890,
+      "nll_sum": 100455.95761108398,
+      "loss": 3.1500770652581997
+    },
+    {
+      "page_id": 109222,
+      "targets": 3852,
+      "nll_sum": 12242.501888275146,
+      "loss": 3.178219597163849
+    },
+    {
+      "page_id": 247606,
+      "targets": 15204,
+      "nll_sum": 51671.924865722656,
+      "loss": 3.398574379487152
+    }
+  ]
+}

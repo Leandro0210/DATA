@@ -1,0 +1,7 @@
+5.08 M parameters, weights.bin 20.3 MB, 5 reference prompts -> /content/DATA_F03_T03/artifacts/inference/f03_base_v1/trained
+PASS: trained 5077504 20310052 01bf50b1e6af6ef517625fe23d6f5b98406fa9db920557b16b8f3d4984b40b3a
+0.06 M parameters, weights.bin 0.2 MB, 5 reference prompts -> /content/DATA_F03_T03/artifacts/inference/f03_base_v1/tiny_random
+PASS: tiny_random 59712 238884 5956f4daa6134435cb09ec264b45774dcaaa8f6fe008f5bdc6e5cbd518698e02
+0.06 M parameters, weights.bin 0.2 MB, 5 reference prompts -> /content/DATA_F03_T03/artifacts/inference/f03_base_v1/tiny_window8
+PASS: tiny_window8 59712 238884 24c49143628272645f366bc77fdb444c89050d51af5ea1a600946a23f97cc61a
+F03-T03 export complete

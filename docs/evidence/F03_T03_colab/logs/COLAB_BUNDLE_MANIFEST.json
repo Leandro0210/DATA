@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "git_head": "64f2fafaeca9dc1d90e86b4cf191713bdf1ef1ab",
+  "git_dirty": true,
+  "dataset_sha256": "b5c911a380ea025f293f75b9eadb12233c0fd2de8e57c1debab8e0e539ab4236",
+  "checkpoint_sha256": "c7ed7cbfe363f8e5a400a0ece104261a1884218fa84ccc4b286c51d8f32b05e3",
+  "files": {
+    "artifacts/training/f03_base_v1/best.pt": "c7ed7cbfe363f8e5a400a0ece104261a1884218fa84ccc4b286c51d8f32b05e3",
+    "configs/inference_scaling.json": "e2ba3f0bfd9956a4fc4df7c3d0afe20b00e69555012f8a95da2c82afe4537be0",
+    "data/processed/football_small_v1_tokens/ATTRIBUTION.txt": "7056ffe0556bdb4df984f23fb5e0224527b456e5b68ebda71dd7ad9ae9e5d3ae",
+    "data/processed/football_small_v1_tokens/manifest.json": "b5c911a380ea025f293f75b9eadb12233c0fd2de8e57c1debab8e0e539ab4236",
+    "data/processed/football_small_v1_tokens/merges.tsv": "06fa2360b041dc44f703f641be76f52a8866b2dee01d29236e1ae97d08c04c10",
+    "data/processed/football_small_v1_tokens/test.bin": "e6db49ba34d97b8ae3e14e6a4efd0f5fbdf7decae48cd110848b43850d8f0752",
+    "data/processed/football_small_v1_tokens/test.offsets.tsv": "d7a613a5da403b201568f6ca84e42df467af856e84c5b8228d5bd54a5825456c",
+    "docs/F03_T03_INFERENCE_EXPORT.md": "f392a00564288d0070afbfa26ae1a030933b16f1c68b2164eba9b52431d72c4f",
+    "docs/evidence/F02_T05_export_reported.json": "2f2b313d6923c94c1c16410dc701b3ac4e5071318a03b1f359fcb13854ded4a5",
+    "docs/evidence/F03_T02_colab/run/losses.csv": "aed236c3dff645662190cab46475c4658b0d4057c2a2362604282f44caa77721",
+    "notebooks/05_inference_export.ipynb": "80735352897e4c19796b338d7154ad9043da1c0e25d43ec2b6f47d8ea1c96553",
+    "reference/upstream/final_project/reference/export.py": "b14055aaf2159b81ce2265f0c043a1683b27946ddbc56f7317a615db9a01d6eb",
+    "reference/upstream/final_project/reference/model.py": "f54dc8e6a7dee0f6c4409b9dd6998a37922042d6d2c65b1d09dbba3f2d4c8f97",
+    "scripts/export_inference.py": "c8d00fce13bd39cd2f5bfd7414c7249d57aafba765f8549e078c5a432354d2d3",
+    "scripts/package_inference_colab.py": "bc28c2e011fba7ed5a04c4a737d35f8e13d6ea97dda0ba5e764276c6918b46cb",
+    "scripts/training_data.py": "fd774722a2bfe6eae82259f3557b8bc3b859d2155b5dfc61a3ad47c6724d9f3d",
+    "tests/training/test_inference_export.py": "8291e5dd0bf05d69787bc25b30499de791899fb6a2fb867fab290b5351db604e"
+  }
+}

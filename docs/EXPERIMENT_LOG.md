@@ -36,3 +36,6 @@ T4 FP32, 5077504 parameters, 4 steps batch 2 context 256, official pinned model.
 
 ## F03-T02 — Full GPU training (2026-12-11 Bolivia / 2026-12-12 UTC)
 Tesla T4, PyTorch 2.14.1+cu130, AMP FP16, batch32/context256, 3000 steps, 24 576 000 prediction positions; 0 AMP skips. Preflight independiente 8 pasos. 19/19 pruebas. Baseline validation loss 6.984643722, mejor 3.124548566 (paso 750, PPL 22.749623), final 4.447543216 (PPL 85.416835), train final 0.564391420. Evidencia de sobreajuste; seleccionar best exclusivamente por validation. Tiempo registrado 162.179517 s; wrapper 165.680193 s incluye evaluación y auditoría. Pico allocated 699.256 MiB/reserved 786 MiB. Una ejecución, no benchmark formal. Archivo best.pt verificado directamente, ckpt.pt final solo reportado; test excluido.
+
+## F03-T03 — Export and test evaluation (2026-12-12)
+Colab CPU, PyTorch 2.14.1+cu130, 2 threads; 6/6 tests; 3 TLLM models, 172 tensors audited byte for byte. Independent CPU full forward 64 vectors within atol=1e-3, rtol=1e-4. Test loss 3.2263648640733678, PPL 25.187928804880418, 50946 targets, 3 documents, reset context by non-overlapping blocks. Greedy 50 new tokens repetitive. No quality/performance benchmark, no test-based tuning.

@@ -1,0 +1,4 @@
+Python 3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]
+Torch 2.14.1+cu130
+Platform Linux-6.6.159+-x86_64-with-glibc2.39
+Device CPU; threads 2

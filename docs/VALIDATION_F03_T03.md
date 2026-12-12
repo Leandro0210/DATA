@@ -1,0 +1,7 @@
+# F03-T03 validation
+- PR #11 merged at 64f2faf; Windows 19 tests passed, 6 skipped (PyTorch absent); Colab 6/6 new tests (2.044 s), CPU 2 threads.
+- Trained TLLM SHA 01bf50b1e6af6ef517625fe23d6f5b98406fa9db920557b16b8f3d4984b40b3a, 20 310 052 bytes, exact 100 tensors vs best.pt at step 750. Two tiny models 59 712 parameters, 238 884 bytes each, 36 tensors each. All 172 tensors audited against model.pt. Both ZIPs CRC and file hashes verified; shared evidence entries exact.
+- Official last-logit prompts: 15. Incremental: 14 prefills, 35 forced decodes. Colab cache/full max abs trained 1.14440918e-5, tiny_random 1.19209290e-7, tiny_window8 1.49011612e-7. Independent CPU full-forward check of all 64 vectors passed atol 1e-3, rtol 1e-4; max abs trained 1.23977661e-5, tiny models 1.04308128e-7. This check does not independently execute the cache path.
+- Test loss 3.2263648640733678, perplexity 25.187928804880418, 50 946 targets from 3 documents. Weighted NLL and perplexity recalculated from evidence; original test binary not available here. Different protocol from sampled validation.
+- Greedy 50 tokens after 8-token Bolivia prompt; repetitive and not factual. No training/selection changes.
+- Preserve original evidence ZIP in Git; large inference artifacts remain outside Git, backup original archive. Verify locally with scripts/verify_f03_t03_evidence.py --artifact-zip <path>. Optional independent forward check requires torch. No new CUDA or C++ inference tests yet; large scaling models and TSAN pending.

@@ -1,0 +1,939 @@
+{
+  "parameters": 5077504,
+  "bytes": 20310052,
+  "sha256": "01bf50b1e6af6ef517625fe23d6f5b98406fa9db920557b16b8f3d4984b40b3a",
+  "tensors": [
+    {
+      "name": "tok_emb.weight",
+      "shape": [
+        1024,
+        256
+      ],
+      "offset_bytes": 36,
+      "bytes": 1048576,
+      "sha256": "d79e9767afdec1461f1469539d0b15ae22763da487ea7e74239e8e865a374e54"
+    },
+    {
+      "name": "pos_emb.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "offset_bytes": 1048612,
+      "bytes": 262144,
+      "sha256": "bdb970f9e6b5c537c39ac414fca41ae8029021adcabcf626cd8c81b9837d53c9"
+    },
+    {
+      "name": "blocks.0.ln1.weight",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 1310756,
+      "bytes": 1024,
+      "sha256": "963c529a56492bc1ef73bfdbdfbe3a14702142f42858f694fa4e88202b5f2009"
+    },
+    {
+      "name": "blocks.0.ln1.bias",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 1311780,
+      "bytes": 1024,
+      "sha256": "c95b0fb54fc6af393365bd36fe3d11ce64fa18c785055cd9f9d6a4a87ae40651"
+    },
+    {
+      "name": "blocks.0.conv.weight",
+      "shape": [
+        256,
+        4
+      ],
+      "offset_bytes": 1312804,
+      "bytes": 4096,
+      "sha256": "4f2fc98992efc2095146df6276fdeaeb8e4a028df6149de1401dc59beecb2f53"
+    },
+    {
+      "name": "blocks.0.conv.bias",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 1316900,
+      "bytes": 1024,
+      "sha256": "9bd9e440a38fef556ff7ce8aa0c9def0b82da3884f7f13951b95ec7e35485712"
+    },
+    {
+      "name": "blocks.0.ln2.weight",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 1317924,
+      "bytes": 1024,
+      "sha256": "edc743ad72aa3e93a7b3fe9fd51aa84dbecac64fd985e054b92592e0277389cc"
+    },
+    {
+      "name": "blocks.0.ln2.bias",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 1318948,
+      "bytes": 1024,
+      "sha256": "642585650651aa6c34e60c40f01552bc91d47d9854e3a2c201d21aa1c3fe0a6f"
+    },
+    {
+      "name": "blocks.0.attn.qkv.weight",
+      "shape": [
+        768,
+        256
+      ],
+      "offset_bytes": 1319972,
+      "bytes": 786432,
+      "sha256": "56c7f9911f3b6634533ac9328c0edacd14ca36ae8a3ec4fd71ca3948e9d8168a"
+    },
+    {
+      "name": "blocks.0.attn.qkv.bias",
+      "shape": [
+        768
+      ],
+      "offset_bytes": 2106404,
+      "bytes": 3072,
+      "sha256": "fd584ac1f0b23a7b993c70c8d4f1b792e765ef469d8e946242ae6502c1964705"
+    },
+    {
+      "name": "blocks.0.attn.proj.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "offset_bytes": 2109476,
+      "bytes": 262144,
+      "sha256": "81d0c6289c9c426110d5f84d9d4d1726cb6e70f50693ea5f5a45d383232c12e2"
+    },
+    {
+      "name": "blocks.0.attn.proj.bias",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 2371620,
+      "bytes": 1024,
+      "sha256": "48babd69abe540de271e25bb2626f799c42005b80609e47dd9fb95eb1129092f"
+    },
+    {
+      "name": "blocks.0.ln3.weight",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 2372644,
+      "bytes": 1024,
+      "sha256": "f307a241c923f0b4d0d64d5207b5544031f6c2b0cd734dd6aac9656629d9a875"
+    },
+    {
+      "name": "blocks.0.ln3.bias",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 2373668,
+      "bytes": 1024,
+      "sha256": "6362d576842795fecc61d9d5b7356e4e1596546e8ba1f2d2f845391a7af9bb9d"
+    },
+    {
+      "name": "blocks.0.fc1.weight",
+      "shape": [
+        1024,
+        256
+      ],
+      "offset_bytes": 2374692,
+      "bytes": 1048576,
+      "sha256": "dac7cb567f1421810cf075272bd266252d2bfe1b9c1260dd2afdedbc293c88a9"
+    },
+    {
+      "name": "blocks.0.fc1.bias",
+      "shape": [
+        1024
+      ],
+      "offset_bytes": 3423268,
+      "bytes": 4096,
+      "sha256": "d6d9203f7f53015f46b902af792a16a67c88475dab99168d543e97777e314f11"
+    },
+    {
+      "name": "blocks.0.fc2.weight",
+      "shape": [
+        256,
+        1024
+      ],
+      "offset_bytes": 3427364,
+      "bytes": 1048576,
+      "sha256": "817a16790b0a53e2593fe579878de38105813e7302349a619226d09ad5ea3fe2"
+    },
+    {
+      "name": "blocks.0.fc2.bias",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 4475940,
+      "bytes": 1024,
+      "sha256": "3ad42883a2e4bef529f636d2d1c546281a25f3d1aca5488933c67325446f593d"
+    },
+    {
+      "name": "blocks.1.ln1.weight",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 4476964,
+      "bytes": 1024,
+      "sha256": "63353544119f72223a89e9444ae81c3928b1860a1535506382db09d032e225b0"
+    },
+    {
+      "name": "blocks.1.ln1.bias",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 4477988,
+      "bytes": 1024,
+      "sha256": "16a2cb3ce0c8120befc4c1ba5bf9d6a41d40464b694bc77555be6524eab1c468"
+    },
+    {
+      "name": "blocks.1.conv.weight",
+      "shape": [
+        256,
+        4
+      ],
+      "offset_bytes": 4479012,
+      "bytes": 4096,
+      "sha256": "b86273ae283b617a3a6256d7a27a3a779c3b53ae7b9a58ec9fdbb1ac9b326955"
+    },
+    {
+      "name": "blocks.1.conv.bias",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 4483108,
+      "bytes": 1024,
+      "sha256": "43386b26888a652c6a0b1178562c799f869a6662aaab232d78d958eb9dfd507c"
+    },
+    {
+      "name": "blocks.1.ln2.weight",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 4484132,
+      "bytes": 1024,
+      "sha256": "58396b8ba3d050d1d3b1a30a6c2287c3b41596147a69e02108513b696a824f6a"
+    },
+    {
+      "name": "blocks.1.ln2.bias",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 4485156,
+      "bytes": 1024,
+      "sha256": "ecdb3b05d6b9656396b4dbd58e1dfb58c3a5ab3ec2034344dad5955095c4a797"
+    },
+    {
+      "name": "blocks.1.attn.qkv.weight",
+      "shape": [
+        768,
+        256
+      ],
+      "offset_bytes": 4486180,
+      "bytes": 786432,
+      "sha256": "9db831d0d45933caf88b663c570718d9c9e6a694ed64a1cc971222e3a89852f4"
+    },
+    {
+      "name": "blocks.1.attn.qkv.bias",
+      "shape": [
+        768
+      ],
+      "offset_bytes": 5272612,
+      "bytes": 3072,
+      "sha256": "a25737be692a7d57a027c4b2843174680e09152bedef1f5ab1e5af7694b42094"
+    },
+    {
+      "name": "blocks.1.attn.proj.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "offset_bytes": 5275684,
+      "bytes": 262144,
+      "sha256": "62723c8b9c1ab6abcf5653ac2c1a6e60248f0464416a542c86da20a3e48f6782"
+    },
+    {
+      "name": "blocks.1.attn.proj.bias",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 5537828,
+      "bytes": 1024,
+      "sha256": "49d3d627b12607c249567f271f6346eb6a241af70cf58b39b28aba7fb7bb3cfb"
+    },
+    {
+      "name": "blocks.1.ln3.weight",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 5538852,
+      "bytes": 1024,
+      "sha256": "51211b01f08e8893894b0472313bdc55350dd22668b2bb63bd77e34213bf2ae3"
+    },
+    {
+      "name": "blocks.1.ln3.bias",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 5539876,
+      "bytes": 1024,
+      "sha256": "eb9d961433264f36a62c0f68275187c44edc331196434c9a6914f9e60f37841a"
+    },
+    {
+      "name": "blocks.1.fc1.weight",
+      "shape": [
+        1024,
+        256
+      ],
+      "offset_bytes": 5540900,
+      "bytes": 1048576,
+      "sha256": "5a5a45a0dafe35ec89bf3fdf912144749e57aae486bbfdbb6cc2a2a71fea5b6f"
+    },
+    {
+      "name": "blocks.1.fc1.bias",
+      "shape": [
+        1024
+      ],
+      "offset_bytes": 6589476,
+      "bytes": 4096,
+      "sha256": "8e90fa1d81baab2707615616b4c9acb9c08c8ebf7ceb5bedf16f82889e266031"
+    },
+    {
+      "name": "blocks.1.fc2.weight",
+      "shape": [
+        256,
+        1024
+      ],
+      "offset_bytes": 6593572,
+      "bytes": 1048576,
+      "sha256": "f047675efc37704a2e640262ece95423ea4f99d95260d9be8f38189739221e3e"
+    },
+    {
+      "name": "blocks.1.fc2.bias",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 7642148,
+      "bytes": 1024,
+      "sha256": "c48388665065c1be480fe52c6fcba70eb05abe171523bdfa38327193a3300f22"
+    },
+    {
+      "name": "blocks.2.ln1.weight",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 7643172,
+      "bytes": 1024,
+      "sha256": "2b22a15ebc6efb00d8c7987919f0103f0e3fc25659b742ee9c424850ce2e1896"
+    },
+    {
+      "name": "blocks.2.ln1.bias",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 7644196,
+      "bytes": 1024,
+      "sha256": "50858d58b373f3c71d825042518e0e6be0a851dab725fa4579c0169d6281ac07"
+    },
+    {
+      "name": "blocks.2.conv.weight",
+      "shape": [
+        256,
+        4
+      ],
+      "offset_bytes": 7645220,
+      "bytes": 4096,
+      "sha256": "ebe83a52da83cea39e82b9c1862b121143d084bcfa75cf91412b15933a913a72"
+    },
+    {
+      "name": "blocks.2.conv.bias",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 7649316,
+      "bytes": 1024,
+      "sha256": "3ae5da850a62ae2aae1fc0e9679cd29441c3e59c11b72f0cc4a09b2aff6da4f5"
+    },
+    {
+      "name": "blocks.2.ln2.weight",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 7650340,
+      "bytes": 1024,
+      "sha256": "58def1be2dd42cde3223e7e7a060ae6eec1b4c6090579a652cc46f53b5492773"
+    },
+    {
+      "name": "blocks.2.ln2.bias",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 7651364,
+      "bytes": 1024,
+      "sha256": "59e0a145e9a0c4e7d3e022bb2b05e429afbd7c353a12c4008083fef51ef701b8"
+    },
+    {
+      "name": "blocks.2.attn.qkv.weight",
+      "shape": [
+        768,
+        256
+      ],
+      "offset_bytes": 7652388,
+      "bytes": 786432,
+      "sha256": "927c8b1432dd71b0c8c4cc8f0313bfaff4f63aed3d10407a802ac76444eacf4a"
+    },
+    {
+      "name": "blocks.2.attn.qkv.bias",
+      "shape": [
+        768
+      ],
+      "offset_bytes": 8438820,
+      "bytes": 3072,
+      "sha256": "8f10c172e400e0ce05f5e5829c67ff0c6ea2f03c011d1eaf69fcaf4ae8e95c18"
+    },
+    {
+      "name": "blocks.2.attn.proj.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "offset_bytes": 8441892,
+      "bytes": 262144,
+      "sha256": "303ffd84e411918e769ca19601282bddb58381d566b34b473aac7ed9d114531f"
+    },
+    {
+      "name": "blocks.2.attn.proj.bias",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 8704036,
+      "bytes": 1024,
+      "sha256": "8e362899dfb2bfe2293f96b2980ee8d873b772c904c2cdaeec5c364256e121ca"
+    },
+    {
+      "name": "blocks.2.ln3.weight",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 8705060,
+      "bytes": 1024,
+      "sha256": "ee902ad28587bccd65e6341ea89a8fc3a7e3ed99eb434682f96535ffcc973c19"
+    },
+    {
+      "name": "blocks.2.ln3.bias",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 8706084,
+      "bytes": 1024,
+      "sha256": "f1ba494992149955b8e47084d9ec77f17e9713d378d4148507318fd75f555d40"
+    },
+    {
+      "name": "blocks.2.fc1.weight",
+      "shape": [
+        1024,
+        256
+      ],
+      "offset_bytes": 8707108,
+      "bytes": 1048576,
+      "sha256": "ce00bd54d8f362f93e7a68de6c65db0531da40491d2212394e57a6d1dd7d02ff"
+    },
+    {
+      "name": "blocks.2.fc1.bias",
+      "shape": [
+        1024
+      ],
+      "offset_bytes": 9755684,
+      "bytes": 4096,
+      "sha256": "3b8aea6fe80031a91ffd7982f6739f7b1a8fc16c3fea7a1ff4a0ab84d7d1a152"
+    },
+    {
+      "name": "blocks.2.fc2.weight",
+      "shape": [
+        256,
+        1024
+      ],
+      "offset_bytes": 9759780,
+      "bytes": 1048576,
+      "sha256": "402c85b35d06548bb237aa182c9d9aa056423ecaa17fc49d2e1949611e85dad5"
+    },
+    {
+      "name": "blocks.2.fc2.bias",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 10808356,
+      "bytes": 1024,
+      "sha256": "2714fe96643c4a2e578e9c70e618459d6d422c53ca13f278df90ead6533fc9d8"
+    },
+    {
+      "name": "blocks.3.ln1.weight",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 10809380,
+      "bytes": 1024,
+      "sha256": "a737c4ca937d07eb97cb7f36de1574eeb914a8f4433b391c21152dd4d23dac55"
+    },
+    {
+      "name": "blocks.3.ln1.bias",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 10810404,
+      "bytes": 1024,
+      "sha256": "0c392cbd57aa7e1a90b60a9d9462391fe2562b6c4054fdaa65c4fb341fc845f9"
+    },
+    {
+      "name": "blocks.3.conv.weight",
+      "shape": [
+        256,
+        4
+      ],
+      "offset_bytes": 10811428,
+      "bytes": 4096,
+      "sha256": "caed66dc0ab8a21c15e315afae61cda30b0305f1bcb0bbf9bb95c217bf36a1da"
+    },
+    {
+      "name": "blocks.3.conv.bias",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 10815524,
+      "bytes": 1024,
+      "sha256": "658d27bad368c57cd6fcf46e8b98ff449e82be400598f834b259a94a99180bce"
+    },
+    {
+      "name": "blocks.3.ln2.weight",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 10816548,
+      "bytes": 1024,
+      "sha256": "b058671f3874bae99babef313a6229699577ba658a396b1ef18854a04a99c2cf"
+    },
+    {
+      "name": "blocks.3.ln2.bias",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 10817572,
+      "bytes": 1024,
+      "sha256": "339a2e5ebfa3612e5aea5c8da701b5c0c54cf947ac814c417bfcbbd47d5e0026"
+    },
+    {
+      "name": "blocks.3.attn.qkv.weight",
+      "shape": [
+        768,
+        256
+      ],
+      "offset_bytes": 10818596,
+      "bytes": 786432,
+      "sha256": "a00314f460d8cfe1745bdbe4ea521a2bd746d95cc2bbd7071643fd4b58a75d28"
+    },
+    {
+      "name": "blocks.3.attn.qkv.bias",
+      "shape": [
+        768
+      ],
+      "offset_bytes": 11605028,
+      "bytes": 3072,
+      "sha256": "4d9c53d2d24c1644f5043cd9a057dcebf0eb19bb368dd546032697331d891c6e"
+    },
+    {
+      "name": "blocks.3.attn.proj.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "offset_bytes": 11608100,
+      "bytes": 262144,
+      "sha256": "a60f2ce4d5a4024ceb8cd836be3037501b07cdf7b91e503d4022080563b55fb7"
+    },
+    {
+      "name": "blocks.3.attn.proj.bias",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 11870244,
+      "bytes": 1024,
+      "sha256": "8ca8a4d15f15f61d7d4ce44d7e64fb3db1041ebb2a2c4e70805022eada0f880e"
+    },
+    {
+      "name": "blocks.3.ln3.weight",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 11871268,
+      "bytes": 1024,
+      "sha256": "c112a21bdf6389fdc21d635f9102f4bf3f9769ca783a0f7f46834612e93b826d"
+    },
+    {
+      "name": "blocks.3.ln3.bias",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 11872292,
+      "bytes": 1024,
+      "sha256": "04638d4f0bf3ffdf820c77d0e6a9db30f8a100d69e37df0a2892a76793cc8018"
+    },
+    {
+      "name": "blocks.3.fc1.weight",
+      "shape": [
+        1024,
+        256
+      ],
+      "offset_bytes": 11873316,
+      "bytes": 1048576,
+      "sha256": "ad476d09ebda8991600e236915eb9ad1830a65876036d2f50cdbeced69017e71"
+    },
+    {
+      "name": "blocks.3.fc1.bias",
+      "shape": [
+        1024
+      ],
+      "offset_bytes": 12921892,
+      "bytes": 4096,
+      "sha256": "947bfeeef7412cb9f99024d686bc059c8730d4819f25f06a57dd26af5c3b817f"
+    },
+    {
+      "name": "blocks.3.fc2.weight",
+      "shape": [
+        256,
+        1024
+      ],
+      "offset_bytes": 12925988,
+      "bytes": 1048576,
+      "sha256": "3c54b9c80a486cc16d4468a80c7253601dc7f3aab45fd3b0f56fa007edff8c79"
+    },
+    {
+      "name": "blocks.3.fc2.bias",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 13974564,
+      "bytes": 1024,
+      "sha256": "b828a02408d28940a613bc2ee8248a3ed754add5d06a7daa207f23e8c16a4395"
+    },
+    {
+      "name": "blocks.4.ln1.weight",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 13975588,
+      "bytes": 1024,
+      "sha256": "3add7930d0e383c166628594fbf73fcdcdb141f30534fee75e58f8203b0f07af"
+    },
+    {
+      "name": "blocks.4.ln1.bias",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 13976612,
+      "bytes": 1024,
+      "sha256": "cff5fdde687bdab1f8e3a08734f42af61727cbb3a537c99cf6e401571122e7f7"
+    },
+    {
+      "name": "blocks.4.conv.weight",
+      "shape": [
+        256,
+        4
+      ],
+      "offset_bytes": 13977636,
+      "bytes": 4096,
+      "sha256": "27ef71afe0c0b624cd91cd4871caeab53e1bce53cfcf4eb115a619d117e92bf5"
+    },
+    {
+      "name": "blocks.4.conv.bias",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 13981732,
+      "bytes": 1024,
+      "sha256": "2eede8f73d3af3223f295a079b556217034d22ebf00ea37b9c961f6d47227c7a"
+    },
+    {
+      "name": "blocks.4.ln2.weight",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 13982756,
+      "bytes": 1024,
+      "sha256": "474090d767c764b051579de564fa495e1d342aee0a193f03b3946f3da9625fdc"
+    },
+    {
+      "name": "blocks.4.ln2.bias",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 13983780,
+      "bytes": 1024,
+      "sha256": "2b7b214cf4d5416558325c223c9094a5b9cc7b6dd74d13f31f36af068e4acf4a"
+    },
+    {
+      "name": "blocks.4.attn.qkv.weight",
+      "shape": [
+        768,
+        256
+      ],
+      "offset_bytes": 13984804,
+      "bytes": 786432,
+      "sha256": "b566d1aae689ec875bd7d6c26899cbc011f743f183c2b0f35f604358be0c32a1"
+    },
+    {
+      "name": "blocks.4.attn.qkv.bias",
+      "shape": [
+        768
+      ],
+      "offset_bytes": 14771236,
+      "bytes": 3072,
+      "sha256": "2e1c91aa09edc1a1d7f80c3549162176c7ce4783be6d605af48aba1dd88fa038"
+    },
+    {
+      "name": "blocks.4.attn.proj.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "offset_bytes": 14774308,
+      "bytes": 262144,
+      "sha256": "e5132c61ecd04f33b852e900fe6bd7738304d4d9e9179ba91cd3f3ed8c7d144d"
+    },
+    {
+      "name": "blocks.4.attn.proj.bias",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 15036452,
+      "bytes": 1024,
+      "sha256": "baa7d0a3c3c36aa710982a2cca000878503bd691b588ee5a8b7f29351d18a418"
+    },
+    {
+      "name": "blocks.4.ln3.weight",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 15037476,
+      "bytes": 1024,
+      "sha256": "86d406446734da5370313a5d19656f2e25b4ac79c342bb7c3037d5b33761c3ff"
+    },
+    {
+      "name": "blocks.4.ln3.bias",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 15038500,
+      "bytes": 1024,
+      "sha256": "a039f98e8f51811b19ffffecbeb0bf867655f37c8d0829eab9d0bca6e11179ca"
+    },
+    {
+      "name": "blocks.4.fc1.weight",
+      "shape": [
+        1024,
+        256
+      ],
+      "offset_bytes": 15039524,
+      "bytes": 1048576,
+      "sha256": "5bc50af3a7d9556039ffb3a2476b44172e157e23fbd94e7ef930f0361bafdf2b"
+    },
+    {
+      "name": "blocks.4.fc1.bias",
+      "shape": [
+        1024
+      ],
+      "offset_bytes": 16088100,
+      "bytes": 4096,
+      "sha256": "e4943fca84616e7eec3e91b77c89e0eae75bc5a3d5001740d5b89c1be10df4b2"
+    },
+    {
+      "name": "blocks.4.fc2.weight",
+      "shape": [
+        256,
+        1024
+      ],
+      "offset_bytes": 16092196,
+      "bytes": 1048576,
+      "sha256": "89db5687c33a3a67318ec811c25a022bc5553a2416052159b292bca7cdb66a57"
+    },
+    {
+      "name": "blocks.4.fc2.bias",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 17140772,
+      "bytes": 1024,
+      "sha256": "27e79c773199b0c9e10dd196e9aaab572176044a8218812b939b3b92f09d4f89"
+    },
+    {
+      "name": "blocks.5.ln1.weight",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 17141796,
+      "bytes": 1024,
+      "sha256": "70ee8738352378e108b2236a0ba078d8fd328cfeb28ece4c270964de75b30909"
+    },
+    {
+      "name": "blocks.5.ln1.bias",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 17142820,
+      "bytes": 1024,
+      "sha256": "4020234bb993713a07895e85d98b73812fe4e45656853c895d73d5a4abceb827"
+    },
+    {
+      "name": "blocks.5.conv.weight",
+      "shape": [
+        256,
+        4
+      ],
+      "offset_bytes": 17143844,
+      "bytes": 4096,
+      "sha256": "65577130f48a4b807fdd81ab0a23633b812a134414dcbc1aab139915335efd6e"
+    },
+    {
+      "name": "blocks.5.conv.bias",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 17147940,
+      "bytes": 1024,
+      "sha256": "7f5ad3f59b658e445c9885a958258c2122a3d55cbb548be996d8805ea5067a2e"
+    },
+    {
+      "name": "blocks.5.ln2.weight",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 17148964,
+      "bytes": 1024,
+      "sha256": "7fb6e66505b870789e138b77c446e7eceb04e950b0d8759055e7c77925d8dcb8"
+    },
+    {
+      "name": "blocks.5.ln2.bias",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 17149988,
+      "bytes": 1024,
+      "sha256": "0b60fe915db556f2a413378d9813f60f08c0a05a80b9d35b8811d93faf78066a"
+    },
+    {
+      "name": "blocks.5.attn.qkv.weight",
+      "shape": [
+        768,
+        256
+      ],
+      "offset_bytes": 17151012,
+      "bytes": 786432,
+      "sha256": "24ca19f9f141480a0f7f655a3170d7241b3c2c7e3a8b9df119e4526391f602ab"
+    },
+    {
+      "name": "blocks.5.attn.qkv.bias",
+      "shape": [
+        768
+      ],
+      "offset_bytes": 17937444,
+      "bytes": 3072,
+      "sha256": "5b17b1b036e7c328ab90e283bf9f35d7ee1f34e72ea06833dddd322fde4d2363"
+    },
+    {
+      "name": "blocks.5.attn.proj.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "offset_bytes": 17940516,
+      "bytes": 262144,
+      "sha256": "05363ed62f15d9c57e1a4637739beab6ebfc0b010576acc5f15d08bac8944ba9"
+    },
+    {
+      "name": "blocks.5.attn.proj.bias",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 18202660,
+      "bytes": 1024,
+      "sha256": "9c3356d2f25f0fb2e1e4407e6cd82c7f82e13ec580f5eb80f0b6571f98815078"
+    },
+    {
+      "name": "blocks.5.ln3.weight",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 18203684,
+      "bytes": 1024,
+      "sha256": "ba5546cb2ce738475e44a7bda5a80f98c705841aee532ace68186cbcb04f245e"
+    },
+    {
+      "name": "blocks.5.ln3.bias",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 18204708,
+      "bytes": 1024,
+      "sha256": "5e2a7f0efa035eb82ba90c02139da712128ec653f963e781494690ef615bfcd9"
+    },
+    {
+      "name": "blocks.5.fc1.weight",
+      "shape": [
+        1024,
+        256
+      ],
+      "offset_bytes": 18205732,
+      "bytes": 1048576,
+      "sha256": "68bff7a3d84b4a5c2184c26442da976e2f89d9d2882f2e277a5e8f4d9781e87c"
+    },
+    {
+      "name": "blocks.5.fc1.bias",
+      "shape": [
+        1024
+      ],
+      "offset_bytes": 19254308,
+      "bytes": 4096,
+      "sha256": "e51a05e010a86bd3d97dbaf6050dc06aec3f60723b79783ccd503c810f7b9ece"
+    },
+    {
+      "name": "blocks.5.fc2.weight",
+      "shape": [
+        256,
+        1024
+      ],
+      "offset_bytes": 19258404,
+      "bytes": 1048576,
+      "sha256": "5f3c688dd53fde13b2225d2ff546f5ea4a312ab7ed94879bfc39ddddcf2c97b5"
+    },
+    {
+      "name": "blocks.5.fc2.bias",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 20306980,
+      "bytes": 1024,
+      "sha256": "13f460d92994dba4bf56d031ae20128f4647ae881a64e4dae0e4e44989622ad8"
+    },
+    {
+      "name": "ln_f.weight",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 20308004,
+      "bytes": 1024,
+      "sha256": "dea0c5cd65dedd63d20e174cf461f4e9bc33437fd2fe352896a7027344f7b4b2"
+    },
+    {
+      "name": "ln_f.bias",
+      "shape": [
+        256
+      ],
+      "offset_bytes": 20309028,
+      "bytes": 1024,
+      "sha256": "cfc5efe5df46673b0699fb402b186597ff59c021080599245a9fd09c4acf3c6f"
+    }
+  ]
+}

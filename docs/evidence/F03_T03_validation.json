@@ -1,0 +1,291 @@
+{
+  "schema_version": 1,
+  "base_merge": "64f2fafaeca9dc1d90e86b4cf191713bdf1ef1ab",
+  "windows": {
+    "passed": 19,
+    "skipped": 6
+  },
+  "colab_new_tests": 6,
+  "evidence_zip_sha256": "201eca4de7d565382d374beb5612694f78bd2720574371cb0efbabf3682a5bee",
+  "artifact_zip_sha256": "afeb54e70b0feb7e73709054d7a7b1aa190837c0fe32a8da172d9cf53a43b3fe",
+  "evidence_members_sha256": {
+    "logs/COLAB_BUNDLE_MANIFEST.json": "432ba06eea5ef514a912f0ace043390409bd4eedd7d26ae7d97634f892cc682f",
+    "logs/environment.txt": "1f833954464d87f88eeda4a3f819c925c044978668cdc50a14daa786d1cb418f",
+    "logs/export.txt": "a26901c1804b0ed4a14605e26a92243ea8d0f52aac84bf9b731955e390e01758",
+    "logs/tests.txt": "5e9d280f42b593d670e1352fc57530bda8aa38467e4fb70abd03b2e5efd6dc67",
+    "export/manifest.json": "e7af3cc25785640c53cd1ba6eae8467d1ffb293cdb1d4b3df75bdcadf5a53164",
+    "export/tiny_random/config.json": "6a86dd23481f040335ac87048b6c662813c220b10d518fc807c951c8bebba996",
+    "export/tiny_random/incremental_reference.json": "bd5b236654415c80a3d53af2d6f54ab7585f041433cdc00216e52c77143027c0",
+    "export/tiny_random/reference.json": "0865e4282affb2ebdc5e566952da785f76a33830eadb5364dc18ec98752a5f30",
+    "export/tiny_random/weights_audit.json": "44b4c77807ab214ceb8615063650b5c6e88a7cd29c855445ee202c699f9391a9",
+    "export/tiny_window8/config.json": "f264f1be68c405b31923fc7be1d52cca2fda6906e58ec9e73ea7ad9d4b08161a",
+    "export/tiny_window8/incremental_reference.json": "4833d632bb4bac73dc80a19874c29abadc39eefc8b0ce3a3f048073d72d4fafc",
+    "export/tiny_window8/reference.json": "5b994491d7e7640510a5bb7e51aedaa6410c458b02f09ace7378c6898a5e444a",
+    "export/tiny_window8/weights_audit.json": "ed17564c4ed7f166ee0b78b9a1780b8b021c7b175f7699ca7d72ae3d550e9aba",
+    "export/trained/config.json": "66cb18552cd20ce92f5184b8f95ca9f4fb4944f1d63257a3fc1617d139e97f14",
+    "export/trained/generation.json": "340699c90625b5efd3a3806f78ee83aef81eee820504795cd7bee4ae066372aa",
+    "export/trained/incremental_reference.json": "844b916760b8634766c41696f92c2dbda4360710866299079be5251c8d27551b",
+    "export/trained/losses.csv": "aed236c3dff645662190cab46475c4658b0d4057c2a2362604282f44caa77721",
+    "export/trained/reference.json": "5cd9a940ecbea1c1f6d8bab8c7707b35cdf913e48a76b5393f39605b61333ecc",
+    "export/trained/test_metrics.json": "db9c22d6f1501260f0351a4d54d24c2db841770e70ab2af0a4978c1f0b482d93",
+    "export/trained/weights_audit.json": "6aa62a87188ef349ceb0cc471615b32c47c72d6e8e05f5222a51eff6b18aa24e"
+  },
+  "artifact_members_sha256": {
+    "manifest.json": "e7af3cc25785640c53cd1ba6eae8467d1ffb293cdb1d4b3df75bdcadf5a53164",
+    "tiny_random/config.json": "6a86dd23481f040335ac87048b6c662813c220b10d518fc807c951c8bebba996",
+    "tiny_random/incremental_reference.json": "bd5b236654415c80a3d53af2d6f54ab7585f041433cdc00216e52c77143027c0",
+    "tiny_random/model.pt": "e57d7b24ec14dfda5e1c9869245e072add7d072d93b5ae53139744830627f8db",
+    "tiny_random/reference.json": "0865e4282affb2ebdc5e566952da785f76a33830eadb5364dc18ec98752a5f30",
+    "tiny_random/weights.bin": "5956f4daa6134435cb09ec264b45774dcaaa8f6fe008f5bdc6e5cbd518698e02",
+    "tiny_random/weights_audit.json": "44b4c77807ab214ceb8615063650b5c6e88a7cd29c855445ee202c699f9391a9",
+    "tiny_window8/config.json": "f264f1be68c405b31923fc7be1d52cca2fda6906e58ec9e73ea7ad9d4b08161a",
+    "tiny_window8/incremental_reference.json": "4833d632bb4bac73dc80a19874c29abadc39eefc8b0ce3a3f048073d72d4fafc",
+    "tiny_window8/model.pt": "cddd344348af29255ac56c2d446b759a33a97640d617f68a6416de4817c7100d",
+    "tiny_window8/reference.json": "5b994491d7e7640510a5bb7e51aedaa6410c458b02f09ace7378c6898a5e444a",
+    "tiny_window8/weights.bin": "24c49143628272645f366bc77fdb444c89050d51af5ea1a600946a23f97cc61a",
+    "tiny_window8/weights_audit.json": "ed17564c4ed7f166ee0b78b9a1780b8b021c7b175f7699ca7d72ae3d550e9aba",
+    "trained/config.json": "66cb18552cd20ce92f5184b8f95ca9f4fb4944f1d63257a3fc1617d139e97f14",
+    "trained/generation.json": "340699c90625b5efd3a3806f78ee83aef81eee820504795cd7bee4ae066372aa",
+    "trained/incremental_reference.json": "844b916760b8634766c41696f92c2dbda4360710866299079be5251c8d27551b",
+    "trained/losses.csv": "aed236c3dff645662190cab46475c4658b0d4057c2a2362604282f44caa77721",
+    "trained/model.pt": "a9a0bdcf0976499da305ca0ea7e67ec53db05c40e62d03007f6e95fba44b63c5",
+    "trained/reference.json": "5cd9a940ecbea1c1f6d8bab8c7707b35cdf913e48a76b5393f39605b61333ecc",
+    "trained/test_metrics.json": "db9c22d6f1501260f0351a4d54d24c2db841770e70ab2af0a4978c1f0b482d93",
+    "trained/weights.bin": "01bf50b1e6af6ef517625fe23d6f5b98406fa9db920557b16b8f3d4984b40b3a",
+    "trained/weights_audit.json": "6aa62a87188ef349ceb0cc471615b32c47c72d6e8e05f5222a51eff6b18aa24e"
+  },
+  "bundle": {
+    "schema_version": 1,
+    "git_head": "64f2fafaeca9dc1d90e86b4cf191713bdf1ef1ab",
+    "git_dirty": true,
+    "dataset_sha256": "b5c911a380ea025f293f75b9eadb12233c0fd2de8e57c1debab8e0e539ab4236",
+    "checkpoint_sha256": "c7ed7cbfe363f8e5a400a0ece104261a1884218fa84ccc4b286c51d8f32b05e3",
+    "files": {
+      "artifacts/training/f03_base_v1/best.pt": "c7ed7cbfe363f8e5a400a0ece104261a1884218fa84ccc4b286c51d8f32b05e3",
+      "configs/inference_scaling.json": "e2ba3f0bfd9956a4fc4df7c3d0afe20b00e69555012f8a95da2c82afe4537be0",
+      "data/processed/football_small_v1_tokens/ATTRIBUTION.txt": "7056ffe0556bdb4df984f23fb5e0224527b456e5b68ebda71dd7ad9ae9e5d3ae",
+      "data/processed/football_small_v1_tokens/manifest.json": "b5c911a380ea025f293f75b9eadb12233c0fd2de8e57c1debab8e0e539ab4236",
+      "data/processed/football_small_v1_tokens/merges.tsv": "06fa2360b041dc44f703f641be76f52a8866b2dee01d29236e1ae97d08c04c10",
+      "data/processed/football_small_v1_tokens/test.bin": "e6db49ba34d97b8ae3e14e6a4efd0f5fbdf7decae48cd110848b43850d8f0752",
+      "data/processed/football_small_v1_tokens/test.offsets.tsv": "d7a613a5da403b201568f6ca84e42df467af856e84c5b8228d5bd54a5825456c",
+      "docs/F03_T03_INFERENCE_EXPORT.md": "f392a00564288d0070afbfa26ae1a030933b16f1c68b2164eba9b52431d72c4f",
+      "docs/evidence/F02_T05_export_reported.json": "2f2b313d6923c94c1c16410dc701b3ac4e5071318a03b1f359fcb13854ded4a5",
+      "docs/evidence/F03_T02_colab/run/losses.csv": "aed236c3dff645662190cab46475c4658b0d4057c2a2362604282f44caa77721",
+      "notebooks/05_inference_export.ipynb": "80735352897e4c19796b338d7154ad9043da1c0e25d43ec2b6f47d8ea1c96553",
+      "reference/upstream/final_project/reference/export.py": "b14055aaf2159b81ce2265f0c043a1683b27946ddbc56f7317a615db9a01d6eb",
+      "reference/upstream/final_project/reference/model.py": "f54dc8e6a7dee0f6c4409b9dd6998a37922042d6d2c65b1d09dbba3f2d4c8f97",
+      "scripts/export_inference.py": "c8d00fce13bd39cd2f5bfd7414c7249d57aafba765f8549e078c5a432354d2d3",
+      "scripts/package_inference_colab.py": "bc28c2e011fba7ed5a04c4a737d35f8e13d6ea97dda0ba5e764276c6918b46cb",
+      "scripts/training_data.py": "fd774722a2bfe6eae82259f3557b8bc3b859d2155b5dfc61a3ad47c6724d9f3d",
+      "tests/training/test_inference_export.py": "8291e5dd0bf05d69787bc25b30499de791899fb6a2fb867fab290b5351db604e"
+    }
+  },
+  "bundle_files_crosschecked_locally": [
+    "artifacts/training/f03_base_v1/best.pt",
+    "configs/inference_scaling.json",
+    "docs/F03_T03_INFERENCE_EXPORT.md",
+    "docs/evidence/F02_T05_export_reported.json",
+    "docs/evidence/F03_T02_colab/run/losses.csv",
+    "notebooks/05_inference_export.ipynb",
+    "scripts/export_inference.py",
+    "scripts/package_inference_colab.py",
+    "scripts/training_data.py",
+    "tests/training/test_inference_export.py"
+  ],
+  "source_sha256_lf": {
+    "scripts/export_inference.py": "c8d00fce13bd39cd2f5bfd7414c7249d57aafba765f8549e078c5a432354d2d3",
+    "scripts/package_inference_colab.py": "bc28c2e011fba7ed5a04c4a737d35f8e13d6ea97dda0ba5e764276c6918b46cb",
+    "scripts/verify_inference_artifacts.py": "b4c21718c220443bfd0d915810a5427785285419525a8aae98ac65f4b63dd317",
+    "tests/training/test_inference_export.py": "8291e5dd0bf05d69787bc25b30499de791899fb6a2fb867fab290b5351db604e",
+    "configs/inference_scaling.json": "e2ba3f0bfd9956a4fc4df7c3d0afe20b00e69555012f8a95da2c82afe4537be0",
+    "notebooks/05_inference_export.ipynb": "80735352897e4c19796b338d7154ad9043da1c0e25d43ec2b6f47d8ea1c96553",
+    "docs/F03_T03_INFERENCE_EXPORT.md": "f392a00564288d0070afbfa26ae1a030933b16f1c68b2164eba9b52431d72c4f",
+    "docs/evidence/F03_T03_independent_weights_audit.json": "6aa62a87188ef349ceb0cc471615b32c47c72d6e8e05f5222a51eff6b18aa24e"
+  },
+  "models": {
+    "trained": {
+      "config": {
+        "vocab_size": 1024,
+        "d_model": 256,
+        "n_layers": 6,
+        "n_heads": 4,
+        "context": 256,
+        "conv_width": 4,
+        "window": 0
+      },
+      "parameters": 5077504,
+      "weights_sha256": "01bf50b1e6af6ef517625fe23d6f5b98406fa9db920557b16b8f3d4984b40b3a",
+      "files": {
+        "config.json": "66cb18552cd20ce92f5184b8f95ca9f4fb4944f1d63257a3fc1617d139e97f14",
+        "generation.json": "340699c90625b5efd3a3806f78ee83aef81eee820504795cd7bee4ae066372aa",
+        "incremental_reference.json": "844b916760b8634766c41696f92c2dbda4360710866299079be5251c8d27551b",
+        "losses.csv": "aed236c3dff645662190cab46475c4658b0d4057c2a2362604282f44caa77721",
+        "model.pt": "a9a0bdcf0976499da305ca0ea7e67ec53db05c40e62d03007f6e95fba44b63c5",
+        "reference.json": "5cd9a940ecbea1c1f6d8bab8c7707b35cdf913e48a76b5393f39605b61333ecc",
+        "test_metrics.json": "db9c22d6f1501260f0351a4d54d24c2db841770e70ab2af0a4978c1f0b482d93",
+        "weights.bin": "01bf50b1e6af6ef517625fe23d6f5b98406fa9db920557b16b8f3d4984b40b3a",
+        "weights_audit.json": "6aa62a87188ef349ceb0cc471615b32c47c72d6e8e05f5222a51eff6b18aa24e"
+      }
+    },
+    "tiny_random": {
+      "config": {
+        "vocab_size": 1024,
+        "d_model": 32,
+        "n_layers": 2,
+        "n_heads": 4,
+        "context": 32,
+        "conv_width": 4,
+        "window": 0
+      },
+      "parameters": 59712,
+      "weights_sha256": "5956f4daa6134435cb09ec264b45774dcaaa8f6fe008f5bdc6e5cbd518698e02",
+      "files": {
+        "config.json": "6a86dd23481f040335ac87048b6c662813c220b10d518fc807c951c8bebba996",
+        "incremental_reference.json": "bd5b236654415c80a3d53af2d6f54ab7585f041433cdc00216e52c77143027c0",
+        "model.pt": "e57d7b24ec14dfda5e1c9869245e072add7d072d93b5ae53139744830627f8db",
+        "reference.json": "0865e4282affb2ebdc5e566952da785f76a33830eadb5364dc18ec98752a5f30",
+        "weights.bin": "5956f4daa6134435cb09ec264b45774dcaaa8f6fe008f5bdc6e5cbd518698e02",
+        "weights_audit.json": "44b4c77807ab214ceb8615063650b5c6e88a7cd29c855445ee202c699f9391a9"
+      }
+    },
+    "tiny_window8": {
+      "config": {
+        "vocab_size": 1024,
+        "d_model": 32,
+        "n_layers": 2,
+        "n_heads": 4,
+        "context": 32,
+        "conv_width": 4,
+        "window": 8
+      },
+      "parameters": 59712,
+      "weights_sha256": "24c49143628272645f366bc77fdb444c89050d51af5ea1a600946a23f97cc61a",
+      "files": {
+        "config.json": "f264f1be68c405b31923fc7be1d52cca2fda6906e58ec9e73ea7ad9d4b08161a",
+        "incremental_reference.json": "4833d632bb4bac73dc80a19874c29abadc39eefc8b0ce3a3f048073d72d4fafc",
+        "model.pt": "cddd344348af29255ac56c2d446b759a33a97640d617f68a6416de4817c7100d",
+        "reference.json": "5b994491d7e7640510a5bb7e51aedaa6410c458b02f09ace7378c6898a5e444a",
+        "weights.bin": "24c49143628272645f366bc77fdb444c89050d51af5ea1a600946a23f97cc61a",
+        "weights_audit.json": "ed17564c4ed7f166ee0b78b9a1780b8b021c7b175f7699ca7d72ae3d550e9aba"
+      }
+    }
+  },
+  "reference_checks": {
+    "trained": {
+      "official_prompts": 5,
+      "incremental_prefills": 6,
+      "incremental_decodes": 17,
+      "max_cache_full_abs_reported": 1.1444091796875e-05,
+      "max_independent_full_abs": 1.239776611328125e-05
+    },
+    "tiny_random": {
+      "official_prompts": 5,
+      "incremental_prefills": 4,
+      "incremental_decodes": 9,
+      "max_cache_full_abs_reported": 1.1920928955078125e-07,
+      "max_independent_full_abs": 1.043081283569336e-07
+    },
+    "tiny_window8": {
+      "official_prompts": 5,
+      "incremental_prefills": 4,
+      "incremental_decodes": 9,
+      "max_cache_full_abs_reported": 1.4901161193847656e-07,
+      "max_independent_full_abs": 1.043081283569336e-07
+    }
+  },
+  "test_metrics": {
+    "policy": "Each adjacent target once within document; context reset at non-overlapping blocks <=256; first token excluded; no fitting or selection",
+    "targets": 50946,
+    "loss": 3.2263648640733678,
+    "perplexity": 25.187928804880418,
+    "documents": [
+      {
+        "page_id": 17315,
+        "targets": 31890,
+        "nll_sum": 100455.95761108398,
+        "loss": 3.1500770652581997
+      },
+      {
+        "page_id": 109222,
+        "targets": 3852,
+        "nll_sum": 12242.501888275146,
+        "loss": 3.178219597163849
+      },
+      {
+        "page_id": 247606,
+        "targets": 15204,
+        "nll_sum": 51671.924865722656,
+        "loss": 3.398574379487152
+      }
+    ]
+  },
+  "generation": {
+    "prompt": "La selección boliviana de fútbol",
+    "prompt_ids": [
+      445,
+      475,
+      98,
+      867,
+      275,
+      328,
+      102,
+      962
+    ],
+    "generated_ids": [
+      263,
+      299,
+      431,
+      1009,
+      764,
+      513,
+      256,
+      66,
+      867,
+      256,
+      316,
+      48,
+      45,
+      513,
+      321,
+      433,
+      420,
+      66,
+      867,
+      256,
+      316,
+      48,
+      45,
+      513,
+      321,
+      433,
+      420,
+      66,
+      867,
+      256,
+      316,
+      48,
+      45,
+      513,
+      321,
+      433,
+      420,
+      66,
+      867,
+      256,
+      40,
+      48,
+      45,
+      48,
+      41,
+      397,
+      85,
+      114,
+      845,
+      450
+    ],
+    "continuation_utf8_replacement": ", que ganó por 3-1 a Bolivia por 0-1 con goles de Bolivia por 0-1 con goles de Bolivia por 0-1 con goles de Bolivia (0-0) y Uruguay",
+    "continuation_hex": "2c207175652067616ec3b320706f7220332d31206120426f6c6976696120706f7220302d3120636f6e20676f6c657320646520426f6c6976696120706f7220302d3120636f6e20676f6c657320646520426f6c6976696120706f7220302d3120636f6e20676f6c657320646520426f6c697669612028302d302920792055727567756179",
+    "sampling": "greedy; no quality guarantee"
+  },
+  "audit_scope": "172 tensors compared byte-for-byte with exported model.pt, trained tensors also equal selected checkpoint; 64 full-forward vectors independently recomputed in local CPU torch; test metrics arithmetic checked, test inputs not received; cache-vs-full errors reported by Colab, not independently rerun here."
+}
