@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "scope": "Linux local diagnostic, no course emulation; sanitizer synthetic only",
+  "commands": {
+    "ctest": {
+      "command": "ctest --test-dir build --output-on-failure",
+      "exit": 0,
+      "output": "Internal ctest changing into directory: /tmp/f05repo/build\nTest project /tmp/f05repo/build\n    Start 1: foundation.config\n1/9 Test #1: foundation.config ................   Passed    0.00 sec\n    Start 2: foundation.cli\n2/9 Test #2: foundation.cli ...................   Passed    0.00 sec\n    Start 3: bpe.cpu_sequential\n3/9 Test #3: bpe.cpu_sequential ...............   Passed    0.01 sec\n    Start 4: bpe.cpu_multithreaded\n4/9 Test #4: bpe.cpu_multithreaded ............   Passed    0.29 sec\n    Start 5: inference.tllm_weights\n5/9 Test #5: inference.tllm_weights ...........   Passed    0.00 sec\n    Start 6: inference.cpu_operations\n6/9 Test #6: inference.cpu_operations .........   Passed    0.00 sec\n    Start 7: inference.cpu_transformer\n7/9 Test #7: inference.cpu_transformer ........   Passed    0.00 sec\n    Start 8: inference.cpu_cache\n8/9 Test #8: inference.cpu_cache ..............   Passed    0.00 sec\n    Start 9: inference.cpu_operations_mt\n9/9 Test #9: inference.cpu_operations_mt ......   Passed    0.03 sec\n\n100% tests passed, 0 tests failed out of 9\n\nTotal Test time (real) =   0.35 sec\n"
+    },
+    "python": {
+      "command": "python -X utf8 -m unittest discover -s tests/unit -p 'test_*.py'",
+      "exit": 0,
+      "output": "...........API retry: HTTP Error 429: rate limit; waiting 30.0s\n..API retry: maxlag: ; waiting 10.0s\n..1 accepted | 9 bytes | 1\n{\n  \"schema_version\": 1,\n  \"created_at_utc\": \"2026-12-12T18:13:27.370992+00:00\",\n  \"source_api\": \"https://es.wikipedia.org/w/api.php\",\n  \"candidate_count\": 2,\n  \"snapshots\": 1,\n  \"accepted_documents\": 1,\n  \"excluded_short\": 0,\n  \"excluded_exact_duplicates\": 0,\n  \"text_bytes\": 9,\n  \"target_bytes\": 1000,\n  \"target_reached\": false,\n  \"min_article_bytes\": 1,\n  \"requests_this_run\": 1,\n  \"theme_counts\": {\n    \"clubes\": 1\n  },\n  \"stage\": \"raw acquisition, NOT a validated training corpus\"\n}\n2 accepted | 18 bytes | 2\n{\n  \"schema_version\": 1,\n  \"created_at_utc\": \"2026-12-12T18:13:27.372893+00:00\",\n  \"source_api\": \"https://es.wikipedia.org/w/api.php\",\n  \"candidate_count\": 2,\n  \"snapshots\": 2,\n  \"accepted_documents\": 2,\n  \"excluded_short\": 0,\n  \"excluded_exact_duplicates\": 0,\n  \"text_bytes\": 18,\n  \"target_bytes\": 1000,\n  \"target_reached\": false,\n  \"min_article_bytes\": 1,\n  \"requests_this_run\": 1,\n  \"theme_counts\": {\n    \"clubes\": 2\n  },\n  \"stage\": \"raw acquisition, NOT a validated training corpus\"\n}\n.Discovery 1: 2 candidates\nDiscovery 2: 2 candidates\n..............round 1/3 OK\nround 2/3 OK\nround 3/3 OK\n...........\n----------------------------------------------------------------------\nRan 41 tests in 5.253s\n\nOK\n"
+    },
+    "verifier": {
+      "command": "python -X utf8 scripts/verify_cpu_ops_mt.py --out docs/evidence/F05_T01_ops_mt_linux.json",
+      "exit": 0,
+      "output": "PASS: trained N=1 workers=1: PyTorch=4.77280762e-06, seq=0\nPASS: trained N=1 workers=2: PyTorch=4.77280762e-06, seq=0\nPASS: trained N=1 workers=4: PyTorch=4.77280762e-06, seq=0\nPASS: trained N=1 workers=8: PyTorch=4.77280762e-06, seq=0\nPASS: trained N=1 workers=16: PyTorch=4.77280762e-06, seq=0\nPASS: trained N=8 workers=1: PyTorch=6.67752808e-06, seq=0\nPASS: trained N=8 workers=2: PyTorch=6.67752808e-06, seq=0\nPASS: trained N=8 workers=4: PyTorch=6.67752808e-06, seq=0\nPASS: trained N=8 workers=8: PyTorch=6.67752808e-06, seq=0\nPASS: trained N=8 workers=16: PyTorch=6.67752808e-06, seq=0\nPASS: tiny_random N=1 workers=1: PyTorch=4.76566162e-07, seq=0\nPASS: tiny_random N=1 workers=2: PyTorch=4.76566162e-07, seq=0\nPASS: tiny_random N=1 workers=4: PyTorch=4.76566162e-07, seq=0\nPASS: tiny_random N=1 workers=8: PyTorch=4.76566162e-07, seq=0\nPASS: tiny_random N=1 workers=16: PyTorch=4.76566162e-07, seq=0\nPASS: tiny_random N=10 workers=1: PyTorch=7.19226684e-07, seq=0\nPASS: tiny_random N=10 workers=2: PyTorch=7.19226684e-07, seq=0\nPASS: tiny_random N=10 workers=4: PyTorch=7.19226684e-07, seq=0\nPASS: tiny_random N=10 workers=8: PyTorch=7.19226684e-07, seq=0\nPASS: tiny_random N=10 workers=16: PyTorch=7.19226684e-07, seq=0\nPASS: tiny_window8 N=1 workers=1: PyTorch=4.76566162e-07, seq=0\nPASS: tiny_window8 N=1 workers=2: PyTorch=4.76566162e-07, seq=0\nPASS: tiny_window8 N=1 workers=4: PyTorch=4.76566162e-07, seq=0\nPASS: tiny_window8 N=1 workers=8: PyTorch=4.76566162e-07, seq=0\nPASS: tiny_window8 N=1 workers=16: PyTorch=4.76566162e-07, seq=0\nPASS: tiny_window8 N=10 workers=1: PyTorch=7.19226684e-07, seq=0\nPASS: tiny_window8 N=10 workers=2: PyTorch=7.19226684e-07, seq=0\nPASS: tiny_window8 N=10 workers=4: PyTorch=7.19226684e-07, seq=0\nPASS: tiny_window8 N=10 workers=8: PyTorch=7.19226684e-07, seq=0\nPASS: tiny_window8 N=10 workers=16: PyTorch=7.19226684e-07, seq=0\nPASS: 30 cases, 480 stages, 504640 values per comparison; report: docs/evidence/F05_T01_ops_mt_linux.json\n"
+    },
+    "configure": {
+      "command": "cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DUSE_CUDA=OFF -DREQUIRE_COURSE_REFERENCE=OFF",
+      "exit": 0,
+      "output": "-- The CXX compiler identification is GNU 14.2.0\n-- Detecting CXX compiler ABI info\n-- Detecting CXX compiler ABI info - done\n-- Check for working CXX compiler: /usr/bin/c++ - skipped\n-- Detecting CXX compile features\n-- Detecting CXX compile features - done\n-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n-- Found Threads: TRUE\nCMake Warning at CMakeLists.txt:31 (message):\n  Reference unavailable; CUDA emulation test omitted (diagnostic only).\n\n\n-- Configuring done (0.4s)\n-- Generating done (0.0s)\n-- Build files have been written to: /tmp/f05repo/build\n"
+    },
+    "strict": {
+      "compile_command": "g++ -std=c++17 -O2 -Wall -Wextra -Wpedantic -Werror -pthread -Iinclude src/inference/thread_pool.cpp src/inference/cpu_ops_mt.cpp src/inference/cpu_ops.cpp tests/unit/test_cpu_ops_mt.cpp -o /tmp/f05strict",
+      "compile_exit": 0,
+      "run_command": "/tmp/f05strict",
+      "run_exit": 0,
+      "output": "PASS: pool and ops at 1,2,4,8,16 workers\n",
+      "binary_sha256": "24ad796fe3dca3545793835556f80fded3d409e7a43b6a9002952112fa5c0f04"
+    },
+    "ubsan": {
+      "compile_command": "g++ -std=c++17 -O1 -g -fsanitize=undefined -fno-sanitize-recover=all -pthread -Iinclude src/inference/thread_pool.cpp src/inference/cpu_ops_mt.cpp src/inference/cpu_ops.cpp tests/unit/test_cpu_ops_mt.cpp -o /tmp/f05ubsan",
+      "compile_exit": 0,
+      "run_command": "/tmp/f05ubsan",
+      "run_exit": 0,
+      "output": "PASS: pool and ops at 1,2,4,8,16 workers\n",
+      "binary_sha256": "57a0f3d8b34006ac06640ea7053b13c306d8fe9a4fe20a5db7f71d2057954384"
+    },
+    "tsan": {
+      "compile_command": "g++ -std=c++17 -O1 -g -fsanitize=thread -pthread -Iinclude src/inference/thread_pool.cpp src/inference/cpu_ops_mt.cpp src/inference/cpu_ops.cpp tests/unit/test_cpu_ops_mt.cpp -o /tmp/f05tsan",
+      "compile_exit": 0,
+      "run_command": "timeout 30 /tmp/f05tsan",
+      "run_exit": 0,
+      "output": "PASS: pool and ops at 1,2,4,8,16 workers\n",
+      "binary_sha256": "aeaaa8affc2d3cbbe208d3aa91e3098819f61c69d0249b0fefab65c7aefe6be0"
+    }
+  }
+}
