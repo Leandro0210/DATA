@@ -1,0 +1,11 @@
+test_checkpoint_hash (test_inference_export.TestTLLM.test_checkpoint_hash) ... ok
+test_header (test_inference_export.TestTLLM.test_header) ... ok
+test_invalid_config (test_inference_export.TestTLLM.test_invalid_config) ... ok
+test_layout (test_inference_export.TestTLLM.test_layout) ... ok
+test_logit_tolerance (test_inference_export.TestTLLM.test_logit_tolerance) ... ok
+test_tensor_audit (test_inference_export.TestTLLM.test_tensor_audit) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 2.044s
+
+OK

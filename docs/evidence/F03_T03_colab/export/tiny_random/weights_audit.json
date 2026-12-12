@@ -1,0 +1,343 @@
+{
+  "parameters": 59712,
+  "bytes": 238884,
+  "sha256": "5956f4daa6134435cb09ec264b45774dcaaa8f6fe008f5bdc6e5cbd518698e02",
+  "tensors": [
+    {
+      "name": "tok_emb.weight",
+      "shape": [
+        1024,
+        32
+      ],
+      "offset_bytes": 36,
+      "bytes": 131072,
+      "sha256": "1e4ae3ef4a9a2f36b8f89312776dc16d80ce48245aabd1122ea6eac029427648"
+    },
+    {
+      "name": "pos_emb.weight",
+      "shape": [
+        32,
+        32
+      ],
+      "offset_bytes": 131108,
+      "bytes": 4096,
+      "sha256": "65c14b8867fb1d7cde637c478e1271d99ff61b90368be7de50a9a21ac64b0dfb"
+    },
+    {
+      "name": "blocks.0.ln1.weight",
+      "shape": [
+        32
+      ],
+      "offset_bytes": 135204,
+      "bytes": 128,
+      "sha256": "b638277a8690e175a9137feff1e43c067f9faf4e2f600caf468fb05b0403b717"
+    },
+    {
+      "name": "blocks.0.ln1.bias",
+      "shape": [
+        32
+      ],
+      "offset_bytes": 135332,
+      "bytes": 128,
+      "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca"
+    },
+    {
+      "name": "blocks.0.conv.weight",
+      "shape": [
+        32,
+        4
+      ],
+      "offset_bytes": 135460,
+      "bytes": 512,
+      "sha256": "3c7c899422e1c20dc07d1cecc8354474a524b2fdfc1036c28a3940104c99a8b9"
+    },
+    {
+      "name": "blocks.0.conv.bias",
+      "shape": [
+        32
+      ],
+      "offset_bytes": 135972,
+      "bytes": 128,
+      "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca"
+    },
+    {
+      "name": "blocks.0.ln2.weight",
+      "shape": [
+        32
+      ],
+      "offset_bytes": 136100,
+      "bytes": 128,
+      "sha256": "b638277a8690e175a9137feff1e43c067f9faf4e2f600caf468fb05b0403b717"
+    },
+    {
+      "name": "blocks.0.ln2.bias",
+      "shape": [
+        32
+      ],
+      "offset_bytes": 136228,
+      "bytes": 128,
+      "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca"
+    },
+    {
+      "name": "blocks.0.attn.qkv.weight",
+      "shape": [
+        96,
+        32
+      ],
+      "offset_bytes": 136356,
+      "bytes": 12288,
+      "sha256": "f991a118662bf0746d06fb49b184ed557df7924076675df65bca3038086b9ed4"
+    },
+    {
+      "name": "blocks.0.attn.qkv.bias",
+      "shape": [
+        96
+      ],
+      "offset_bytes": 148644,
+      "bytes": 384,
+      "sha256": "a1a4f5721c1c4610af7f71078f3a68c330536d679803b0e0507ee8dc10c5dfca"
+    },
+    {
+      "name": "blocks.0.attn.proj.weight",
+      "shape": [
+        32,
+        32
+      ],
+      "offset_bytes": 149028,
+      "bytes": 4096,
+      "sha256": "1aee6ad5ceb7528bf64e531f9238e142865bb783fbfd4ae6a0f19d7a2e608b86"
+    },
+    {
+      "name": "blocks.0.attn.proj.bias",
+      "shape": [
+        32
+      ],
+      "offset_bytes": 153124,
+      "bytes": 128,
+      "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca"
+    },
+    {
+      "name": "blocks.0.ln3.weight",
+      "shape": [
+        32
+      ],
+      "offset_bytes": 153252,
+      "bytes": 128,
+      "sha256": "b638277a8690e175a9137feff1e43c067f9faf4e2f600caf468fb05b0403b717"
+    },
+    {
+      "name": "blocks.0.ln3.bias",
+      "shape": [
+        32
+      ],
+      "offset_bytes": 153380,
+      "bytes": 128,
+      "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca"
+    },
+    {
+      "name": "blocks.0.fc1.weight",
+      "shape": [
+        128,
+        32
+      ],
+      "offset_bytes": 153508,
+      "bytes": 16384,
+      "sha256": "0c94e564ec1226f2f82b1a52a5a68c0edcb8e99fec5473075f3f87835cfd7a8d"
+    },
+    {
+      "name": "blocks.0.fc1.bias",
+      "shape": [
+        128
+      ],
+      "offset_bytes": 169892,
+      "bytes": 512,
+      "sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560"
+    },
+    {
+      "name": "blocks.0.fc2.weight",
+      "shape": [
+        32,
+        128
+      ],
+      "offset_bytes": 170404,
+      "bytes": 16384,
+      "sha256": "4afdc03e66b8f4974d532a5570303a99b0046d97ec1829bf63fd8e1669f53214"
+    },
+    {
+      "name": "blocks.0.fc2.bias",
+      "shape": [
+        32
+      ],
+      "offset_bytes": 186788,
+      "bytes": 128,
+      "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca"
+    },
+    {
+      "name": "blocks.1.ln1.weight",
+      "shape": [
+        32
+      ],
+      "offset_bytes": 186916,
+      "bytes": 128,
+      "sha256": "b638277a8690e175a9137feff1e43c067f9faf4e2f600caf468fb05b0403b717"
+    },
+    {
+      "name": "blocks.1.ln1.bias",
+      "shape": [
+        32
+      ],
+      "offset_bytes": 187044,
+      "bytes": 128,
+      "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca"
+    },
+    {
+      "name": "blocks.1.conv.weight",
+      "shape": [
+        32,
+        4
+      ],
+      "offset_bytes": 187172,
+      "bytes": 512,
+      "sha256": "98b08a8795b7cd2913b5120acd2cbba21e3156ba3d2ceaadabd8a580291e1569"
+    },
+    {
+      "name": "blocks.1.conv.bias",
+      "shape": [
+        32
+      ],
+      "offset_bytes": 187684,
+      "bytes": 128,
+      "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca"
+    },
+    {
+      "name": "blocks.1.ln2.weight",
+      "shape": [
+        32
+      ],
+      "offset_bytes": 187812,
+      "bytes": 128,
+      "sha256": "b638277a8690e175a9137feff1e43c067f9faf4e2f600caf468fb05b0403b717"
+    },
+    {
+      "name": "blocks.1.ln2.bias",
+      "shape": [
+        32
+      ],
+      "offset_bytes": 187940,
+      "bytes": 128,
+      "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca"
+    },
+    {
+      "name": "blocks.1.attn.qkv.weight",
+      "shape": [
+        96,
+        32
+      ],
+      "offset_bytes": 188068,
+      "bytes": 12288,
+      "sha256": "e1be74af9e92ce7eaa60babf06d9ce5050fed037173353786b2d13ab71b49868"
+    },
+    {
+      "name": "blocks.1.attn.qkv.bias",
+      "shape": [
+        96
+      ],
+      "offset_bytes": 200356,
+      "bytes": 384,
+      "sha256": "a1a4f5721c1c4610af7f71078f3a68c330536d679803b0e0507ee8dc10c5dfca"
+    },
+    {
+      "name": "blocks.1.attn.proj.weight",
+      "shape": [
+        32,
+        32
+      ],
+      "offset_bytes": 200740,
+      "bytes": 4096,
+      "sha256": "fedd8f37b6b3eb1c67502c67deaa8a1e88cb61c035f5259e82ed2cdaa44df37d"
+    },
+    {
+      "name": "blocks.1.attn.proj.bias",
+      "shape": [
+        32
+      ],
+      "offset_bytes": 204836,
+      "bytes": 128,
+      "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca"
+    },
+    {
+      "name": "blocks.1.ln3.weight",
+      "shape": [
+        32
+      ],
+      "offset_bytes": 204964,
+      "bytes": 128,
+      "sha256": "b638277a8690e175a9137feff1e43c067f9faf4e2f600caf468fb05b0403b717"
+    },
+    {
+      "name": "blocks.1.ln3.bias",
+      "shape": [
+        32
+      ],
+      "offset_bytes": 205092,
+      "bytes": 128,
+      "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca"
+    },
+    {
+      "name": "blocks.1.fc1.weight",
+      "shape": [
+        128,
+        32
+      ],
+      "offset_bytes": 205220,
+      "bytes": 16384,
+      "sha256": "c7f13ab74a26c30cd7bdcee111384f905589d11b6442e6449ce0c61655f1823f"
+    },
+    {
+      "name": "blocks.1.fc1.bias",
+      "shape": [
+        128
+      ],
+      "offset_bytes": 221604,
+      "bytes": 512,
+      "sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560"
+    },
+    {
+      "name": "blocks.1.fc2.weight",
+      "shape": [
+        32,
+        128
+      ],
+      "offset_bytes": 222116,
+      "bytes": 16384,
+      "sha256": "16bb64580b0c7a6a42ec6838038ef42f0f6a3ecdce8c4c14b36f4406608802fc"
+    },
+    {
+      "name": "blocks.1.fc2.bias",
+      "shape": [
+        32
+      ],
+      "offset_bytes": 238500,
+      "bytes": 128,
+      "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca"
+    },
+    {
+      "name": "ln_f.weight",
+      "shape": [
+        32
+      ],
+      "offset_bytes": 238628,
+      "bytes": 128,
+      "sha256": "b638277a8690e175a9137feff1e43c067f9faf4e2f600caf468fb05b0403b717"
+    },
+    {
+      "name": "ln_f.bias",
+      "shape": [
+        32
+      ],
+      "offset_bytes": 238756,
+      "bytes": 128,
+      "sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca"
+    }
+  ]
+}
