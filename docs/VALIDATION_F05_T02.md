@@ -1,0 +1,7 @@
+# F05-T02 — Validation (2026-12-12)
+
+Windows terminal: Release CTest 11/11 (9.12 s), Python 41/41 (5.294 s). Linux: CTest 10/10 (course emulation omitted), Python 41/41; strict compilation and synthetic UBSan/TSAN PASS. Both report 390 vectors/399360 logits, 15 full matrices/1638400 logits, 80 greedy sequences/1855 tokens, and 30 rejected CLI inputs. Sequential parity exact in observed comparisons. Max abs PyTorch Windows 1.3337329100693296e-5, Linux 1.3395129395021854e-5; unchanged atol=1e-3, rtol=1e-4.
+
+34 source digests (LF-normalized) and 11 raw artifact digests match. Captured Windows football prompt IDs match F03 generation exactly for workers 1/2/4/8/16; position 57. Linux complete report and original executable digests audited. Windows full JSON was not supplied, so only terminal summary and captured IDs were independently checked here. Run `python -X utf8 scripts/verify_f05_t02_evidence.py` on Windows before rebuilding or committing: audit all reference identities, metrics, full matrix counts, greedy IDs, negative cases and three original executable hashes. `--linux-only` checks Linux evidence only. No reports or implementation files overwritten by this validation patch.
+
+Limitations: reported metrics are not raw per-logit outputs; audit checks consistency, not independent recalculation of all Windows errors. Synthetic TSAN does not prove all concurrency scenarios safe; BPE TSAN and formal timing remain pending. PR #18 pending.
