@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "task": "F06-T02",
+  "base_merge": "0b805a0",
+  "base_feature_commit": "0c424aa",
+  "scope": "Local CPU-only checks and harness dry run. No CUDA compilation or execution.",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.13.5",
+  "ctest": {
+    "passed": 10,
+    "total": 10,
+    "seconds": 1.04,
+    "course_emulation_omitted": true
+  },
+  "python_tests": {
+    "passed": 54,
+    "total": 54,
+    "seconds": 6.554
+  },
+  "host_strict_syntax": {
+    "passed": true,
+    "flags": "-std=c++17 -Wall -Wextra -Wpedantic -Werror -fsyntax-only",
+    "files": [
+      "src/inference/cuda_attention_probe.cpp",
+      "tests/cuda/test_cuda_attention.cpp"
+    ]
+  },
+  "prior_source_pins_verified": 15,
+  "prior_bundle_members_verified": 127,
+  "prior_course_members_missing_locally": 7,
+  "frozen_fixture_weights_verified": true,
+  "python_notebook_syntax_verified": true,
+  "harness_cpu_standin_only": {
+    "cases": 6,
+    "stages": 96,
+    "values_per_comparison": 100928,
+    "raw_metrics_recomputed": true,
+    "not_gpu_evidence": true
+  },
+  "nvcc_available": false,
+  "cuda_tests_executed": false,
+  "source_sha256_lf": {
+    "CMakeLists.txt": "ed52af514335c7d999a0a20190bbc467ae2259011656990154f9d09851665b20",
+    "include/data/cuda_attention.hpp": "7a301718dfd82613f2afdcc04add69c8b1e537b5aeb5babaa063d40bcfd4d45c",
+    "src/inference/cuda_attention.cu": "3b36cd10cc7fb08dfc20b692b5ccd52b9c44e922ff79a95473f49157464317fd",
+    "src/inference/cuda_attention_probe.cpp": "b8e82dc22b46f25957a8eba4fb114178a981bc118270e956f67d6dc8e6a4968c",
+    "tests/cuda/test_cuda_attention.cpp": "6a967d04e64f562752b930027a31abb2dcce4aea5ccccd1facdd0bac9ff1d134",
+    "scripts/verify_cuda_attention.py": "20c8e18ae0f459acf95fd87a642942388daa3ff851f7b478dfc0ef6cba104508",
+    "scripts/package_cuda_attention_colab.py": "0bce426f165158e9551e2642363f434d1591401aa42dcc12ad352f2bc85d11f7",
+    "scripts/run_cuda_attention_colab.py": "42503e37e80641010fd9ff2256bd9281ea6e3ba3d388c60ffdbacb3602f7b1d1",
+    "tests/unit/test_cuda_attention_verifier.py": "124c63c93edd893d0e33610c0833664dbbca16941131abce190c2a1b489b1ecd",
+    "notebooks/07_cuda_attention_naive.ipynb": "2f12ec515110aa49f31f4dc51d2fb79591fa9353b5bb8bb3cb3400a11e22921d"
+  }
+}
