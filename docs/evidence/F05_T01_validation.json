@@ -1,0 +1,325 @@
+{
+  "schema_version": 1,
+  "scope": "Windows terminal summary and 30 printed maxima received; original full Windows JSON remains local and must pass verifier before commit. Linux complete report audited. No Windows raw activation arrays available.",
+  "windows_terminal_summary": {
+    "schema_version": 1,
+    "platform": "Windows-10-10.0.26300-SP0",
+    "python": "3.11.9",
+    "executable_sha256": "73c289170e61581d174f636be2cca55402b18aeb725cb708c20436cd2ee8b12c",
+    "sequential_executable_sha256": "2bd2a0f17361a231264e8b77a88d4a74da9e575ab6df4d526c73f3f89cfca9d4",
+    "fixture_sha256": "6851b7602dad3114a365d432e70ab9e510bab7c805c8001b7becfb379f973e07",
+    "input_manifest_sha256": "e7af3cc25785640c53cd1ba6eae8467d1ffb293cdb1d4b3df75bdcadf5a53164",
+    "weights_sha256": {
+      "trained": "01bf50b1e6af6ef517625fe23d6f5b98406fa9db920557b16b8f3d4984b40b3a",
+      "tiny_random": "5956f4daa6134435cb09ec264b45774dcaaa8f6fe008f5bdc6e5cbd518698e02",
+      "tiny_window8": "24c49143628272645f366bc77fdb444c89050d51af5ea1a600946a23f97cc61a"
+    },
+    "atol": 0.001,
+    "rtol": 0.0001,
+    "workers": [
+      1,
+      2,
+      4,
+      8,
+      16
+    ],
+    "invalid_cli_rejected": 6,
+    "source_sha256_lf": {
+      "CMakeLists.txt": "e8e2faa8f2ca2617ab97a88a32c7de0605e1a24b6a554bbfe8e7ee728b1f1aac",
+      "include/data/config.hpp": "4e57472fec3eb650787844594b4551b5475a45b8b26e5f24e147b101094b8667",
+      "src/core/config.cpp": "eb45e7adac3615cb7bc4676c5b71da9f27c2c0fcb10386af6f674865615d171f",
+      "include/data/weights.hpp": "1e43540031c849d90281374791b20eee82afe142f24ee2d0924cfee4d0eb139c",
+      "src/inference/weights.cpp": "5353db449e66be9e9eb0c45b2a25ad2a22dd522e3936d63009603a4c08390c23",
+      "include/data/cpu_ops.hpp": "0b49d67aafee5f393d976ed49071caf9c7893108e7af17094adc270d549d15d2",
+      "src/inference/cpu_ops.cpp": "bb96e61076ae63880121b1291cf514868dd8b2e26aa6bcd445191887e306be4f",
+      "src/inference/cpu_ops_probe.cpp": "a8e74888384a0e72e5e6e9a3286c04a4d62a818859bd7deaa42071ca8193a3e0",
+      "tests/unit/test_cpu_ops.cpp": "fec535132eb822561326c33acc3abb07fd0ed243b1ba2f01b1e2bdb21141fd96",
+      "scripts/generate_cpu_ops_reference.py": "9c6a58fc000972152d927a7e1e004316bfb95a66b271aa084f816f5dc7d06672",
+      "scripts/verify_cpu_ops.py": "a5d1fdd785bb1cb89a67a552992ccf89329da5992da032394b363cd03b442a62",
+      "include/data/thread_pool.hpp": "e6217c78bf181fd1ebb013db134d4d60b362c9da75b12e337be9f3808df7e4d2",
+      "src/inference/thread_pool.cpp": "abea428ec77a24e49221c2feea5fedf5699d8f16e5431caf1d3a60228990425d",
+      "include/data/cpu_ops_mt.hpp": "cfbc8e390e6d69e85a987e9ff8bddf8d8ae985b8e2c597f871fa9f7c0d861ea7",
+      "src/inference/cpu_ops_mt.cpp": "2eca6b19a7daf10b715915835ee3c05d047485b664de7d5b38fe02914658cbb6",
+      "src/inference/cpu_ops_mt_probe.cpp": "f7dbc80d729f5b7c47cd5f1e01fec4f4cdbe8f09c27af7bb3c6f54a4fdc7d626",
+      "tests/unit/test_cpu_ops_mt.cpp": "77aa07ee98e792eb444c1fe0678e5630705743242a4488484ed1f0d6ca941c16",
+      "scripts/verify_cpu_ops_mt.py": "7e0189775af46e6a849b6942b7a65f28b0ae0c2b3231d1a2bd52532425497d5d"
+    },
+    "stages_verified": 480,
+    "values_verified": 504640,
+    "max_abs_pytorch": 7.628330077835699e-06,
+    "max_abs_sequential": 0.0
+  },
+  "windows_terminal_rows": [
+    {
+      "model": "trained",
+      "n": 1,
+      "workers": 1,
+      "pytorch_9g": "5.24867187e-06",
+      "sequential_9g": "0"
+    },
+    {
+      "model": "trained",
+      "n": 1,
+      "workers": 2,
+      "pytorch_9g": "5.24867187e-06",
+      "sequential_9g": "0"
+    },
+    {
+      "model": "trained",
+      "n": 1,
+      "workers": 4,
+      "pytorch_9g": "5.24867187e-06",
+      "sequential_9g": "0"
+    },
+    {
+      "model": "trained",
+      "n": 1,
+      "workers": 8,
+      "pytorch_9g": "5.24867187e-06",
+      "sequential_9g": "0"
+    },
+    {
+      "model": "trained",
+      "n": 1,
+      "workers": 16,
+      "pytorch_9g": "5.24867187e-06",
+      "sequential_9g": "0"
+    },
+    {
+      "model": "trained",
+      "n": 8,
+      "workers": 1,
+      "pytorch_9g": "7.62833008e-06",
+      "sequential_9g": "0"
+    },
+    {
+      "model": "trained",
+      "n": 8,
+      "workers": 2,
+      "pytorch_9g": "7.62833008e-06",
+      "sequential_9g": "0"
+    },
+    {
+      "model": "trained",
+      "n": 8,
+      "workers": 4,
+      "pytorch_9g": "7.62833008e-06",
+      "sequential_9g": "0"
+    },
+    {
+      "model": "trained",
+      "n": 8,
+      "workers": 8,
+      "pytorch_9g": "7.62833008e-06",
+      "sequential_9g": "0"
+    },
+    {
+      "model": "trained",
+      "n": 8,
+      "workers": 16,
+      "pytorch_9g": "7.62833008e-06",
+      "sequential_9g": "0"
+    },
+    {
+      "model": "tiny_random",
+      "n": 1,
+      "workers": 1,
+      "pytorch_9g": "4.76566162e-07",
+      "sequential_9g": "0"
+    },
+    {
+      "model": "tiny_random",
+      "n": 1,
+      "workers": 2,
+      "pytorch_9g": "4.76566162e-07",
+      "sequential_9g": "0"
+    },
+    {
+      "model": "tiny_random",
+      "n": 1,
+      "workers": 4,
+      "pytorch_9g": "4.76566162e-07",
+      "sequential_9g": "0"
+    },
+    {
+      "model": "tiny_random",
+      "n": 1,
+      "workers": 8,
+      "pytorch_9g": "4.76566162e-07",
+      "sequential_9g": "0"
+    },
+    {
+      "model": "tiny_random",
+      "n": 1,
+      "workers": 16,
+      "pytorch_9g": "4.76566162e-07",
+      "sequential_9g": "0"
+    },
+    {
+      "model": "tiny_random",
+      "n": 10,
+      "workers": 1,
+      "pytorch_9g": "7.19226684e-07",
+      "sequential_9g": "0"
+    },
+    {
+      "model": "tiny_random",
+      "n": 10,
+      "workers": 2,
+      "pytorch_9g": "7.19226684e-07",
+      "sequential_9g": "0"
+    },
+    {
+      "model": "tiny_random",
+      "n": 10,
+      "workers": 4,
+      "pytorch_9g": "7.19226684e-07",
+      "sequential_9g": "0"
+    },
+    {
+      "model": "tiny_random",
+      "n": 10,
+      "workers": 8,
+      "pytorch_9g": "7.19226684e-07",
+      "sequential_9g": "0"
+    },
+    {
+      "model": "tiny_random",
+      "n": 10,
+      "workers": 16,
+      "pytorch_9g": "7.19226684e-07",
+      "sequential_9g": "0"
+    },
+    {
+      "model": "tiny_window8",
+      "n": 1,
+      "workers": 1,
+      "pytorch_9g": "4.76566162e-07",
+      "sequential_9g": "0"
+    },
+    {
+      "model": "tiny_window8",
+      "n": 1,
+      "workers": 2,
+      "pytorch_9g": "4.76566162e-07",
+      "sequential_9g": "0"
+    },
+    {
+      "model": "tiny_window8",
+      "n": 1,
+      "workers": 4,
+      "pytorch_9g": "4.76566162e-07",
+      "sequential_9g": "0"
+    },
+    {
+      "model": "tiny_window8",
+      "n": 1,
+      "workers": 8,
+      "pytorch_9g": "4.76566162e-07",
+      "sequential_9g": "0"
+    },
+    {
+      "model": "tiny_window8",
+      "n": 1,
+      "workers": 16,
+      "pytorch_9g": "4.76566162e-07",
+      "sequential_9g": "0"
+    },
+    {
+      "model": "tiny_window8",
+      "n": 10,
+      "workers": 1,
+      "pytorch_9g": "7.19226684e-07",
+      "sequential_9g": "0"
+    },
+    {
+      "model": "tiny_window8",
+      "n": 10,
+      "workers": 2,
+      "pytorch_9g": "7.19226684e-07",
+      "sequential_9g": "0"
+    },
+    {
+      "model": "tiny_window8",
+      "n": 10,
+      "workers": 4,
+      "pytorch_9g": "7.19226684e-07",
+      "sequential_9g": "0"
+    },
+    {
+      "model": "tiny_window8",
+      "n": 10,
+      "workers": 8,
+      "pytorch_9g": "7.19226684e-07",
+      "sequential_9g": "0"
+    },
+    {
+      "model": "tiny_window8",
+      "n": 10,
+      "workers": 16,
+      "pytorch_9g": "7.19226684e-07",
+      "sequential_9g": "0"
+    }
+  ],
+  "linux_summary": {
+    "schema_version": 1,
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5",
+    "executable_sha256": "fedc807c9a7a1fa63213c1dc968dc39f21eeed6d72f28cbaa2dbc2bb4f5d41ed",
+    "sequential_executable_sha256": "83e108e49545ed4d7fe0cb419b62dc0039148876fed25fdd5825990562fd2409",
+    "fixture_sha256": "6851b7602dad3114a365d432e70ab9e510bab7c805c8001b7becfb379f973e07",
+    "input_manifest_sha256": "e7af3cc25785640c53cd1ba6eae8467d1ffb293cdb1d4b3df75bdcadf5a53164",
+    "weights_sha256": {
+      "trained": "01bf50b1e6af6ef517625fe23d6f5b98406fa9db920557b16b8f3d4984b40b3a",
+      "tiny_random": "5956f4daa6134435cb09ec264b45774dcaaa8f6fe008f5bdc6e5cbd518698e02",
+      "tiny_window8": "24c49143628272645f366bc77fdb444c89050d51af5ea1a600946a23f97cc61a"
+    },
+    "atol": 0.001,
+    "rtol": 0.0001,
+    "workers": [
+      1,
+      2,
+      4,
+      8,
+      16
+    ],
+    "invalid_cli_rejected": 6,
+    "source_sha256_lf": {
+      "CMakeLists.txt": "e8e2faa8f2ca2617ab97a88a32c7de0605e1a24b6a554bbfe8e7ee728b1f1aac",
+      "include/data/config.hpp": "4e57472fec3eb650787844594b4551b5475a45b8b26e5f24e147b101094b8667",
+      "src/core/config.cpp": "eb45e7adac3615cb7bc4676c5b71da9f27c2c0fcb10386af6f674865615d171f",
+      "include/data/weights.hpp": "1e43540031c849d90281374791b20eee82afe142f24ee2d0924cfee4d0eb139c",
+      "src/inference/weights.cpp": "5353db449e66be9e9eb0c45b2a25ad2a22dd522e3936d63009603a4c08390c23",
+      "include/data/cpu_ops.hpp": "0b49d67aafee5f393d976ed49071caf9c7893108e7af17094adc270d549d15d2",
+      "src/inference/cpu_ops.cpp": "bb96e61076ae63880121b1291cf514868dd8b2e26aa6bcd445191887e306be4f",
+      "src/inference/cpu_ops_probe.cpp": "a8e74888384a0e72e5e6e9a3286c04a4d62a818859bd7deaa42071ca8193a3e0",
+      "tests/unit/test_cpu_ops.cpp": "fec535132eb822561326c33acc3abb07fd0ed243b1ba2f01b1e2bdb21141fd96",
+      "scripts/generate_cpu_ops_reference.py": "9c6a58fc000972152d927a7e1e004316bfb95a66b271aa084f816f5dc7d06672",
+      "scripts/verify_cpu_ops.py": "a5d1fdd785bb1cb89a67a552992ccf89329da5992da032394b363cd03b442a62",
+      "include/data/thread_pool.hpp": "e6217c78bf181fd1ebb013db134d4d60b362c9da75b12e337be9f3808df7e4d2",
+      "src/inference/thread_pool.cpp": "abea428ec77a24e49221c2feea5fedf5699d8f16e5431caf1d3a60228990425d",
+      "include/data/cpu_ops_mt.hpp": "cfbc8e390e6d69e85a987e9ff8bddf8d8ae985b8e2c597f871fa9f7c0d861ea7",
+      "src/inference/cpu_ops_mt.cpp": "2eca6b19a7daf10b715915835ee3c05d047485b664de7d5b38fe02914658cbb6",
+      "src/inference/cpu_ops_mt_probe.cpp": "f7dbc80d729f5b7c47cd5f1e01fec4f4cdbe8f09c27af7bb3c6f54a4fdc7d626",
+      "tests/unit/test_cpu_ops_mt.cpp": "77aa07ee98e792eb444c1fe0678e5630705743242a4488484ed1f0d6ca941c16",
+      "scripts/verify_cpu_ops_mt.py": "7e0189775af46e6a849b6942b7a65f28b0ae0c2b3231d1a2bd52532425497d5d"
+    },
+    "stages_verified": 480,
+    "values_verified": 504640,
+    "max_abs_pytorch": 6.6775280762598754e-06,
+    "max_abs_sequential": 0.0
+  },
+  "linux_evidence_sha256_lf": {
+    "F05_T01_ops_mt_linux.json": "185d356d09d94be17089c0acdae9ddb295771f501a2f7a769289c55d2c36f0f6",
+    "F05_T01_tests_linux.json": "b3030166cac19f75921e2fc2f345a4f4dfca9eb377654a1ae6c9b60b769dc92a"
+  },
+  "windows_tests_reported": {
+    "ctest_passed": 10,
+    "ctest_total": 10,
+    "ctest_seconds": 7.83,
+    "python_passed": 41,
+    "python_total": 41,
+    "python_seconds": 5.212
+  },
+  "source_log_sha256": "4d75d032312ca939f088ce767fde5ba517b60b003e62300974c19d834182ad6f"
+}
