@@ -209,3 +209,9 @@ if(USE_CUDA)
     set_tests_properties(inference.cuda_transformer PROPERTIES TIMEOUT 180)
   endif()
 endif()
+
+# F06-T04: common CPU and naive CUDA host-ready inference benchmark.
+if(USE_CUDA)
+  add_executable(data_cuda_benchmark src/inference/cuda_benchmark.cpp)
+  target_link_libraries(data_cuda_benchmark PRIVATE data_cuda_transformer data_cpu_cache data_cpu_transformer_mt)
+endif()
