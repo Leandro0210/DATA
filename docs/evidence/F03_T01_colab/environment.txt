@@ -1,0 +1,4 @@
+Linux-6.6.159+-x86_64-with-glibc2.39
+2.14.1+cu130
+13.0
+Tesla T4

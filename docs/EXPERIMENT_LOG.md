@@ -30,3 +30,6 @@ Hipótesis opt reduce tiempo total; 10 medidas + 1 warmup por 5 configuraciones,
 
 ## F02-T05 — Diagnóstico de encoding y exportación (2026-12-11)
 Windows Release, vocabulario congelado, 71 documentos y 2861180 bytes. 971386 tokens, 1942772 bytes binarios. Dos exportaciones idénticas, 71/71 round-trip; tiempos internos train/val/test 0.9741183/0.0572307/0.0830246 s (una ejecución, no benchmark formal). Evidencia docs/evidence/F02_T05_export_reported.json. F03 requiere muestreo documental.
+
+## F03-T01 - Transformer smoke and resume (2026-12-11 Bolivia / 2026-12-12 UTC)
+T4 FP32, 5077504 parameters, 4 steps batch 2 context 256, official pinned model. Windows 10 pass + 2 skipped, Colab 12/12. Baseline val 7.003827095, step 2 6.964178324, resumed step 4 6.918870926; perplexity 1100.838119 -> 1011.177655. 2048 prediction positions. No quality/throughput benchmark. Evidence docs/evidence/F03_T01_ColabEvidence.zip and F03_T01_validation.json. Checkpoint hashes reported, bytes not included. AMP and full run pending.

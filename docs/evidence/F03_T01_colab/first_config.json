@@ -1,0 +1,31 @@
+{
+  "model": {
+    "vocab_size": 1024,
+    "d_model": 256,
+    "n_layers": 6,
+    "n_heads": 4,
+    "context": 256,
+    "conv_width": 4,
+    "window": 0
+  },
+  "training": {
+    "steps": 4,
+    "batch": 2,
+    "lr": 0.001,
+    "min_lr": 0.0001,
+    "warmup": 1,
+    "weight_decay": 0.1,
+    "eval_every": 2,
+    "eval_batches": 2,
+    "seed": 1337,
+    "amp": false
+  },
+  "dataset_manifest_sha256": "b5c911a380ea025f293f75b9eadb12233c0fd2de8e57c1debab8e0e539ab4236",
+  "model_blob": "b6cb3c99684cc3a0dd9edf8de2d72ffad88b2115",
+  "device": "cuda",
+  "smoke": true,
+  "torch": "2.14.1+cu130",
+  "gpu": "Tesla T4",
+  "trainer_sha256": "03c4c727627265dbd8a97494f33a1952368af7f088785b30662a53f3bb41ef0a",
+  "sampler_sha256": "fd774722a2bfe6eae82259f3557b8bc3b859d2155b5dfc61a3ad47c6724d9f3d"
+}
