@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "task": "F07-T03",
+  "base_merge": "5d4bf98",
+  "base_commit": "bd59d70",
+  "base_merge_from_user_log": true,
+  "prior_source_hashes_checked": 71,
+  "prior_bundle_members_checked_excluding_CMake": 186,
+  "course_files_missing_locally": 7,
+  "frozen_artifacts": 11,
+  "cpu_ctest": {
+    "passed": 10,
+    "total": 10,
+    "seconds": 6.05,
+    "require_course_reference": false
+  },
+  "python": {
+    "passed": 80,
+    "total": 80,
+    "seconds": 10.901,
+    "command": "DATA_BPE_CODEC=/tmp/data73-build/data_bpe_codec python -S -m unittest discover -s tests/unit -p 'test_*.py' -v"
+  },
+  "host_syntax": "g++ -std=c++17 -Wall -Wextra -Werror -pedantic -Iinclude -fsyntax-only CLI and test PASS",
+  "serial_emulation": {
+    "method": "Temporary CPU-only CUDA runtime shim, launch syntax stripped for naive and new engine, serial models of optimized linear/normalization/attention reductions. No barriers, warps or actual GPU execution. Not part of production patch.",
+    "synthetic_cases": 9,
+    "status": "pass",
+    "trained_trace": {
+      "values": 5120,
+      "position": 12,
+      "max_abs_vs_cpu": 1.0500000000135401e-05,
+      "max_abs_vs_emulated_naive": 1.0500000000135401e-05,
+      "rmse": 1.6574974608738791e-06,
+      "max_tolerance_fraction": 0.00459855269975791,
+      "argmax_all_five_match": true
+    }
+  },
+  "gpu_validation": "pending",
+  "limitations": [
+    "No NVCC or GPU local.",
+    "First two complete Python attempts timed out during older multiprocessing cleaning benchmark under tool timeout; rerun with python -S passed all 80.",
+    "Course header unavailable locally, compatibility test omitted; Colab and Windows must require pinned course files.",
+    "Full 78-vector verifier not executed locally; only four verifier unit tests, frozen artifact check and trained short trace."
+  ],
+  "source_sha256_lf": {
+    "CMakeLists.txt": "2ecc11787408291997729652c9957b91076cc28e5108f6655aa7e8781aa6c1f6",
+    "include/data/cuda_transformer_opt.hpp": "c8618b3554231ff1eaf399932e2eb2fb0d221b2dc23f021614872068fa121134",
+    "src/inference/cuda_transformer_opt.cu": "910b0c4d7c9fbcc088f03a6e9c3a3a8fdad80b4a6db72011a63f9d0fa113a365",
+    "src/inference/cuda_transformer_opt_cli.cpp": "7d9f7b14db6adbfcee074fe8761ca4b9b47ed164fc1342a3fc1113ea0bc292cb",
+    "tests/cuda/test_cuda_transformer_opt.cpp": "8e7718cdfb5c881ca0e6ce1de28622606190b23e4f6a03a7658b6f9a8263c58c",
+    "scripts/verify_cuda_transformer_opt.py": "3085a08362e0aa984f1fc414afb70ca17e54b7eaf8d28e7d7699811ec767c055",
+    "scripts/package_cuda_transformer_opt_colab.py": "d98abd20747fd4e541c42e096671e90f84089de5ff9f91a226b1f72994c69c4c",
+    "scripts/run_cuda_transformer_opt_colab.py": "3d4ea9be129eab22edd5dda21bda7177044679add532221639c33730986ac2cb",
+    "tests/unit/test_cuda_transformer_opt_verifier.py": "d118a0e5c1f3cc0eefc497553a33709cac9378d84273e6b0dee7861af8efe103",
+    "notebooks/12_cuda_transformer_opt.ipynb": "5bfb221b59445f21271ab210878c29174c62b57015092c85080bef50599012a3"
+  }
+}
