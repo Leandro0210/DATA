@@ -1,0 +1,330 @@
+
+leand@Leandro MINGW64 ~/DATA (main)
+$ cd "$HOME/DATA"
+
+git switch main
+
+git pull --ff-only origin main
+
+git status
+
+git switch -c feature/text-sampling
+Already on 'main'
+Your branch is up to date with 'origin/main'.
+From https://github.com/Leandro0210/DATA
+ * branch            main       -> FETCH_HEAD
+Already up to date.
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+Switched to a new branch 'feature/text-sampling'
+
+leand@Leandro MINGW64 ~/DATA (feature/text-sampling)
+$ python - <<'PY'
+from pathlib import Path
+import subprocess
+import zipfile
+
+assert not subprocess.check_output(
+    ["git", "status", "--porcelain"]
+).strip(), "Existen cambios locales pendientes"
+
+archive = (
+    Path.home() / "Downloads" /
+    "DATA_F08_T01_Sampling.zip"
+)
+
+allowed = {
+    "CMakeLists.txt",
+    "docs/PROJECT_STATUS.md",
+    "docs/HANDOFF.md"
+}
+
+with zipfile.ZipFile(archive) as z:
+    assert z.testzip() is None
+
+    collisions = [
+        n for n in z.namelist()
+        if Path(n).exists() and n not in allowed
+    ]
+
+    if collisions:
+        raise RuntimeError(f"Colisiones: {collisions}")
+
+    z.extractall(".")
+
+print("F08-T01 integrado correctamente")
+PY
+
+git status --short
+F08-T01 integrado correctamente
+ M CMakeLists.txt
+ M docs/HANDOFF.md
+ M docs/PROJECT_STATUS.md
+?? docs/F08_T01_SAMPLING.md
+?? docs/MANIFEST_F08_T01.md
+?? docs/evidence/F08_T01_local_checks.json
+?? docs/evidence/F08_T01_sampling_linux.json
+?? include/data/sampling.hpp
+?? scripts/verify_sampling.py
+?? src/inference/sampling.cpp
+?? src/inference/sampling_probe.cpp
+?? tests/unit/test_sampling.cpp
+?? tests/unit/test_sampling_reference.py
+
+leand@Leandro MINGW64 ~/DATA (feature/text-sampling)
+$ source scripts/use_mingw.sh
+
+cmake -S . -B build \
+  -G "MinGW Makefiles" \
+  -DCMAKE_CXX_COMPILER=g++ \
+  -DCMAKE_BUILD_TYPE=Release \
+  -DUSE_CUDA=OFF \
+  -DREQUIRE_COURSE_REFERENCE=ON
+
+cmake --build build --parallel 4
+-- Configuring done (0.3s)
+-- Generating done (2.0s)
+-- Build files have been written to: C:/Users/leand/DATA/build
+[  2%] Built target data_core
+[  5%] Built target test_compat
+[  8%] Building CXX object CMakeFiles/data_sampling.dir/src/inference/sampling.cpp.obj
+[ 10%] Built target data_bpe
+[ 13%] Built target data_info
+[ 16%] Built target test_config
+[ 19%] Built target data_weights
+[ 22%] Built target data_bpe_cli
+[ 25%] Built target test_bpe
+[ 28%] Built target data_bpe_mt
+[ 31%] Built target data_bpe_codec
+[ 34%] Built target data_weights_info
+[ 37%] Built target test_weights
+[ 40%] Built target data_cpu_ops
+[ 43%] Built target data_bpe_mt_cli
+[ 46%] Built target test_bpe_mt
+[ 49%] Built target data_cpu_ops_probe
+[ 52%] Built target test_cpu_ops
+[ 55%] Built target data_cpu_transformer
+[ 59%] Built target data_cpu_ops_mt
+[ 62%] Built target data_cpu_transformer_cli
+[ 65%] Built target test_cpu_transformer
+[ 68%] Built target data_cpu_cache
+[ 71%] Built target data_cpu_ops_mt_probe
+[ 74%] Built target test_cpu_ops_mt
+[ 77%] Built target data_cpu_transformer_mt
+[ 80%] Built target data_cpu_cache_cli
+[ 83%] Built target test_cpu_cache
+[ 86%] Built target data_cpu_transformer_mt_cli
+[ 89%] Built target test_cpu_transformer_mt
+[ 92%] Built target data_cpu_benchmark
+[ 94%] Linking CXX static library libdata_sampling.a
+[ 94%] Built target data_sampling
+[ 95%] Building CXX object CMakeFiles/data_sampling_probe.dir/src/inference/sampling_probe.cpp.obj
+[ 97%] Building CXX object CMakeFiles/test_sampling.dir/tests/unit/test_sampling.cpp.obj
+[ 98%] Linking CXX executable test_sampling.exe
+[100%] Linking CXX executable data_sampling_probe.exe
+[100%] Built target data_sampling_probe
+[100%] Built target test_sampling
+
+leand@Leandro MINGW64 ~/DATA (feature/text-sampling)
+$ ctest --test-dir build --output-on-failure
+Internal ctest changing into directory: C:/Users/leand/DATA/build
+Test project C:/Users/leand/DATA/build
+      Start  1: foundation.config
+ 1/12 Test  #1: foundation.config ................   Passed    0.06 sec
+      Start  2: foundation.cli
+ 2/12 Test  #2: foundation.cli ...................   Passed    0.05 sec
+      Start  3: foundation.cuda_emulation
+ 3/12 Test  #3: foundation.cuda_emulation ........   Passed    0.04 sec
+      Start  4: bpe.cpu_sequential
+ 4/12 Test  #4: bpe.cpu_sequential ...............   Passed    0.14 sec
+      Start  5: bpe.cpu_multithreaded
+ 5/12 Test  #5: bpe.cpu_multithreaded ............   Passed    1.08 sec
+      Start  6: inference.tllm_weights
+ 6/12 Test  #6: inference.tllm_weights ...........   Passed    0.06 sec
+      Start  7: inference.cpu_operations
+ 7/12 Test  #7: inference.cpu_operations .........   Passed    0.05 sec
+      Start  8: inference.cpu_transformer
+ 8/12 Test  #8: inference.cpu_transformer ........   Passed    0.05 sec
+      Start  9: inference.cpu_cache
+ 9/12 Test  #9: inference.cpu_cache ..............   Passed    0.05 sec
+      Start 10: inference.cpu_operations_mt
+10/12 Test #10: inference.cpu_operations_mt ......   Passed    0.09 sec
+      Start 11: inference.cpu_transformer_mt
+11/12 Test #11: inference.cpu_transformer_mt .....   Passed    0.98 sec
+      Start 12: inference.sampling
+12/12 Test #12: inference.sampling ...............   Passed    5.80 sec
+
+100% tests passed, 0 tests failed out of 12
+
+Total Test time (real) =   8.51 sec
+
+leand@Leandro MINGW64 ~/DATA (feature/text-sampling)
+$ python -X utf8 -m unittest discover \
+  -s tests/unit \
+  -p "test_*.py" \
+  -v
+test_binary_rejects_odd_and_unknown (test_bpe_export.TestExport.test_binary_rejects_odd_and_unknown) ... ok
+test_corpus_boundaries_and_offsets (test_bpe_export.TestExport.test_corpus_boundaries_and_offsets) ... ok
+test_corrupt_source_or_model (test_bpe_export.TestExport.test_corrupt_source_or_model) ... ok
+test_corrupt_token_bytes (test_bpe_export.TestExport.test_corrupt_token_bytes) ... ok
+test_empty_prompt (test_bpe_export.TestExport.test_empty_prompt) ... ok
+test_end_to_end_deterministic_and_verify (test_bpe_export.TestExport.test_end_to_end_deterministic_and_verify) ... ok
+test_no_overwrite (test_bpe_export.TestExport.test_no_overwrite) ... ok
+test_prompt_overlap_utf8_all_bytes (test_bpe_export.TestExport.test_prompt_overlap_utf8_all_bytes) ... ok
+test_percentile (test_cpu_benchmark.BenchmarkTests.test_percentile) ... ok
+test_reject_corruption (test_cpu_benchmark.BenchmarkTests.test_reject_corruption) ... ok
+test_reject_missing (test_cpu_benchmark.BenchmarkTests.test_reject_missing) ... ok
+test_reject_schema (test_cpu_benchmark.BenchmarkTests.test_reject_schema) ... ok
+test_summary (test_cpu_benchmark.BenchmarkTests.test_summary) ... ok
+test_warmup_excluded (test_cpu_benchmark.BenchmarkTests.test_warmup_excluded) ... ok
+test_all_stages (test_cuda_attention_verifier.CudaAttentionVerifierTests.test_all_stages) ... ok
+test_attention_corruption (test_cuda_attention_verifier.CudaAttentionVerifierTests.test_attention_corruption) ... ok
+test_frozen_counts (test_cuda_attention_verifier.CudaAttentionVerifierTests.test_frozen_counts) ... ok
+test_argmax_rejected (test_cuda_benchmark.CudaBenchmarkTests.test_argmax_rejected) ... ok
+test_capture_rejected (test_cuda_benchmark.CudaBenchmarkTests.test_capture_rejected) ... ok
+test_digest_rejected (test_cuda_benchmark.CudaBenchmarkTests.test_digest_rejected) ... ok
+test_metrics_rejected (test_cuda_benchmark.CudaBenchmarkTests.test_metrics_rejected) ... ok
+test_schedule_rejected (test_cuda_benchmark.CudaBenchmarkTests.test_schedule_rejected) ... ok
+test_summary (test_cuda_benchmark.CudaBenchmarkTests.test_summary) ... ok
+test_warmup_excluded (test_cuda_benchmark.CudaBenchmarkTests.test_warmup_excluded) ... ok
+test_capture (test_cuda_linear_benchmark.LinearBenchmarkTests.test_capture) ... ok
+test_csv (test_cuda_linear_benchmark.LinearBenchmarkTests.test_csv) ... ok
+test_digest (test_cuda_linear_benchmark.LinearBenchmarkTests.test_digest) ... ok
+test_metric (test_cuda_linear_benchmark.LinearBenchmarkTests.test_metric) ... ok
+test_schedule (test_cuda_linear_benchmark.LinearBenchmarkTests.test_schedule) ... ok
+test_warmup_excluded (test_cuda_linear_benchmark.LinearBenchmarkTests.test_warmup_excluded) ... ok
+test_capture (test_cuda_norm_attention_benchmark.NormAttentionBenchmarkTests.test_capture) ... ok
+test_csv (test_cuda_norm_attention_benchmark.NormAttentionBenchmarkTests.test_csv) ... ok
+test_digest (test_cuda_norm_attention_benchmark.NormAttentionBenchmarkTests.test_digest) ... ok
+test_metric (test_cuda_norm_attention_benchmark.NormAttentionBenchmarkTests.test_metric) ... ok
+test_schedule (test_cuda_norm_attention_benchmark.NormAttentionBenchmarkTests.test_schedule) ... ok
+test_warmup_excluded (test_cuda_norm_attention_benchmark.NormAttentionBenchmarkTests.test_warmup_excluded) ... ok
+test_attention_excluded (test_cuda_ops_verifier.CudaOpsVerifierTests.test_attention_excluded) ... ok
+test_comparison_accepts_tolerance (test_cuda_ops_verifier.CudaOpsVerifierTests.test_comparison_accepts_tolerance) ... ok
+test_comparison_rejects_errors (test_cuda_ops_verifier.CudaOpsVerifierTests.test_comparison_rejects_errors) ... ok
+test_frozen_expected_count (test_cuda_ops_verifier.CudaOpsVerifierTests.test_frozen_expected_count) ... ok
+test_argmax_rejected (test_cuda_opt_benchmark.CudaOptBenchmarkTests.test_argmax_rejected) ... ok
+test_capture_rejected (test_cuda_opt_benchmark.CudaOptBenchmarkTests.test_capture_rejected) ... ok
+test_digest_rejected (test_cuda_opt_benchmark.CudaOptBenchmarkTests.test_digest_rejected) ... ok
+test_metrics_rejected (test_cuda_opt_benchmark.CudaOptBenchmarkTests.test_metrics_rejected) ... ok
+test_schedule_rejected (test_cuda_opt_benchmark.CudaOptBenchmarkTests.test_schedule_rejected) ... ok
+test_summary (test_cuda_opt_benchmark.CudaOptBenchmarkTests.test_summary) ... ok
+test_warmup_excluded (test_cuda_opt_benchmark.CudaOptBenchmarkTests.test_warmup_excluded) ... ok
+test_duplicate_phase (test_cuda_opt_profile.ProfileTests.test_duplicate_phase) ... ok
+test_missing_phase (test_cuda_opt_profile.ProfileTests.test_missing_phase) ... ok
+test_ranges_and_union (test_cuda_opt_profile.ProfileTests.test_ranges_and_union) ... ok
+test_argmax_rejected (test_cuda_transformer_opt_verifier.CudaTransformerOptVerifierTests.test_argmax_rejected) ... ok
+test_error_rejected (test_cuda_transformer_opt_verifier.CudaTransformerOptVerifierTests.test_error_rejected) ... ok
+test_naive_rejected (test_cuda_transformer_opt_verifier.CudaTransformerOptVerifierTests.test_naive_rejected) ... ok
+test_tolerance (test_cuda_transformer_opt_verifier.CudaTransformerOptVerifierTests.test_tolerance) ... ok
+test_argmax_rejected (test_cuda_transformer_verifier.CudaTransformerVerifierTests.test_argmax_rejected) ... ok
+test_error_rejected (test_cuda_transformer_verifier.CudaTransformerVerifierTests.test_error_rejected) ... ok
+test_tolerance (test_cuda_transformer_verifier.CudaTransformerVerifierTests.test_tolerance) ... ok
+test_continuation (test_football_acquisition.TestAcquisition.test_continuation) ... ok
+test_export_dedup_and_integrity (test_football_acquisition.TestAcquisition.test_export_dedup_and_integrity) ... ok
+test_html_and_metadata (test_football_acquisition.TestAcquisition.test_html_and_metadata) ... ok
+test_http_429_retry_after (test_football_acquisition.TestAcquisition.test_http_429_retry_after) ... API retry: HTTP Error 429: rate limit; waiting 30.0s
+ok
+test_invalid_revision (test_football_acquisition.TestAcquisition.test_invalid_revision) ... ok
+test_maxlag_retry (test_football_acquisition.TestAcquisition.test_maxlag_retry) ... API retry: maxlag: ; waiting 10.0s
+ok
+test_permanent_api_error (test_football_acquisition.TestAcquisition.test_permanent_api_error) ... ok
+test_resume (test_football_acquisition.TestAcquisition.test_resume) ... 1 accepted | 9 bytes | 1
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-12-13T21:06:10.748672+00:00",
+  "source_api": "https://es.wikipedia.org/w/api.php",
+  "candidate_count": 2,
+  "snapshots": 1,
+  "accepted_documents": 1,
+  "excluded_short": 0,
+  "excluded_exact_duplicates": 0,
+  "text_bytes": 9,
+  "target_bytes": 1000,
+  "target_reached": false,
+  "min_article_bytes": 1,
+  "requests_this_run": 1,
+  "theme_counts": {
+    "clubes": 1
+  },
+  "stage": "raw acquisition, NOT a validated training corpus"
+}
+2 accepted | 18 bytes | 2
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-12-13T21:06:10.821642+00:00",
+  "source_api": "https://es.wikipedia.org/w/api.php",
+  "candidate_count": 2,
+  "snapshots": 2,
+  "accepted_documents": 2,
+  "excluded_short": 0,
+  "excluded_exact_duplicates": 0,
+  "text_bytes": 18,
+  "target_bytes": 1000,
+  "target_reached": false,
+  "min_article_bytes": 1,
+  "requests_this_run": 1,
+  "theme_counts": {
+    "clubes": 2
+  },
+  "stage": "raw acquisition, NOT a validated training corpus"
+}
+ok
+test_round_robin (test_football_acquisition.TestAcquisition.test_round_robin) ... Discovery 1: 2 candidates
+Discovery 2: 2 candidates
+ok
+test_cli_parallel_equivalence_and_raw_unchanged (test_football_cleaning.TestCleaning.test_cli_parallel_equivalence_and_raw_unchanged) ... ok
+test_distinct (test_football_cleaning.TestCleaning.test_distinct) ... ok
+test_exact_duplicate (test_football_cleaning.TestCleaning.test_exact_duplicate) ... ok
+test_history_mentions_other_codes (test_football_cleaning.TestCleaning.test_history_mentions_other_codes) ... ok
+test_idempotence (test_football_cleaning.TestCleaning.test_idempotence) ... ok
+test_manifest_revision_mismatch (test_football_cleaning.TestCleaning.test_manifest_revision_mismatch) ... ok
+test_near_duplicate (test_football_cleaning.TestCleaning.test_near_duplicate) ... ok
+test_positive_category (test_football_cleaning.TestCleaning.test_positive_category) ... ok
+test_raw_hash_and_manifest (test_football_cleaning.TestCleaning.test_raw_hash_and_manifest) ... ok
+test_review (test_football_cleaning.TestCleaning.test_review) ... ok
+test_short_and_provenance (test_football_cleaning.TestCleaning.test_short_and_provenance) ... ok
+test_title_exclusion (test_football_cleaning.TestCleaning.test_title_exclusion) ... ok
+test_unicode (test_football_cleaning.TestCleaning.test_unicode) ... ok
+test_benchmark_equivalence (test_football_cleaning_review.TestReview.test_benchmark_equivalence) ... round 1/3 OK
+round 2/3 OK
+round 3/3 OK
+ok
+test_reviewed_policy (test_football_cleaning_review.TestReview.test_reviewed_policy) ... ok
+test_reviewed_still_rejects_short (test_football_cleaning_review.TestReview.test_reviewed_still_rejects_short) ... ok
+test_byte_optimization (test_football_split.TestSplit.test_byte_optimization) ... ok
+test_counts (test_football_split.TestSplit.test_counts) ... ok
+test_determinism_and_coverage (test_football_split.TestSplit.test_determinism_and_coverage) ... ok
+test_duplicate_id (test_football_split.TestSplit.test_duplicate_id) ... ok
+test_end_to_end_replay_and_corruption (test_football_split.TestSplit.test_end_to_end_replay_and_corruption) ... ok
+test_near_duplicate_cross_split (test_football_split.TestSplit.test_near_duplicate_cross_split) ... ok
+test_offsets_utf8 (test_football_split.TestSplit.test_offsets_utf8) ... ok
+test_unique_theme_kept_train (test_football_split.TestSplit.test_unique_theme_kept_train) ... ok
+test_greedy_tie (test_sampling_reference.SamplingReferenceTests.test_greedy_tie) ... ok
+test_nucleus_after_topk (test_sampling_reference.SamplingReferenceTests.test_nucleus_after_topk) ... ok
+test_rng_and_boundary (test_sampling_reference.SamplingReferenceTests.test_rng_and_boundary) ... ok
+test_temperature (test_sampling_reference.SamplingReferenceTests.test_temperature) ... ok
+
+----------------------------------------------------------------------
+Ran 94 tests in 6.010s
+
+OK
+
+leand@Leandro MINGW64 ~/DATA (feature/text-sampling)
+$ python -X utf8 scripts/verify_sampling.py \
+  --out docs/evidence/F08_T01_sampling_windows.json
+PASS: 64 vectors, 448 configurations, 234429 probabilities, 7168 sampled IDs, 11 invalid CLI cases; max abs=0; report: docs\evidence\F08_T01_sampling_windows.json
+
+leand@Leandro MINGW64 ~/DATA (feature/text-sampling)
+$ printf '2 2 1 0\n' | \
+  ./build/data_sampling_probe.exe 1 2 0.9 1337 8
+{"candidates":[[0,0.5],[1,0.5]],"samples":[1,1,0,0,0,1,0,0]}
+
+leand@Leandro MINGW64 ~/DATA (feature/text-sampling)
+$ cp docs/evidence/F08_T01_sampling_windows.json \
+  "$HOME/Downloads/"
+
+leand@Leandro MINGW64 ~/DATA (feature/text-sampling)
+$

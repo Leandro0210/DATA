@@ -1,0 +1,32 @@
+{
+  "task": "F08-T01",
+  "base_commit": "c1e9bc5",
+  "prior_pr": 27,
+  "prior_source_pins": 64,
+  "prior_audit_log": "PASS: 207/214 bundle members (191 raw, 16 newline-equivalent); 7 course files missing\nPASS: T4 SM75 Release FP32, 23 successful commands, 20 CTest, 90 Python\nPASS: sources, frozen inputs, raw schedule, captured FP32 traces, repeated digests and recomputed statistics\nPASS: smoke: 20 measured + 10 warmup, 153600 runner-checked logits, 51200 captured FP32 values; statistics exact\nPASS: sources, frozen inputs, raw schedule, captured FP32 traces, repeated digests and recomputed statistics\nPASS: formal: 250 measured + 50 warmup, 10137600 runner-checked logits, 844800 captured FP32 values; statistics exact\nPASS: naive Nsight SQLite phases independently recomputed; decode malloc/free=2048/2048, kernels=3168, sync=288\nPASS: opt Nsight SQLite phases independently recomputed; decode malloc/free=0/0, kernels=2592, sync=64\nF07-T04 validation complete\n",
+  "ctest": {
+    "passed": 11,
+    "total": 11,
+    "course_header_available": false
+  },
+  "python": {
+    "passed": 94,
+    "total": 94,
+    "seconds": 2.964
+  },
+  "strict_host_warnings": "pass",
+  "ubsan": "pass",
+  "sampling_reference": {
+    "vectors": 64,
+    "configurations": 448,
+    "probabilities_verified": 234429,
+    "samples_verified": 7168,
+    "invalid_cli_rejected": 11,
+    "max_abs": 6.994405055138486e-15
+  },
+  "limitations": [
+    "Linux CPU-only; no Windows run yet",
+    "frozen logits; no new forward or generation",
+    "no GPU required for host sampling"
+  ]
+}
