@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "task": "F07-T02",
+  "attempt": 1,
+  "status": "failed",
+  "failed_evidence_sha256": "abc2519de56c44f20cdef9ea7a887acb267ecab5f860ab587a6fa33a2608ce77",
+  "failed_bundle_manifest_sha256": "c6f6c9341e488e1a0212a46531d7d967d4f0c27b84934f94be4d51fd36f62cd5",
+  "failed_kernel_sha256_lf": "eb7192def1081cda36dd0c0c10cb92ebea1c9dc3316e19c4d24ae3a8658e6235",
+  "retry_kernel_sha256_lf": "0c0f656b7925760bf4a6d5c66bbbff62b4b6df67d4d9f418c99a27c2afad6953",
+  "memcheck_exit_code": 91,
+  "memcheck_reported_errors": 18,
+  "max_abs_pytorch": 5.7256140140182765e-06,
+  "max_abs_cpu": 4.769999999432173e-06,
+  "max_abs_naive": 4.770000000320351e-06,
+  "windows_ctest": 11,
+  "windows_python": 76,
+  "colab_ctest": 19,
+  "colab_python": 76,
+  "retry_gpu_validated": false
+}
