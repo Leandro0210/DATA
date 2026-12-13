@@ -1,0 +1,39 @@
+{
+  "task": "F08-T01",
+  "base_main": "c1e9bc5",
+  "windows_terminal_sha256": "8caedaa1480b2399e47334a07d9db87f82fd1d3910c1bcd2e2c0fd3aa3be1bb3",
+  "windows_terminal_reported": {
+    "ctest_passed": 12,
+    "ctest_seconds": 8.51,
+    "python_passed": 94,
+    "python_seconds": 6.01,
+    "vectors": 64,
+    "configurations": 448,
+    "probabilities_verified": 234429,
+    "samples_verified": 7168,
+    "invalid_cli_rejected": 11,
+    "max_abs": 0.0,
+    "manual_samples": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  "linux_report_sha256": "5d89bffb577e1540409587cee7dc022a66bff8e6f3615e9d955172423646b2af",
+  "local_audit": {
+    "status": "pass_linux_only",
+    "source_hashes": 7,
+    "artifact_hashes": 10,
+    "configurations": 448,
+    "candidate_count_total": 234429,
+    "regenerated_ids": 7168
+  },
+  "windows_json_received": false,
+  "strict_windows_audit": "pending user execution",
+  "raw_probabilities_archived": false
+}
