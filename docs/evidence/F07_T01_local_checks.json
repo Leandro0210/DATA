@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "task": "F07-T01",
+  "base_merge": "819794c",
+  "base_commit": "b759065",
+  "base_source_hashes_verified": 49,
+  "base_source_sha256_lf": {
+    "CMakeLists.txt": "5c330f25efd3566f71969bfdf2af939dd8bcb73eb3b14060f0fc2360467182c1",
+    "include/data/config.hpp": "4e57472fec3eb650787844594b4551b5475a45b8b26e5f24e147b101094b8667",
+    "src/core/config.cpp": "eb45e7adac3615cb7bc4676c5b71da9f27c2c0fcb10386af6f674865615d171f",
+    "include/data/weights.hpp": "1e43540031c849d90281374791b20eee82afe142f24ee2d0924cfee4d0eb139c",
+    "src/inference/weights.cpp": "5353db449e66be9e9eb0c45b2a25ad2a22dd522e3936d63009603a4c08390c23",
+    "include/data/cpu_ops.hpp": "0b49d67aafee5f393d976ed49071caf9c7893108e7af17094adc270d549d15d2",
+    "src/inference/cpu_ops.cpp": "bb96e61076ae63880121b1291cf514868dd8b2e26aa6bcd445191887e306be4f",
+    "include/data/cpu_transformer.hpp": "896edccac5bf6422ad4e2803de798256656f4ab8e0ea7a319b472e268f9470c8",
+    "src/inference/cpu_transformer.cpp": "af9275ff539b85b02e4aca8535c4d471a010585f90c35b7cd5701f0118b6d1b0",
+    "src/inference/cpu_transformer_cli.cpp": "e280df0492c0b08f9d31320cf55aff329487dd77124541efff93175ec6508a76",
+    "tests/unit/test_cpu_transformer.cpp": "fdd6b479ab7caee78a363881342251bcff17b79ac923479e13905acc78215d3f",
+    "scripts/verify_cpu_transformer.py": "2d0babdd1a4f199cf9b4cb34050159fcd7654c9fd62da3aa6971fa6515daf0c2",
+    "scripts/verify_cpu_ops.py": "a5d1fdd785bb1cb89a67a552992ccf89329da5992da032394b363cd03b442a62",
+    "scripts/verify_tllm_loader.py": "eac5f56606c4163835d815ad98b2c5bbca900daa08e788c128955c4bb828c2a9",
+    "include/data/cpu_cache.hpp": "9970a51ea43187d0c39dd1659e9dbc590843ab5d3d72c38a3662e598df4a8e31",
+    "src/inference/cpu_cache.cpp": "a8f09cdcb0c153b56a3ca80e920f7901e43a771943ddc7e75d79e98a4dd01c22",
+    "src/inference/cpu_cache_cli.cpp": "c7ebc7d50790227a91dce2829db5e64418f49ab187e38e701340c2e8f655f614",
+    "tests/unit/test_cpu_cache.cpp": "8ab3303e66455eba6eb85f1a8d87d4a4ef368c059a1412a85a548455eb8557a9",
+    "scripts/verify_cpu_cache.py": "cdb3274f04065d25a6bc3ff4bbb85cca043e4bd0d2f8c6060f4148b20513bad1",
+    "src/inference/cpu_ops_probe.cpp": "a8e74888384a0e72e5e6e9a3286c04a4d62a818859bd7deaa42071ca8193a3e0",
+    "tests/unit/test_cpu_ops.cpp": "fec535132eb822561326c33acc3abb07fd0ed243b1ba2f01b1e2bdb21141fd96",
+    "scripts/generate_cpu_ops_reference.py": "9c6a58fc000972152d927a7e1e004316bfb95a66b271aa084f816f5dc7d06672",
+    "include/data/thread_pool.hpp": "e6217c78bf181fd1ebb013db134d4d60b362c9da75b12e337be9f3808df7e4d2",
+    "src/inference/thread_pool.cpp": "abea428ec77a24e49221c2feea5fedf5699d8f16e5431caf1d3a60228990425d",
+    "include/data/cpu_ops_mt.hpp": "cfbc8e390e6d69e85a987e9ff8bddf8d8ae985b8e2c597f871fa9f7c0d861ea7",
+    "src/inference/cpu_ops_mt.cpp": "2eca6b19a7daf10b715915835ee3c05d047485b664de7d5b38fe02914658cbb6",
+    "src/inference/cpu_ops_mt_probe.cpp": "f7dbc80d729f5b7c47cd5f1e01fec4f4cdbe8f09c27af7bb3c6f54a4fdc7d626",
+    "tests/unit/test_cpu_ops_mt.cpp": "77aa07ee98e792eb444c1fe0678e5630705743242a4488484ed1f0d6ca941c16",
+    "scripts/verify_cpu_ops_mt.py": "7e0189775af46e6a849b6942b7a65f28b0ae0c2b3231d1a2bd52532425497d5d",
+    "include/data/cpu_transformer_mt.hpp": "9205eb1068779d3f094ba15894d74e4c3317cff0473ba4ad07b508c6ba6f3bb6",
+    "src/inference/cpu_transformer_mt.cpp": "551eaec1a57924abcc0528612a540b29386a9bbb2a7daae616aabfc95e9b8914",
+    "src/inference/cpu_transformer_mt_cli.cpp": "f420188803c8b0d174c73c63e34e37147398b5c747903ff9bd4c76375578df9d",
+    "tests/unit/test_cpu_transformer_mt.cpp": "a9e63eebf8b655991abe41ea9d84535b9d21b4b63df34b8c92cbbbd9d386c5aa",
+    "scripts/verify_cpu_transformer_mt.py": "5abc945531db0f68b268bbac952f0b5dfe1dcdf5dae6363510ca7fd43e99aa17",
+    "src/inference/cpu_benchmark.cpp": "45c94d6682c5b64b7333c122951218ac3cef726c7d099653c4d732bcd7b9f2aa",
+    "scripts/benchmark_cpu_inference.py": "aa22683872f9decb70f8f894f04d56a056bb2ff34cf8eaa74ecde096901f44f5",
+    "tests/unit/test_cpu_benchmark.py": "389d2b1a245d6b8ff953e8256ce8c24211a5ecd15fea8d29de208840cb795232",
+    "include/data/cuda_ops.hpp": "2ba8acdbb2948349fd27f5aecddaee6ce3a72e3c7d5820a9fadd24b245a031fd",
+    "src/inference/cuda_ops.cu": "e020c8e725c393e568c7038fcb0aa42c93953cad31835a2acbbb05b981c32f41",
+    "include/data/cuda_attention.hpp": "7a301718dfd82613f2afdcc04add69c8b1e537b5aeb5babaa063d40bcfd4d45c",
+    "src/inference/cuda_attention.cu": "3b36cd10cc7fb08dfc20b692b5ccd52b9c44e922ff79a95473f49157464317fd",
+    "include/data/cuda_transformer.hpp": "426574dd0057cdb391190bf15422074621350916be2fe560766bc7ab6a86f718",
+    "src/inference/cuda_transformer.cu": "2c9f46f27d43588586aa67322b61a9bd71783ac54d3b728f85d53940511420cd",
+    "src/inference/cuda_transformer_cli.cpp": "d760a5ef6385403f3ec8210bcb1cd0af03ff2b882fb942c4aeadae34b2ecf602",
+    "tests/cuda/test_cuda_transformer.cpp": "1e917d297fdbb66b72cf95a0c9375ff9dc6919db081592239991b5569057353d",
+    "scripts/verify_cuda_transformer.py": "168970d4f0c3c7dac84e38e6ac14a532cf990a0c017e7b700f841be6dc712d76",
+    "src/inference/cuda_benchmark.cpp": "9ec21d74a327a81b5d365f1663871db01b361a5de2a8b387482e054b68469655",
+    "scripts/benchmark_cuda_inference.py": "d73720c814a84da4f36efaa72291e8b37b47292377c569de999312516ced2bd9",
+    "tests/unit/test_cuda_benchmark.py": "bd0858cc67df1827d5e0248ebc1b4c43d503ab8e49b52f4d0149f5b08dae0ac3"
+  },
+  "cpu_ctest": {
+    "passed": 10,
+    "seconds": 0.99,
+    "course_emulation_omitted": true
+  },
+  "python_tests": {
+    "passed": 70,
+    "seconds": 5.389
+  },
+  "strict_host_syntax": "PASS (g++ -std=c++17 -Wall -Wextra -Wpedantic -Werror -Iinclude -fsyntax-only for diagnostic, benchmark, GPU test C++ host units)",
+  "notebook_python_syntax": "PASS",
+  "surrogate_only": {
+    "description": "Temporary serial CPU arithmetic simulation of tiled and warp reduction; no GPU scheduling/shared-memory/barrier validation or valid GPU timing. Existing CUDA ops/attention emulated serially, new launch functions replaced by scalar arithmetic, reduced benchmark QKV N=1/8.",
+    "synthetic_log": "PASS: 19 shapes, bias/no-bias, tiles 8/16/32, warp 128/256, automatic, into, repeat, 6 invalid cases\n",
+    "diagnostic": {
+      "stages_verified": 96,
+      "values_verified": 100928,
+      "max_abs_pytorch": 6.6775280762598754e-06,
+      "max_abs_cpu": 5.2500000000677005e-06,
+      "max_abs_naive": 5.2500000000677005e-06,
+      "invalid_cli_rejected": 5,
+      "weight_roundtrip_verified_models": 3
+    },
+    "benchmark_reduced": {
+      "rows": 84,
+      "measured": 70,
+      "warmup": 14,
+      "values_checked": 322560,
+      "captured_values": 26880,
+      "max_abs": 5.066394805908203e-07,
+      "max_fraction": 0.0004956855168141848
+    },
+    "temporary_sources_sha256": {
+      "cuda_linear_opt.cpp": "ed9863a5e9f5c7e4b10f41bad01e8fc2b46d74e8054b3439daf257731d552743",
+      "bench.cpp": "da0c5d12ed5bc0c39ee3432d41960886d6994d1cef33796a7e30adc6ec2c7298"
+    }
+  },
+  "gpu_validation": "PENDING; no nvcc or GPU available in local environment",
+  "fixture_sha256": "6851b7602dad3114a365d432e70ab9e510bab7c805c8001b7becfb379f973e07",
+  "weights_sha256": {
+    "trained": "01bf50b1e6af6ef517625fe23d6f5b98406fa9db920557b16b8f3d4984b40b3a",
+    "tiny_random": "5956f4daa6134435cb09ec264b45774dcaaa8f6fe008f5bdc6e5cbd518698e02",
+    "tiny_window8": "24c49143628272645f366bc77fdb444c89050d51af5ea1a600946a23f97cc61a"
+  }
+}
