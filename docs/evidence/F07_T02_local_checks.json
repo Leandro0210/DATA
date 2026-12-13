@@ -1,0 +1,42 @@
+{
+  "task": "F07-T02",
+  "base_merge": "faf2f53",
+  "local_gpu_available": false,
+  "nvcc_tested": false,
+  "cpu_ctest": {
+    "passed": 10,
+    "total": 10,
+    "seconds": 0.92,
+    "course_header_absent": true
+  },
+  "python": {
+    "passed": 76,
+    "total": 76,
+    "seconds": 5.524
+  },
+  "strict_host_syntax": "pass",
+  "prior_source_pins": 63,
+  "prior_bundle_available_excluding_cmake": 174,
+  "missing_course_files": 7,
+  "synthetic_auditor": {
+    "rows": 480,
+    "measured": 400,
+    "warmup": 80,
+    "values_checked": 19095552,
+    "captured_values": 1591296,
+    "not_gpu_evidence": true
+  },
+  "source_sha256_lf": {
+    "CMakeLists.txt": "22e7f49727a043c9cf8a3a4d00006dc5c19c3b710fe7a9e9a45afa642b4c8892",
+    "include/data/cuda_norm_attention_opt.hpp": "d267f24bc717e4a987d6fcc2eabec9278ef29b9f24b5c65e479f816d5deb9b83",
+    "src/inference/cuda_norm_attention_opt.cu": "eb7192def1081cda36dd0c0c10cb92ebea1c9dc3316e19c4d24ae3a8658e6235",
+    "src/inference/cuda_norm_attention_opt_probe.cpp": "1674b3dd5319f9c9e682944ffa4d294278250d36d6bae82e4a5e3221af47d313",
+    "src/inference/cuda_norm_attention_benchmark.cpp": "7c455e5a9598e333dce233f88b8a3b68f6335f9d82565f88976542b5576c5152",
+    "tests/cuda/test_cuda_norm_attention_opt.cpp": "802e35b75e43405d8128fa553eca4e18763fdbddf7ac01e0bbffda3cbeb7eb3d",
+    "scripts/verify_cuda_norm_attention_opt.py": "2532e57b2bebbbaf4dee6c4b8719fd9f5f34e41d1d520e65fefcd77b2091f59e",
+    "scripts/benchmark_cuda_norm_attention.py": "ec0d5029266430519bf788eb59c9422fdf0740f6fbda3e939e4df9833394feb5",
+    "scripts/package_cuda_norm_attention_colab.py": "b0841b669794d494e5fe46f107d4f49b8471ea1079a46362f76d10c61e41827d",
+    "scripts/run_cuda_norm_attention_colab.py": "6043843197d74fddad646026dab190673a5796b2c10f2d318ec1c7aaa0069ff0",
+    "tests/unit/test_cuda_norm_attention_benchmark.py": "f13f3df86ca193c32849186d325fd759e30675c0314d7211372994f210dea996"
+  }
+}
