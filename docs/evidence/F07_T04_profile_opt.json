@@ -1,0 +1,100 @@
+{
+  "decode": {
+    "copies_by_cupti_kind": {
+      "1": {
+        "bytes": 128,
+        "calls": 32,
+        "duration_ns": 22078
+      },
+      "2": {
+        "bytes": 131072,
+        "calls": 32,
+        "duration_ns": 59517
+      },
+      "8": {
+        "bytes": 32768,
+        "calls": 32,
+        "duration_ns": 76221
+      }
+    },
+    "free_calls": 0,
+    "gpu_kernel_copy_union_ns": 25061893,
+    "kernel_calls": 2592,
+    "kernel_sum_ns": 24904077,
+    "malloc_calls": 0,
+    "runtime_api": {
+      "cuKernelGetName": {
+        "calls": 2592,
+        "duration_ns": 289793
+      },
+      "cudaDeviceSynchronize_v3020": {
+        "calls": 64,
+        "duration_ns": 15415430
+      },
+      "cudaLaunchKernel_v7000": {
+        "calls": 2592,
+        "duration_ns": 11034408
+      },
+      "cudaMemcpyAsync_v3020": {
+        "calls": 32,
+        "duration_ns": 221093
+      },
+      "cudaMemcpy_v3020": {
+        "calls": 64,
+        "duration_ns": 604471
+      }
+    },
+    "sync_calls": 64,
+    "uncovered_ns": 4275219,
+    "wall_ns": 29337112
+  },
+  "prefill": {
+    "copies_by_cupti_kind": {
+      "1": {
+        "bytes": 256,
+        "calls": 1,
+        "duration_ns": 704
+      },
+      "2": {
+        "bytes": 4096,
+        "calls": 1,
+        "duration_ns": 1920
+      },
+      "8": {
+        "bytes": 1024,
+        "calls": 1,
+        "duration_ns": 2368
+      }
+    },
+    "free_calls": 0,
+    "gpu_kernel_copy_union_ns": 2515902,
+    "kernel_calls": 87,
+    "kernel_sum_ns": 2510910,
+    "malloc_calls": 0,
+    "runtime_api": {
+      "cuKernelGetName": {
+        "calls": 87,
+        "duration_ns": 10639
+      },
+      "cudaDeviceSynchronize_v3020": {
+        "calls": 2,
+        "duration_ns": 2192758
+      },
+      "cudaLaunchKernel_v7000": {
+        "calls": 87,
+        "duration_ns": 389997
+      },
+      "cudaMemcpyAsync_v3020": {
+        "calls": 1,
+        "duration_ns": 10109
+      },
+      "cudaMemcpy_v3020": {
+        "calls": 2,
+        "duration_ns": 55284
+      }
+    },
+    "sync_calls": 2,
+    "uncovered_ns": 214271,
+    "wall_ns": 2730173
+  }
+}

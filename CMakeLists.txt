@@ -264,3 +264,12 @@ if(USE_CUDA)
     set_tests_properties(inference.cuda_transformer_opt PROPERTIES TIMEOUT 180)
   endif()
 endif()
+
+# F07-T04: same-host five-backend benchmark and isolated NVTX profiling.
+if(USE_CUDA)
+  add_executable(data_cuda_opt_benchmark src/inference/cuda_opt_benchmark.cpp)
+  target_link_libraries(data_cuda_opt_benchmark PRIVATE data_cuda_transformer_opt data_cpu_cache data_cpu_transformer_mt)
+  add_executable(data_cuda_opt_profile src/inference/cuda_opt_profile.cpp)
+  target_link_libraries(data_cuda_opt_profile PRIVATE data_cuda_transformer_opt ${CMAKE_DL_LIBS})
+  target_include_directories(data_cuda_opt_profile PRIVATE ${CMAKE_CUDA_TOOLKIT_INCLUDE_DIRECTORIES})
+endif()
