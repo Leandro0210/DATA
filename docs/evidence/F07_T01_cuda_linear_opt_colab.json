@@ -1,0 +1,2055 @@
+{
+  "schema_version": 1,
+  "scope": "optimized linear first-block diagnostic; no optimized full engine",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "python": "3.13.18",
+  "atol": 0.001,
+  "rtol": 0.0001,
+  "fixture_sha256": "6851b7602dad3114a365d432e70ab9e510bab7c805c8001b7becfb379f973e07",
+  "input_manifest_sha256": "e7af3cc25785640c53cd1ba6eae8467d1ffb293cdb1d4b3df75bdcadf5a53164",
+  "weights_sha256": {
+    "trained": "01bf50b1e6af6ef517625fe23d6f5b98406fa9db920557b16b8f3d4984b40b3a",
+    "tiny_random": "5956f4daa6134435cb09ec264b45774dcaaa8f6fe008f5bdc6e5cbd518698e02",
+    "tiny_window8": "24c49143628272645f366bc77fdb444c89050d51af5ea1a600946a23f97cc61a"
+  },
+  "executable_sha256": {
+    "data_cuda_linear_opt_probe": "da16ba01910112568824325fb3255784097e1f45693b844a52725a11fb37b3f8",
+    "data_cpu_ops_probe": "cf521cd2f94dfd00667e1029bb33fc98cb0aea0432f59e91a21314bcbb0cc50f",
+    "data_cuda_attention_probe": "57b700aecc13998e622c0f493e81944e31cacd64bdad1a5bbecbbbf374061f2c"
+  },
+  "source_sha256_lf": {
+    "CMakeLists.txt": "9efe76741ae1f41981647975533395b287d6eaf86b7b9929f4076f586f659047",
+    "include/data/config.hpp": "4e57472fec3eb650787844594b4551b5475a45b8b26e5f24e147b101094b8667",
+    "src/core/config.cpp": "eb45e7adac3615cb7bc4676c5b71da9f27c2c0fcb10386af6f674865615d171f",
+    "include/data/weights.hpp": "1e43540031c849d90281374791b20eee82afe142f24ee2d0924cfee4d0eb139c",
+    "src/inference/weights.cpp": "5353db449e66be9e9eb0c45b2a25ad2a22dd522e3936d63009603a4c08390c23",
+    "include/data/cpu_ops.hpp": "0b49d67aafee5f393d976ed49071caf9c7893108e7af17094adc270d549d15d2",
+    "src/inference/cpu_ops.cpp": "bb96e61076ae63880121b1291cf514868dd8b2e26aa6bcd445191887e306be4f",
+    "src/inference/cpu_ops_probe.cpp": "a8e74888384a0e72e5e6e9a3286c04a4d62a818859bd7deaa42071ca8193a3e0",
+    "scripts/verify_cpu_ops.py": "a5d1fdd785bb1cb89a67a552992ccf89329da5992da032394b363cd03b442a62",
+    "scripts/verify_tllm_loader.py": "eac5f56606c4163835d815ad98b2c5bbca900daa08e788c128955c4bb828c2a9",
+    "include/data/cuda_ops.hpp": "2ba8acdbb2948349fd27f5aecddaee6ce3a72e3c7d5820a9fadd24b245a031fd",
+    "src/inference/cuda_ops.cu": "e020c8e725c393e568c7038fcb0aa42c93953cad31835a2acbbb05b981c32f41",
+    "src/inference/cuda_ops_probe.cpp": "5dea3580b7950ae4a11f80beecde1063f93e5ce32bfef1e2c3aad80b6a20c161",
+    "tests/cuda/test_cuda_ops.cpp": "681a8ad230386a6ae460001769000cb236d9320ad7b6868f734a8a8bc71e596c",
+    "scripts/verify_cuda_ops.py": "60bea869f8bb7ee6ac25768eabf0902261bb6d9910cdaa82848df132730b1794",
+    "include/data/cuda_attention.hpp": "7a301718dfd82613f2afdcc04add69c8b1e537b5aeb5babaa063d40bcfd4d45c",
+    "src/inference/cuda_attention.cu": "3b36cd10cc7fb08dfc20b692b5ccd52b9c44e922ff79a95473f49157464317fd",
+    "src/inference/cuda_attention_probe.cpp": "b8e82dc22b46f25957a8eba4fb114178a981bc118270e956f67d6dc8e6a4968c",
+    "tests/cuda/test_cuda_attention.cpp": "6a967d04e64f562752b930027a31abb2dcce4aea5ccccd1facdd0bac9ff1d134",
+    "scripts/verify_cuda_attention.py": "20c8e18ae0f459acf95fd87a642942388daa3ff851f7b478dfc0ef6cba104508",
+    "include/data/cuda_linear_opt.hpp": "bbcb2f7bd7df4cf402843f12b6fd2cea175b39a9a2ebfd2eb95c5c4d11b39e01",
+    "src/inference/cuda_linear_opt.cu": "ced719ca4149c9c78f3418889399559313fe2c63ac4b586b324abfa8d5001558",
+    "src/inference/cuda_linear_opt_probe.cpp": "bd753aa007bbead887b5fae68a3d520e6238bb4caf422ad172710983b6b529b7",
+    "tests/cuda/test_cuda_linear_opt.cpp": "4a04f352cc5205e49a6dc701d66fce5b3a5ef2e66d1e4212e998817e6a04526a",
+    "scripts/verify_cuda_linear_opt.py": "00965d43eca611d5a9536eb0d23005135f589c1d7086f64acebdea0ab952d555"
+  },
+  "cases": [
+    {
+      "model": "trained",
+      "tokens": [
+        445
+      ],
+      "repeat_exact": true,
+      "stages": {
+        "embedding": {
+          "pytorch": {
+            "values": 256,
+            "max_abs": 4.2855835546973253e-10,
+            "rmse": 7.400934943238246e-11,
+            "max_tolerance_fraction": 4.2209657708447997e-07
+          },
+          "cpu": {
+            "values": 256,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          },
+          "naive": {
+            "values": 256,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "ln1": {
+          "pytorch": {
+            "values": 256,
+            "max_abs": 4.801489259520508e-07,
+            "rmse": 1.1495704465477483e-07,
+            "max_tolerance_fraction": 0.00038896497029768345
+          },
+          "cpu": {
+            "values": 256,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          },
+          "naive": {
+            "values": 256,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "conv": {
+          "pytorch": {
+            "values": 256,
+            "max_abs": 3.6124237068335674e-07,
+            "rmse": 6.205634485371405e-08,
+            "max_tolerance_fraction": 0.00030891561841807266
+          },
+          "cpu": {
+            "values": 256,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          },
+          "naive": {
+            "values": 256,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "residual1": {
+          "pytorch": {
+            "values": 256,
+            "max_abs": 3.543173217046558e-07,
+            "rmse": 6.440414649160352e-08,
+            "max_tolerance_fraction": 0.0002990192371138704
+          },
+          "cpu": {
+            "values": 256,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          },
+          "naive": {
+            "values": 256,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "ln2": {
+          "pytorch": {
+            "values": 256,
+            "max_abs": 7.145947265030372e-07,
+            "rmse": 1.187738100814225e-07,
+            "max_tolerance_fraction": 0.000510579716916468
+          },
+          "cpu": {
+            "values": 256,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          },
+          "naive": {
+            "values": 256,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "qkv": {
+          "pytorch": {
+            "values": 768,
+            "max_abs": 3.6097930911083154e-07,
+            "rmse": 1.036262220257426e-07,
+            "max_tolerance_fraction": 0.0003272129216594593
+          },
+          "cpu": {
+            "values": 768,
+            "max_abs": 1.0800000000976695e-06,
+            "rmse": 1.5464266562429475e-07,
+            "max_tolerance_fraction": 0.0009134819021068502
+          },
+          "naive": {
+            "values": 768,
+            "max_abs": 1.0800000000976695e-06,
+            "rmse": 1.5464266562429475e-07,
+            "max_tolerance_fraction": 0.0009134819021068502
+          }
+        },
+        "attention": {
+          "pytorch": {
+            "values": 256,
+            "max_abs": 2.9824819947066317e-07,
+            "rmse": 8.28252129221934e-08,
+            "max_tolerance_fraction": 0.0002814004153383085
+          },
+          "cpu": {
+            "values": 256,
+            "max_abs": 4.18000000057539e-07,
+            "rmse": 1.0410940449409051e-07,
+            "max_tolerance_fraction": 0.00038315575879860396
+          },
+          "naive": {
+            "values": 256,
+            "max_abs": 4.18000000057539e-07,
+            "rmse": 1.0410940449409051e-07,
+            "max_tolerance_fraction": 0.00038315575879860396
+          }
+        },
+        "projection": {
+          "pytorch": {
+            "values": 256,
+            "max_abs": 1.786979675344469e-07,
+            "rmse": 4.688049154806942e-08,
+            "max_tolerance_fraction": 0.00016824478402435798
+          },
+          "cpu": {
+            "values": 256,
+            "max_abs": 2.980000000096794e-07,
+            "rmse": 6.772252861486966e-08,
+            "max_tolerance_fraction": 0.00028056809253542965
+          },
+          "naive": {
+            "values": 256,
+            "max_abs": 2.980000000096794e-07,
+            "rmse": 6.772252861486966e-08,
+            "max_tolerance_fraction": 0.00028056809253542965
+          }
+        },
+        "residual2": {
+          "pytorch": {
+            "values": 256,
+            "max_abs": 3.5646575935466274e-07,
+            "rmse": 8.202390319150488e-08,
+            "max_tolerance_fraction": 0.00031544495227105515
+          },
+          "cpu": {
+            "values": 256,
+            "max_abs": 3.600000000325565e-07,
+            "rmse": 7.085694108867316e-08,
+            "max_tolerance_fraction": 0.00031821350725360617
+          },
+          "naive": {
+            "values": 256,
+            "max_abs": 3.600000000325565e-07,
+            "rmse": 7.085694108867316e-08,
+            "max_tolerance_fraction": 0.00031821350725360617
+          }
+        },
+        "ln3": {
+          "pytorch": {
+            "values": 256,
+            "max_abs": 7.195458984199377e-07,
+            "rmse": 1.6688117268843247e-07,
+            "max_tolerance_fraction": 0.0005849133465941733
+          },
+          "cpu": {
+            "values": 256,
+            "max_abs": 7.099999996817985e-07,
+            "rmse": 1.3804872534315547e-07,
+            "max_tolerance_fraction": 0.0005680769837204262
+          },
+          "naive": {
+            "values": 256,
+            "max_abs": 7.099999996817985e-07,
+            "rmse": 1.3804872534315547e-07,
+            "max_tolerance_fraction": 0.0005680769837204262
+          }
+        },
+        "fc1": {
+          "pytorch": {
+            "values": 1024,
+            "max_abs": 6.00165710462619e-07,
+            "rmse": 1.6699726457980072e-07,
+            "max_tolerance_fraction": 0.0005423851911635845
+          },
+          "cpu": {
+            "values": 1024,
+            "max_abs": 1.189999999873237e-06,
+            "rmse": 2.326925808121394e-07,
+            "max_tolerance_fraction": 0.0009839988237470203
+          },
+          "naive": {
+            "values": 1024,
+            "max_abs": 1.189999999873237e-06,
+            "rmse": 2.326925808121394e-07,
+            "max_tolerance_fraction": 0.0009839988237470203
+          }
+        },
+        "gelu": {
+          "pytorch": {
+            "values": 1024,
+            "max_abs": 8.383526610700187e-07,
+            "rmse": 1.1287898056160349e-07,
+            "max_tolerance_fraction": 0.0007248554542650999
+          },
+          "cpu": {
+            "values": 1024,
+            "max_abs": 1.4300000001910007e-06,
+            "rmse": 1.482464941059848e-07,
+            "max_tolerance_fraction": 0.001186179663626871
+          },
+          "naive": {
+            "values": 1024,
+            "max_abs": 1.4300000001910007e-06,
+            "rmse": 1.4810238127385689e-07,
+            "max_tolerance_fraction": 0.001186179663626871
+          }
+        },
+        "fc2": {
+          "pytorch": {
+            "values": 256,
+            "max_abs": 1.9077478023987737e-06,
+            "rmse": 3.588318568922969e-07,
+            "max_tolerance_fraction": 0.0011612638952931524
+          },
+          "cpu": {
+            "values": 256,
+            "max_abs": 3.3400000001293506e-06,
+            "rmse": 7.128896286151381e-07,
+            "max_tolerance_fraction": 0.002697119797957424
+          },
+          "naive": {
+            "values": 256,
+            "max_abs": 3.3400000001293506e-06,
+            "rmse": 7.086326330933507e-07,
+            "max_tolerance_fraction": 0.002697119797957424
+          }
+        },
+        "residual3": {
+          "pytorch": {
+            "values": 256,
+            "max_abs": 1.4304492186312245e-06,
+            "rmse": 3.6566687039237477e-07,
+            "max_tolerance_fraction": 0.0009037260344308917
+          },
+          "cpu": {
+            "values": 256,
+            "max_abs": 3.5700000000638e-06,
+            "rmse": 7.302207243438344e-07,
+            "max_tolerance_fraction": 0.0029087760484684286
+          },
+          "naive": {
+            "values": 256,
+            "max_abs": 3.5700000000638e-06,
+            "rmse": 7.222529007565648e-07,
+            "max_tolerance_fraction": 0.0029087760484684286
+          }
+        },
+        "diagnostic_final_norm": {
+          "pytorch": {
+            "values": 256,
+            "max_abs": 1.1947863769457001e-06,
+            "rmse": 3.34051014739477e-07,
+            "max_tolerance_fraction": 0.0010030894924870147
+          },
+          "cpu": {
+            "values": 256,
+            "max_abs": 3.100000000255676e-06,
+            "rmse": 6.09038662401424e-07,
+            "max_tolerance_fraction": 0.002442219911855734
+          },
+          "naive": {
+            "values": 256,
+            "max_abs": 2.740000000001075e-06,
+            "rmse": 5.594356895498364e-07,
+            "max_tolerance_fraction": 0.002339749170350626
+          }
+        },
+        "diagnostic_tied_projection": {
+          "pytorch": {
+            "values": 1024,
+            "max_abs": 2.384750976247574e-06,
+            "rmse": 5.756166530326029e-07,
+            "max_tolerance_fraction": 0.0013638021644790698
+          },
+          "cpu": {
+            "values": 1024,
+            "max_abs": 5.2500000000677005e-06,
+            "rmse": 1.2294333565018858e-06,
+            "max_tolerance_fraction": 0.002948251186667846
+          },
+          "naive": {
+            "values": 1024,
+            "max_abs": 6.670000001207654e-06,
+            "rmse": 1.1318071392196982e-06,
+            "max_tolerance_fraction": 0.0036646358817940448
+          }
+        }
+      }
+    },
+    {
+      "model": "trained",
+      "tokens": [
+        445,
+        475,
+        98,
+        867,
+        275,
+        328,
+        102,
+        962
+      ],
+      "repeat_exact": true,
+      "stages": {
+        "embedding": {
+          "pytorch": {
+            "values": 2048,
+            "max_abs": 4.96280669337601e-10,
+            "rmse": 9.894282812494723e-11,
+            "max_tolerance_fraction": 4.902426950708919e-07
+          },
+          "cpu": {
+            "values": 2048,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          },
+          "naive": {
+            "values": 2048,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "ln1": {
+          "pytorch": {
+            "values": 2048,
+            "max_abs": 9.56443481303637e-07,
+            "rmse": 1.5762272047497288e-07,
+            "max_tolerance_fraction": 0.0007743201383404102
+          },
+          "cpu": {
+            "values": 2048,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          },
+          "naive": {
+            "values": 2048,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "conv": {
+          "pytorch": {
+            "values": 2048,
+            "max_abs": 9.575973509701186e-07,
+            "rmse": 1.144096860976029e-07,
+            "max_tolerance_fraction": 0.0007995693722222967
+          },
+          "cpu": {
+            "values": 2048,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          },
+          "naive": {
+            "values": 2048,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "residual1": {
+          "pytorch": {
+            "values": 2048,
+            "max_abs": 9.557244871061243e-07,
+            "rmse": 1.1498275917332907e-07,
+            "max_tolerance_fraction": 0.0007893587808559173
+          },
+          "cpu": {
+            "values": 2048,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          },
+          "naive": {
+            "values": 2048,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "ln2": {
+          "pytorch": {
+            "values": 2048,
+            "max_abs": 8.3782379145525e-07,
+            "rmse": 1.5237064277154617e-07,
+            "max_tolerance_fraction": 0.0007290043414809542
+          },
+          "cpu": {
+            "values": 2048,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          },
+          "naive": {
+            "values": 2048,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "qkv": {
+          "pytorch": {
+            "values": 6144,
+            "max_abs": 1.3104660034901627e-06,
+            "rmse": 1.802633470323596e-07,
+            "max_tolerance_fraction": 0.0011642738793680419
+          },
+          "cpu": {
+            "values": 6144,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          },
+          "naive": {
+            "values": 6144,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "attention": {
+          "pytorch": {
+            "values": 2048,
+            "max_abs": 5.36825012220632e-07,
+            "rmse": 8.745845591259709e-08,
+            "max_tolerance_fraction": 0.0004920755616023174
+          },
+          "cpu": {
+            "values": 2048,
+            "max_abs": 8.900000003642106e-08,
+            "rmse": 1.252986058216199e-08,
+            "max_tolerance_fraction": 8.61919012212451e-05
+          },
+          "naive": {
+            "values": 2048,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "projection": {
+          "pytorch": {
+            "values": 2048,
+            "max_abs": 4.767624053880759e-07,
+            "rmse": 6.26495854621482e-08,
+            "max_tolerance_fraction": 0.0004553744003938806
+          },
+          "cpu": {
+            "values": 2048,
+            "max_abs": 8.900000000866548e-08,
+            "rmse": 1.6086861569445737e-08,
+            "max_tolerance_fraction": 8.737232920620272e-05
+          },
+          "naive": {
+            "values": 2048,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "residual2": {
+          "pytorch": {
+            "values": 2048,
+            "max_abs": 9.57150878999613e-07,
+            "rmse": 1.329247253772852e-07,
+            "max_tolerance_fraction": 0.0007905908564976271
+          },
+          "cpu": {
+            "values": 2048,
+            "max_abs": 1.200000001588819e-07,
+            "rmse": 2.2258013270721875e-08,
+            "max_tolerance_fraction": 0.0001122518674851453
+          },
+          "naive": {
+            "values": 2048,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "ln3": {
+          "pytorch": {
+            "values": 2048,
+            "max_abs": 1.197051391788051e-06,
+            "rmse": 2.3086665702996532e-07,
+            "max_tolerance_fraction": 0.0009714575647337716
+          },
+          "cpu": {
+            "values": 2048,
+            "max_abs": 3.499999998712866e-07,
+            "rmse": 3.850007594295542e-08,
+            "max_tolerance_fraction": 0.00030450728134530277
+          },
+          "naive": {
+            "values": 2048,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "fc1": {
+          "pytorch": {
+            "values": 8192,
+            "max_abs": 2.860812988281225e-06,
+            "rmse": 2.892726487374681e-07,
+            "max_tolerance_fraction": 0.0022273577774089798
+          },
+          "cpu": {
+            "values": 8192,
+            "max_abs": 4.800000001914384e-07,
+            "rmse": 9.351445576801361e-08,
+            "max_tolerance_fraction": 0.0004355026760508896
+          },
+          "naive": {
+            "values": 8192,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "gelu": {
+          "pytorch": {
+            "values": 8192,
+            "max_abs": 1.6659066772728437e-06,
+            "rmse": 1.421474259149105e-07,
+            "max_tolerance_fraction": 0.0015072056683255557
+          },
+          "cpu": {
+            "values": 8192,
+            "max_abs": 5.899999999670058e-07,
+            "rmse": 4.7344743174432194e-08,
+            "max_tolerance_fraction": 0.0005231018331160437
+          },
+          "naive": {
+            "values": 8192,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "fc2": {
+          "pytorch": {
+            "values": 2048,
+            "max_abs": 4.295291137879076e-06,
+            "rmse": 4.810233545166048e-07,
+            "max_tolerance_fraction": 0.0034685385580204863
+          },
+          "cpu": {
+            "values": 2048,
+            "max_abs": 1.4299999993028223e-06,
+            "rmse": 1.5496785930531526e-07,
+            "max_tolerance_fraction": 0.00100225000662226
+          },
+          "naive": {
+            "values": 2048,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "residual3": {
+          "pytorch": {
+            "values": 2048,
+            "max_abs": 4.5269976807205126e-06,
+            "rmse": 4.986589256005669e-07,
+            "max_tolerance_fraction": 0.0036885230481714416
+          },
+          "cpu": {
+            "values": 2048,
+            "max_abs": 1.4300000001910007e-06,
+            "rmse": 1.6175818705784446e-07,
+            "max_tolerance_fraction": 0.0009073758218138513
+          },
+          "naive": {
+            "values": 2048,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "diagnostic_final_norm": {
+          "pytorch": {
+            "values": 2048,
+            "max_abs": 4.525919189646288e-06,
+            "rmse": 5.79836246880904e-07,
+            "max_tolerance_fraction": 0.003667694245403999
+          },
+          "cpu": {
+            "values": 2048,
+            "max_abs": 1.4299999993028223e-06,
+            "rmse": 2.340261552901811e-07,
+            "max_tolerance_fraction": 0.000962413877832348
+          },
+          "naive": {
+            "values": 2048,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "diagnostic_tied_projection": {
+          "pytorch": {
+            "values": 8192,
+            "max_abs": 6.195737304537374e-06,
+            "rmse": 1.0539811058794374e-06,
+            "max_tolerance_fraction": 0.0038680776809898866
+          },
+          "cpu": {
+            "values": 8192,
+            "max_abs": 4.299999999624049e-06,
+            "rmse": 5.455941032053484e-07,
+            "max_tolerance_fraction": 0.002852622498406
+          },
+          "naive": {
+            "values": 8192,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        }
+      }
+    },
+    {
+      "model": "tiny_random",
+      "tokens": [
+        0
+      ],
+      "repeat_exact": true,
+      "stages": {
+        "embedding": {
+          "pytorch": {
+            "values": 32,
+            "max_abs": 4.72953828878353e-11,
+            "rmse": 2.210210192321499e-11,
+            "max_tolerance_fraction": 4.71062538330196e-08
+          },
+          "cpu": {
+            "values": 32,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          },
+          "naive": {
+            "values": 32,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "ln1": {
+          "pytorch": {
+            "values": 32,
+            "max_abs": 2.4049621583088765e-07,
+            "rmse": 9.001317085598309e-08,
+            "max_tolerance_fraction": 0.00019844209320232513
+          },
+          "cpu": {
+            "values": 32,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          },
+          "naive": {
+            "values": 32,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "conv": {
+          "pytorch": {
+            "values": 32,
+            "max_abs": 1.215167235724124e-07,
+            "rmse": 3.946582369791059e-08,
+            "max_tolerance_fraction": 0.00010940518258274942
+          },
+          "cpu": {
+            "values": 32,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          },
+          "naive": {
+            "values": 32,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "residual1": {
+          "pytorch": {
+            "values": 32,
+            "max_abs": 1.1781005859745619e-07,
+            "rmse": 3.849796040529443e-08,
+            "max_tolerance_fraction": 0.0001057890284233906
+          },
+          "cpu": {
+            "values": 32,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          },
+          "naive": {
+            "values": 32,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "ln2": {
+          "pytorch": {
+            "values": 32,
+            "max_abs": 4.765661620886874e-07,
+            "rmse": 1.4133585703060666e-07,
+            "max_tolerance_fraction": 0.000364837430344092
+          },
+          "cpu": {
+            "values": 32,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          },
+          "naive": {
+            "values": 32,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "qkv": {
+          "pytorch": {
+            "values": 96,
+            "max_abs": 5.214869766567709e-08,
+            "rmse": 1.800985188036104e-08,
+            "max_tolerance_fraction": 5.1818779148484274e-05
+          },
+          "cpu": {
+            "values": 96,
+            "max_abs": 4.399999997684034e-08,
+            "rmse": 1.2933962545958975e-08,
+            "max_tolerance_fraction": 4.294538608109694e-05
+          },
+          "naive": {
+            "values": 96,
+            "max_abs": 4.399999997684034e-08,
+            "rmse": 1.2933962545958975e-08,
+            "max_tolerance_fraction": 4.294538608109694e-05
+          }
+        },
+        "attention": {
+          "pytorch": {
+            "values": 32,
+            "max_abs": 5.214869766567709e-08,
+            "rmse": 2.112269431118208e-08,
+            "max_tolerance_fraction": 5.1818779148484274e-05
+          },
+          "cpu": {
+            "values": 32,
+            "max_abs": 4.399999997684034e-08,
+            "rmse": 1.5436440717930662e-08,
+            "max_tolerance_fraction": 4.294538608109694e-05
+          },
+          "naive": {
+            "values": 32,
+            "max_abs": 4.399999997684034e-08,
+            "rmse": 1.5436440717930662e-08,
+            "max_tolerance_fraction": 4.294538608109694e-05
+          }
+        },
+        "projection": {
+          "pytorch": {
+            "values": 32,
+            "max_abs": 4.6602225307890155e-09,
+            "rmse": 2.528058410476064e-09,
+            "max_tolerance_fraction": 4.655152531853538e-06
+          },
+          "cpu": {
+            "values": 32,
+            "max_abs": 9.300000002737674e-09,
+            "rmse": 2.6726799641730697e-09,
+            "max_tolerance_fraction": 9.28528526242699e-06
+          },
+          "naive": {
+            "values": 32,
+            "max_abs": 9.300000002737674e-09,
+            "rmse": 2.6726799641730697e-09,
+            "max_tolerance_fraction": 9.28528526242699e-06
+          }
+        },
+        "residual2": {
+          "pytorch": {
+            "values": 32,
+            "max_abs": 1.219259644358317e-07,
+            "rmse": 3.9845595639628716e-08,
+            "max_tolerance_fraction": 0.00010926560974326863
+          },
+          "cpu": {
+            "values": 32,
+            "max_abs": 2.9999999984209325e-08,
+            "rmse": 5.940438218491187e-09,
+            "max_tolerance_fraction": 2.8937014171781574e-05
+          },
+          "naive": {
+            "values": 32,
+            "max_abs": 2.9999999984209325e-08,
+            "rmse": 5.940438218491187e-09,
+            "max_tolerance_fraction": 2.8937014171781574e-05
+          }
+        },
+        "ln3": {
+          "pytorch": {
+            "values": 32,
+            "max_abs": 2.403295897845936e-07,
+            "rmse": 1.07371356367486e-07,
+            "max_tolerance_fraction": 0.00020851569572199883
+          },
+          "cpu": {
+            "values": 32,
+            "max_abs": 5.900000010772288e-08,
+            "rmse": 1.3260561841051268e-08,
+            "max_tolerance_fraction": 5.550487528428018e-05
+          },
+          "naive": {
+            "values": 32,
+            "max_abs": 5.900000010772288e-08,
+            "rmse": 1.3260561841051268e-08,
+            "max_tolerance_fraction": 5.550487528428018e-05
+          }
+        },
+        "fc1": {
+          "pytorch": {
+            "values": 128,
+            "max_abs": 4.511980819521533e-08,
+            "rmse": 1.6053365674210544e-08,
+            "max_tolerance_fraction": 4.459046408154897e-05
+          },
+          "cpu": {
+            "values": 128,
+            "max_abs": 5.899999999670058e-08,
+            "rmse": 1.2355099003436822e-08,
+            "max_tolerance_fraction": 5.7744950969623484e-05
+          },
+          "naive": {
+            "values": 128,
+            "max_abs": 5.899999999670058e-08,
+            "rmse": 1.2355099003436822e-08,
+            "max_tolerance_fraction": 5.7744950969623484e-05
+          }
+        },
+        "gelu": {
+          "pytorch": {
+            "values": 128,
+            "max_abs": 3.724847641439766e-08,
+            "rmse": 8.361709777412186e-09,
+            "max_tolerance_fraction": 3.700805298329723e-05
+          },
+          "cpu": {
+            "values": 128,
+            "max_abs": 2.3000000001771603e-08,
+            "rmse": 6.056039628484831e-09,
+            "max_tolerance_fraction": 2.274252476279599e-05
+          },
+          "naive": {
+            "values": 128,
+            "max_abs": 2.3000000001771603e-08,
+            "rmse": 6.056039628484831e-09,
+            "max_tolerance_fraction": 2.274252476279599e-05
+          }
+        },
+        "fc2": {
+          "pytorch": {
+            "values": 32,
+            "max_abs": 5.591813201713536e-09,
+            "rmse": 2.872396285245366e-09,
+            "max_tolerance_fraction": 5.588800848690566e-06
+          },
+          "cpu": {
+            "values": 32,
+            "max_abs": 7.499999999521778e-09,
+            "rmse": 2.6759437358093135e-09,
+            "max_tolerance_fraction": 7.48734939337896e-06
+          },
+          "naive": {
+            "values": 32,
+            "max_abs": 7.499999999521778e-09,
+            "rmse": 2.6759437358093135e-09,
+            "max_tolerance_fraction": 7.48734939337896e-06
+          }
+        },
+        "residual3": {
+          "pytorch": {
+            "values": 32,
+            "max_abs": 1.2337463384248792e-07,
+            "rmse": 4.07008683076736e-08,
+            "max_tolerance_fraction": 0.00011120757274630083
+          },
+          "cpu": {
+            "values": 32,
+            "max_abs": 5.999999996841865e-08,
+            "rmse": 1.2325925922778794e-08,
+            "max_tolerance_fraction": 5.775541660026152e-05
+          },
+          "naive": {
+            "values": 32,
+            "max_abs": 5.999999996841865e-08,
+            "rmse": 1.2325925922778794e-08,
+            "max_tolerance_fraction": 5.775541660026152e-05
+          }
+        },
+        "diagnostic_final_norm": {
+          "pytorch": {
+            "values": 32,
+            "max_abs": 2.4329895031982574e-07,
+            "rmse": 8.95950639158634e-08,
+            "max_tolerance_fraction": 0.000203936128867308
+          },
+          "cpu": {
+            "values": 32,
+            "max_abs": 2.400000003177638e-07,
+            "rmse": 9.150119711288364e-08,
+            "max_tolerance_fraction": 0.00019429722940171167
+          },
+          "naive": {
+            "values": 32,
+            "max_abs": 2.400000003177638e-07,
+            "rmse": 9.150119711288364e-08,
+            "max_tolerance_fraction": 0.00019429722940171167
+          }
+        },
+        "diagnostic_tied_projection": {
+          "pytorch": {
+            "values": 1024,
+            "max_abs": 5.982470702159404e-08,
+            "rmse": 1.4827593340548016e-08,
+            "max_tolerance_fraction": 5.846723334326659e-05
+          },
+          "cpu": {
+            "values": 1024,
+            "max_abs": 1.490000000048397e-07,
+            "rmse": 1.803147266950365e-08,
+            "max_tolerance_fraction": 0.00014439314052400702
+          },
+          "naive": {
+            "values": 1024,
+            "max_abs": 1.490000000048397e-07,
+            "rmse": 1.803147266950365e-08,
+            "max_tolerance_fraction": 0.00014439314052400702
+          }
+        }
+      }
+    },
+    {
+      "model": "tiny_random",
+      "tokens": [
+        3,
+        1023,
+        5,
+        8,
+        11,
+        2,
+        9,
+        4,
+        6,
+        10
+      ],
+      "repeat_exact": true,
+      "stages": {
+        "embedding": {
+          "pytorch": {
+            "values": 320,
+            "max_abs": 4.998283384405333e-11,
+            "rmse": 2.3244927614208093e-11,
+            "max_tolerance_fraction": 4.9877500920331894e-08
+          },
+          "cpu": {
+            "values": 320,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          },
+          "naive": {
+            "values": 320,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "ln1": {
+          "pytorch": {
+            "values": 320,
+            "max_abs": 7.192266844313622e-07,
+            "rmse": 9.43286422974871e-08,
+            "max_tolerance_fraction": 0.0005733581442013555
+          },
+          "cpu": {
+            "values": 320,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          },
+          "naive": {
+            "values": 320,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "conv": {
+          "pytorch": {
+            "values": 320,
+            "max_abs": 4.7346069331766216e-07,
+            "rmse": 9.0403275572614e-08,
+            "max_tolerance_fraction": 0.0004034713737890356
+          },
+          "cpu": {
+            "values": 320,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          },
+          "naive": {
+            "values": 320,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "residual1": {
+          "pytorch": {
+            "values": 320,
+            "max_abs": 4.727398681403372e-07,
+            "rmse": 8.967830307126843e-08,
+            "max_tolerance_fraction": 0.00040362410788836984
+          },
+          "cpu": {
+            "values": 320,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          },
+          "naive": {
+            "values": 320,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "ln2": {
+          "pytorch": {
+            "values": 320,
+            "max_abs": 5.956060791234563e-07,
+            "rmse": 1.0821607791589673e-07,
+            "max_tolerance_fraction": 0.000564467993606092
+          },
+          "cpu": {
+            "values": 320,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          },
+          "naive": {
+            "values": 320,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "qkv": {
+          "pytorch": {
+            "values": 960,
+            "max_abs": 8.899127196260181e-08,
+            "rmse": 1.752682089481209e-08,
+            "max_tolerance_fraction": 8.679617392281468e-05
+          },
+          "cpu": {
+            "values": 960,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          },
+          "naive": {
+            "values": 960,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "attention": {
+          "pytorch": {
+            "values": 320,
+            "max_abs": 4.505463410686694e-08,
+            "rmse": 1.106447320408916e-08,
+            "max_tolerance_fraction": 4.440266341508287e-05
+          },
+          "cpu": {
+            "values": 320,
+            "max_abs": 3.00000000119649e-08,
+            "rmse": 3.7973230584716815e-09,
+            "max_tolerance_fraction": 2.9563104207042837e-05
+          },
+          "naive": {
+            "values": 320,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "projection": {
+          "pytorch": {
+            "values": 320,
+            "max_abs": 7.416732790421765e-09,
+            "rmse": 1.5345813222037504e-09,
+            "max_tolerance_fraction": 7.388685368041293e-06
+          },
+          "cpu": {
+            "values": 320,
+            "max_abs": 2.8000000000874548e-09,
+            "rmse": 6.302706600829365e-10,
+            "max_tolerance_fraction": 2.7982359463984857e-06
+          },
+          "naive": {
+            "values": 320,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "residual2": {
+          "pytorch": {
+            "values": 320,
+            "max_abs": 4.816247560768261e-07,
+            "rmse": 9.057789301934124e-08,
+            "max_tolerance_fraction": 0.00040371209622931794
+          },
+          "cpu": {
+            "values": 320,
+            "max_abs": 5.899999999670058e-08,
+            "rmse": 4.048160423011362e-09,
+            "max_tolerance_fraction": 5.594240844793913e-05
+          },
+          "naive": {
+            "values": 320,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "ln3": {
+          "pytorch": {
+            "values": 320,
+            "max_abs": 7.133044435114755e-07,
+            "rmse": 1.2083611291464782e-07,
+            "max_tolerance_fraction": 0.000564904352736322
+          },
+          "cpu": {
+            "values": 320,
+            "max_abs": 1.1900000007614153e-07,
+            "rmse": 7.6278375902046e-09,
+            "max_tolerance_fraction": 0.00011104431325836977
+          },
+          "naive": {
+            "values": 320,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "fc1": {
+          "pytorch": {
+            "values": 1280,
+            "max_abs": 8.975771331742877e-08,
+            "rmse": 1.7798297241254277e-08,
+            "max_tolerance_fraction": 8.802759600763596e-05
+          },
+          "cpu": {
+            "values": 1280,
+            "max_abs": 5.899999999670058e-08,
+            "rmse": 2.7185608839066962e-09,
+            "max_tolerance_fraction": 5.72797832771562e-05
+          },
+          "naive": {
+            "values": 1280,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "gelu": {
+          "pytorch": {
+            "values": 1280,
+            "max_abs": 6.684552765479079e-08,
+            "rmse": 9.440384833324246e-09,
+            "max_tolerance_fraction": 6.609480043364482e-05
+          },
+          "cpu": {
+            "values": 1280,
+            "max_abs": 2.2299999999364495e-08,
+            "rmse": 1.5233058509479907e-09,
+            "max_tolerance_fraction": 2.2113062001104646e-05
+          },
+          "naive": {
+            "values": 1280,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "fc2": {
+          "pytorch": {
+            "values": 320,
+            "max_abs": 1.1187729645478761e-08,
+            "rmse": 3.163375735660818e-09,
+            "max_tolerance_fraction": 1.1146076355333358e-05
+          },
+          "cpu": {
+            "values": 320,
+            "max_abs": 3.729999999840805e-09,
+            "rmse": 8.472668185771311e-10,
+            "max_tolerance_fraction": 3.7295790593226626e-06
+          },
+          "naive": {
+            "values": 320,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "residual3": {
+          "pytorch": {
+            "values": 320,
+            "max_abs": 4.805682372044373e-07,
+            "rmse": 9.095222643270967e-08,
+            "max_tolerance_fraction": 0.00040327575441362275
+          },
+          "cpu": {
+            "values": 320,
+            "max_abs": 5.999999996841865e-08,
+            "rmse": 4.284012611388754e-09,
+            "max_tolerance_fraction": 5.682847789763624e-05
+          },
+          "naive": {
+            "values": 320,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "diagnostic_final_norm": {
+          "pytorch": {
+            "values": 320,
+            "max_abs": 5.956369628634661e-07,
+            "rmse": 1.1573592749725361e-07,
+            "max_tolerance_fraction": 0.0005638979913927223
+          },
+          "cpu": {
+            "values": 320,
+            "max_abs": 1.1899999996511923e-07,
+            "rmse": 9.445909566169464e-09,
+            "max_tolerance_fraction": 0.0001109087542248778
+          },
+          "naive": {
+            "values": 320,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "diagnostic_tied_projection": {
+          "pytorch": {
+            "values": 10240,
+            "max_abs": 8.990260313979093e-08,
+            "rmse": 1.7235308262283e-08,
+            "max_tolerance_fraction": 8.774446190591264e-05
+          },
+          "cpu": {
+            "values": 10240,
+            "max_abs": 4.400000000459592e-08,
+            "rmse": 3.2324659053393835e-09,
+            "max_tolerance_fraction": 4.325802884201831e-05
+          },
+          "naive": {
+            "values": 10240,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        }
+      }
+    },
+    {
+      "model": "tiny_window8",
+      "tokens": [
+        0
+      ],
+      "repeat_exact": true,
+      "stages": {
+        "embedding": {
+          "pytorch": {
+            "values": 32,
+            "max_abs": 4.72953828878353e-11,
+            "rmse": 2.210210192321499e-11,
+            "max_tolerance_fraction": 4.71062538330196e-08
+          },
+          "cpu": {
+            "values": 32,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          },
+          "naive": {
+            "values": 32,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "ln1": {
+          "pytorch": {
+            "values": 32,
+            "max_abs": 2.4049621583088765e-07,
+            "rmse": 9.001317085598309e-08,
+            "max_tolerance_fraction": 0.00019844209320232513
+          },
+          "cpu": {
+            "values": 32,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          },
+          "naive": {
+            "values": 32,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "conv": {
+          "pytorch": {
+            "values": 32,
+            "max_abs": 1.215167235724124e-07,
+            "rmse": 3.946582369791059e-08,
+            "max_tolerance_fraction": 0.00010940518258274942
+          },
+          "cpu": {
+            "values": 32,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          },
+          "naive": {
+            "values": 32,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "residual1": {
+          "pytorch": {
+            "values": 32,
+            "max_abs": 1.1781005859745619e-07,
+            "rmse": 3.849796040529443e-08,
+            "max_tolerance_fraction": 0.0001057890284233906
+          },
+          "cpu": {
+            "values": 32,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          },
+          "naive": {
+            "values": 32,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "ln2": {
+          "pytorch": {
+            "values": 32,
+            "max_abs": 4.765661620886874e-07,
+            "rmse": 1.4133585703060666e-07,
+            "max_tolerance_fraction": 0.000364837430344092
+          },
+          "cpu": {
+            "values": 32,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          },
+          "naive": {
+            "values": 32,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "qkv": {
+          "pytorch": {
+            "values": 96,
+            "max_abs": 5.214869766567709e-08,
+            "rmse": 1.800985188036104e-08,
+            "max_tolerance_fraction": 5.1818779148484274e-05
+          },
+          "cpu": {
+            "values": 96,
+            "max_abs": 4.399999997684034e-08,
+            "rmse": 1.2933962545958975e-08,
+            "max_tolerance_fraction": 4.294538608109694e-05
+          },
+          "naive": {
+            "values": 96,
+            "max_abs": 4.399999997684034e-08,
+            "rmse": 1.2933962545958975e-08,
+            "max_tolerance_fraction": 4.294538608109694e-05
+          }
+        },
+        "attention": {
+          "pytorch": {
+            "values": 32,
+            "max_abs": 5.214869766567709e-08,
+            "rmse": 2.112269431118208e-08,
+            "max_tolerance_fraction": 5.1818779148484274e-05
+          },
+          "cpu": {
+            "values": 32,
+            "max_abs": 4.399999997684034e-08,
+            "rmse": 1.5436440717930662e-08,
+            "max_tolerance_fraction": 4.294538608109694e-05
+          },
+          "naive": {
+            "values": 32,
+            "max_abs": 4.399999997684034e-08,
+            "rmse": 1.5436440717930662e-08,
+            "max_tolerance_fraction": 4.294538608109694e-05
+          }
+        },
+        "projection": {
+          "pytorch": {
+            "values": 32,
+            "max_abs": 4.6602225307890155e-09,
+            "rmse": 2.528058410476064e-09,
+            "max_tolerance_fraction": 4.655152531853538e-06
+          },
+          "cpu": {
+            "values": 32,
+            "max_abs": 9.300000002737674e-09,
+            "rmse": 2.6726799641730697e-09,
+            "max_tolerance_fraction": 9.28528526242699e-06
+          },
+          "naive": {
+            "values": 32,
+            "max_abs": 9.300000002737674e-09,
+            "rmse": 2.6726799641730697e-09,
+            "max_tolerance_fraction": 9.28528526242699e-06
+          }
+        },
+        "residual2": {
+          "pytorch": {
+            "values": 32,
+            "max_abs": 1.219259644358317e-07,
+            "rmse": 3.9845595639628716e-08,
+            "max_tolerance_fraction": 0.00010926560974326863
+          },
+          "cpu": {
+            "values": 32,
+            "max_abs": 2.9999999984209325e-08,
+            "rmse": 5.940438218491187e-09,
+            "max_tolerance_fraction": 2.8937014171781574e-05
+          },
+          "naive": {
+            "values": 32,
+            "max_abs": 2.9999999984209325e-08,
+            "rmse": 5.940438218491187e-09,
+            "max_tolerance_fraction": 2.8937014171781574e-05
+          }
+        },
+        "ln3": {
+          "pytorch": {
+            "values": 32,
+            "max_abs": 2.403295897845936e-07,
+            "rmse": 1.07371356367486e-07,
+            "max_tolerance_fraction": 0.00020851569572199883
+          },
+          "cpu": {
+            "values": 32,
+            "max_abs": 5.900000010772288e-08,
+            "rmse": 1.3260561841051268e-08,
+            "max_tolerance_fraction": 5.550487528428018e-05
+          },
+          "naive": {
+            "values": 32,
+            "max_abs": 5.900000010772288e-08,
+            "rmse": 1.3260561841051268e-08,
+            "max_tolerance_fraction": 5.550487528428018e-05
+          }
+        },
+        "fc1": {
+          "pytorch": {
+            "values": 128,
+            "max_abs": 4.511980819521533e-08,
+            "rmse": 1.6053365674210544e-08,
+            "max_tolerance_fraction": 4.459046408154897e-05
+          },
+          "cpu": {
+            "values": 128,
+            "max_abs": 5.899999999670058e-08,
+            "rmse": 1.2355099003436822e-08,
+            "max_tolerance_fraction": 5.7744950969623484e-05
+          },
+          "naive": {
+            "values": 128,
+            "max_abs": 5.899999999670058e-08,
+            "rmse": 1.2355099003436822e-08,
+            "max_tolerance_fraction": 5.7744950969623484e-05
+          }
+        },
+        "gelu": {
+          "pytorch": {
+            "values": 128,
+            "max_abs": 3.724847641439766e-08,
+            "rmse": 8.361709777412186e-09,
+            "max_tolerance_fraction": 3.700805298329723e-05
+          },
+          "cpu": {
+            "values": 128,
+            "max_abs": 2.3000000001771603e-08,
+            "rmse": 6.056039628484831e-09,
+            "max_tolerance_fraction": 2.274252476279599e-05
+          },
+          "naive": {
+            "values": 128,
+            "max_abs": 2.3000000001771603e-08,
+            "rmse": 6.056039628484831e-09,
+            "max_tolerance_fraction": 2.274252476279599e-05
+          }
+        },
+        "fc2": {
+          "pytorch": {
+            "values": 32,
+            "max_abs": 5.591813201713536e-09,
+            "rmse": 2.872396285245366e-09,
+            "max_tolerance_fraction": 5.588800848690566e-06
+          },
+          "cpu": {
+            "values": 32,
+            "max_abs": 7.499999999521778e-09,
+            "rmse": 2.6759437358093135e-09,
+            "max_tolerance_fraction": 7.48734939337896e-06
+          },
+          "naive": {
+            "values": 32,
+            "max_abs": 7.499999999521778e-09,
+            "rmse": 2.6759437358093135e-09,
+            "max_tolerance_fraction": 7.48734939337896e-06
+          }
+        },
+        "residual3": {
+          "pytorch": {
+            "values": 32,
+            "max_abs": 1.2337463384248792e-07,
+            "rmse": 4.07008683076736e-08,
+            "max_tolerance_fraction": 0.00011120757274630083
+          },
+          "cpu": {
+            "values": 32,
+            "max_abs": 5.999999996841865e-08,
+            "rmse": 1.2325925922778794e-08,
+            "max_tolerance_fraction": 5.775541660026152e-05
+          },
+          "naive": {
+            "values": 32,
+            "max_abs": 5.999999996841865e-08,
+            "rmse": 1.2325925922778794e-08,
+            "max_tolerance_fraction": 5.775541660026152e-05
+          }
+        },
+        "diagnostic_final_norm": {
+          "pytorch": {
+            "values": 32,
+            "max_abs": 2.4329895031982574e-07,
+            "rmse": 8.95950639158634e-08,
+            "max_tolerance_fraction": 0.000203936128867308
+          },
+          "cpu": {
+            "values": 32,
+            "max_abs": 2.400000003177638e-07,
+            "rmse": 9.150119711288364e-08,
+            "max_tolerance_fraction": 0.00019429722940171167
+          },
+          "naive": {
+            "values": 32,
+            "max_abs": 2.400000003177638e-07,
+            "rmse": 9.150119711288364e-08,
+            "max_tolerance_fraction": 0.00019429722940171167
+          }
+        },
+        "diagnostic_tied_projection": {
+          "pytorch": {
+            "values": 1024,
+            "max_abs": 5.982470702159404e-08,
+            "rmse": 1.4827593340548016e-08,
+            "max_tolerance_fraction": 5.846723334326659e-05
+          },
+          "cpu": {
+            "values": 1024,
+            "max_abs": 1.490000000048397e-07,
+            "rmse": 1.803147266950365e-08,
+            "max_tolerance_fraction": 0.00014439314052400702
+          },
+          "naive": {
+            "values": 1024,
+            "max_abs": 1.490000000048397e-07,
+            "rmse": 1.803147266950365e-08,
+            "max_tolerance_fraction": 0.00014439314052400702
+          }
+        }
+      }
+    },
+    {
+      "model": "tiny_window8",
+      "tokens": [
+        3,
+        1023,
+        5,
+        8,
+        11,
+        2,
+        9,
+        4,
+        6,
+        10
+      ],
+      "repeat_exact": true,
+      "stages": {
+        "embedding": {
+          "pytorch": {
+            "values": 320,
+            "max_abs": 4.998283384405333e-11,
+            "rmse": 2.3244927614208093e-11,
+            "max_tolerance_fraction": 4.9877500920331894e-08
+          },
+          "cpu": {
+            "values": 320,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          },
+          "naive": {
+            "values": 320,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "ln1": {
+          "pytorch": {
+            "values": 320,
+            "max_abs": 7.192266844313622e-07,
+            "rmse": 9.43286422974871e-08,
+            "max_tolerance_fraction": 0.0005733581442013555
+          },
+          "cpu": {
+            "values": 320,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          },
+          "naive": {
+            "values": 320,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "conv": {
+          "pytorch": {
+            "values": 320,
+            "max_abs": 4.7346069331766216e-07,
+            "rmse": 9.0403275572614e-08,
+            "max_tolerance_fraction": 0.0004034713737890356
+          },
+          "cpu": {
+            "values": 320,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          },
+          "naive": {
+            "values": 320,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "residual1": {
+          "pytorch": {
+            "values": 320,
+            "max_abs": 4.727398681403372e-07,
+            "rmse": 8.967830307126843e-08,
+            "max_tolerance_fraction": 0.00040362410788836984
+          },
+          "cpu": {
+            "values": 320,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          },
+          "naive": {
+            "values": 320,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "ln2": {
+          "pytorch": {
+            "values": 320,
+            "max_abs": 5.956060791234563e-07,
+            "rmse": 1.0821607791589673e-07,
+            "max_tolerance_fraction": 0.000564467993606092
+          },
+          "cpu": {
+            "values": 320,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          },
+          "naive": {
+            "values": 320,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "qkv": {
+          "pytorch": {
+            "values": 960,
+            "max_abs": 8.899127196260181e-08,
+            "rmse": 1.752682089481209e-08,
+            "max_tolerance_fraction": 8.679617392281468e-05
+          },
+          "cpu": {
+            "values": 960,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          },
+          "naive": {
+            "values": 960,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "attention": {
+          "pytorch": {
+            "values": 320,
+            "max_abs": 4.505463410686694e-08,
+            "rmse": 1.1128092835250095e-08,
+            "max_tolerance_fraction": 4.440266341508287e-05
+          },
+          "cpu": {
+            "values": 320,
+            "max_abs": 3.00000000119649e-08,
+            "rmse": 3.7160808182308987e-09,
+            "max_tolerance_fraction": 2.9563104207042837e-05
+          },
+          "naive": {
+            "values": 320,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "projection": {
+          "pytorch": {
+            "values": 320,
+            "max_abs": 7.416732790421765e-09,
+            "rmse": 1.5278621350095662e-09,
+            "max_tolerance_fraction": 7.388685368041293e-06
+          },
+          "cpu": {
+            "values": 320,
+            "max_abs": 2.8000000000874548e-09,
+            "rmse": 5.866166540598157e-10,
+            "max_tolerance_fraction": 2.7982359463984857e-06
+          },
+          "naive": {
+            "values": 320,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "residual2": {
+          "pytorch": {
+            "values": 320,
+            "max_abs": 4.816247560768261e-07,
+            "rmse": 9.00089214663313e-08,
+            "max_tolerance_fraction": 0.0004031467723415299
+          },
+          "cpu": {
+            "values": 320,
+            "max_abs": 5.899999999670058e-08,
+            "rmse": 3.7051062732161576e-09,
+            "max_tolerance_fraction": 5.594240844793913e-05
+          },
+          "naive": {
+            "values": 320,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "ln3": {
+          "pytorch": {
+            "values": 320,
+            "max_abs": 7.133044435114755e-07,
+            "rmse": 1.2589891800755194e-07,
+            "max_tolerance_fraction": 0.0005642573669710453
+          },
+          "cpu": {
+            "values": 320,
+            "max_abs": 1.1900000007614153e-07,
+            "rmse": 6.872899683084725e-09,
+            "max_tolerance_fraction": 0.00011104431325836977
+          },
+          "naive": {
+            "values": 320,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "fc1": {
+          "pytorch": {
+            "values": 1280,
+            "max_abs": 8.913056182002776e-08,
+            "rmse": 1.823262038419951e-08,
+            "max_tolerance_fraction": 8.779897422774729e-05
+          },
+          "cpu": {
+            "values": 1280,
+            "max_abs": 5.899999999670058e-08,
+            "rmse": 2.4306737424869313e-09,
+            "max_tolerance_fraction": 5.72797832771562e-05
+          },
+          "naive": {
+            "values": 1280,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "gelu": {
+          "pytorch": {
+            "values": 1280,
+            "max_abs": 5.996180724165967e-08,
+            "rmse": 9.7066810969793e-09,
+            "max_tolerance_fraction": 5.868462986272112e-05
+          },
+          "cpu": {
+            "values": 1280,
+            "max_abs": 2.2299999999364495e-08,
+            "rmse": 1.3746858493738212e-09,
+            "max_tolerance_fraction": 2.2113062001104646e-05
+          },
+          "naive": {
+            "values": 1280,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "fc2": {
+          "pytorch": {
+            "values": 320,
+            "max_abs": 1.8661115264162476e-08,
+            "rmse": 3.3772077493582963e-09,
+            "max_tolerance_fraction": 1.8591617411229248e-05
+          },
+          "cpu": {
+            "values": 320,
+            "max_abs": 3.729999999840805e-09,
+            "rmse": 7.499939224386116e-10,
+            "max_tolerance_fraction": 3.7295790593226626e-06
+          },
+          "naive": {
+            "values": 320,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "residual3": {
+          "pytorch": {
+            "values": 320,
+            "max_abs": 4.805682372044373e-07,
+            "rmse": 9.000974818931887e-08,
+            "max_tolerance_fraction": 0.00039115397174037137
+          },
+          "cpu": {
+            "values": 320,
+            "max_abs": 5.999999996841865e-08,
+            "rmse": 3.910900031553281e-09,
+            "max_tolerance_fraction": 5.682847789763624e-05
+          },
+          "naive": {
+            "values": 320,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "diagnostic_final_norm": {
+          "pytorch": {
+            "values": 320,
+            "max_abs": 4.808996583172132e-07,
+            "rmse": 1.1575269808803558e-07,
+            "max_tolerance_fraction": 0.00045130560418675384
+          },
+          "cpu": {
+            "values": 320,
+            "max_abs": 1.1899999996511923e-07,
+            "rmse": 9.282012175436045e-09,
+            "max_tolerance_fraction": 0.0001109087542248778
+          },
+          "naive": {
+            "values": 320,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        },
+        "diagnostic_tied_projection": {
+          "pytorch": {
+            "values": 10240,
+            "max_abs": 8.990260313979093e-08,
+            "rmse": 1.7273102768911642e-08,
+            "max_tolerance_fraction": 8.774446190591264e-05
+          },
+          "cpu": {
+            "values": 10240,
+            "max_abs": 4.400000000459592e-08,
+            "rmse": 3.114990619800722e-09,
+            "max_tolerance_fraction": 4.325802884201831e-05
+          },
+          "naive": {
+            "values": 10240,
+            "max_abs": 0.0,
+            "rmse": 0.0,
+            "max_tolerance_fraction": 0.0
+          }
+        }
+      }
+    }
+  ],
+  "weight_roundtrip_verified_models": 3,
+  "invalid_cli_rejected": 5,
+  "stages_verified": 96,
+  "values_verified": 100928,
+  "max_abs_pytorch": 6.195737304537374e-06,
+  "max_abs_cpu": 5.2500000000677005e-06,
+  "max_abs_naive": 6.670000001207654e-06
+}
