@@ -1,0 +1,103 @@
+{
+  "decode": {
+    "copies_by_cupti_kind": {
+      "1": {
+        "bytes": 128,
+        "calls": 32,
+        "duration_ns": 11840
+      },
+      "2": {
+        "bytes": 131072,
+        "calls": 32,
+        "duration_ns": 42815
+      }
+    },
+    "free_calls": 2048,
+    "gpu_kernel_copy_union_ns": 92524153,
+    "kernel_calls": 3168,
+    "kernel_sum_ns": 92469498,
+    "malloc_calls": 2048,
+    "runtime_api": {
+      "cuKernelGetName": {
+        "calls": 3168,
+        "duration_ns": 353949
+      },
+      "cudaDeviceSynchronize_v3020": {
+        "calls": 288,
+        "duration_ns": 5462658
+      },
+      "cudaFree_v3020": {
+        "calls": 2048,
+        "duration_ns": 84763060
+      },
+      "cudaLaunchKernel_v7000": {
+        "calls": 3168,
+        "duration_ns": 14601262
+      },
+      "cudaMalloc_v3020": {
+        "calls": 2048,
+        "duration_ns": 4274669
+      },
+      "cudaMemcpy_v3020": {
+        "calls": 64,
+        "duration_ns": 671058
+      }
+    },
+    "sync_calls": 288,
+    "uncovered_ns": 20890965,
+    "wall_ns": 113415118
+  },
+  "prefill": {
+    "copies_by_cupti_kind": {
+      "1": {
+        "bytes": 256,
+        "calls": 1,
+        "duration_ns": 384
+      },
+      "2": {
+        "bytes": 4096,
+        "calls": 1,
+        "duration_ns": 1312
+      },
+      "8": {
+        "bytes": 1024,
+        "calls": 1,
+        "duration_ns": 1216
+      }
+    },
+    "free_calls": 65,
+    "gpu_kernel_copy_union_ns": 12884398,
+    "kernel_calls": 105,
+    "kernel_sum_ns": 12881486,
+    "malloc_calls": 65,
+    "runtime_api": {
+      "cuKernelGetName": {
+        "calls": 105,
+        "duration_ns": 11923
+      },
+      "cudaDeviceSynchronize_v3020": {
+        "calls": 9,
+        "duration_ns": 379811
+      },
+      "cudaFree_v3020": {
+        "calls": 65,
+        "duration_ns": 12416890
+      },
+      "cudaLaunchKernel_v7000": {
+        "calls": 105,
+        "duration_ns": 540340
+      },
+      "cudaMalloc_v3020": {
+        "calls": 65,
+        "duration_ns": 157374
+      },
+      "cudaMemcpy_v3020": {
+        "calls": 3,
+        "duration_ns": 45024
+      }
+    },
+    "sync_calls": 9,
+    "uncovered_ns": 789020,
+    "wall_ns": 13673418
+  }
+}
