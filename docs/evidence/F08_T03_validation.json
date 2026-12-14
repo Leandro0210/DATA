@@ -1,0 +1,2848 @@
+{
+  "schema_version": 1,
+  "task": "F08-T03",
+  "manifest_sha256": "c3df16d949484d756cd27f8ee981c2c5beb43bf3f9569dab646ef2f320ecca13",
+  "bundle_members_sha256": {
+    "CMakeLists.txt": "a59a1931346e347d322f344be8db9eb5e963a9b76df8b44b59746242bf8029d6",
+    "artifacts/inference/f03_base_v1/manifest.json": "e7af3cc25785640c53cd1ba6eae8467d1ffb293cdb1d4b3df75bdcadf5a53164",
+    "artifacts/inference/f03_base_v1/tiny_random/config.json": "6a86dd23481f040335ac87048b6c662813c220b10d518fc807c951c8bebba996",
+    "artifacts/inference/f03_base_v1/tiny_random/incremental_reference.json": "bd5b236654415c80a3d53af2d6f54ab7585f041433cdc00216e52c77143027c0",
+    "artifacts/inference/f03_base_v1/tiny_random/reference.json": "0865e4282affb2ebdc5e566952da785f76a33830eadb5364dc18ec98752a5f30",
+    "artifacts/inference/f03_base_v1/tiny_random/weights.bin": "5956f4daa6134435cb09ec264b45774dcaaa8f6fe008f5bdc6e5cbd518698e02",
+    "artifacts/inference/f03_base_v1/tiny_window8/incremental_reference.json": "4833d632bb4bac73dc80a19874c29abadc39eefc8b0ce3a3f048073d72d4fafc",
+    "artifacts/inference/f03_base_v1/tiny_window8/reference.json": "5b994491d7e7640510a5bb7e51aedaa6410c458b02f09ace7378c6898a5e444a",
+    "artifacts/inference/f03_base_v1/tiny_window8/weights.bin": "24c49143628272645f366bc77fdb444c89050d51af5ea1a600946a23f97cc61a",
+    "artifacts/inference/f03_base_v1/trained/config.json": "66cb18552cd20ce92f5184b8f95ca9f4fb4944f1d63257a3fc1617d139e97f14",
+    "artifacts/inference/f03_base_v1/trained/generation.json": "340699c90625b5efd3a3806f78ee83aef81eee820504795cd7bee4ae066372aa",
+    "artifacts/inference/f03_base_v1/trained/incremental_reference.json": "844b916760b8634766c41696f92c2dbda4360710866299079be5251c8d27551b",
+    "artifacts/inference/f03_base_v1/trained/reference.json": "5cd9a940ecbea1c1f6d8bab8c7707b35cdf913e48a76b5393f39605b61333ecc",
+    "artifacts/inference/f03_base_v1/trained/weights.bin": "01bf50b1e6af6ef517625fe23d6f5b98406fa9db920557b16b8f3d4984b40b3a",
+    "configs/football_cleaning.json": "fd6bf8bb3b3642c340787ffb08293be0ebb425bbb8bae26360c9dea51c0d8048",
+    "configs/football_cleaning_reviewed.json": "4508c3687886a6ce4d6f1aa52958a275f0f334169fd2777479b28c517aba0c06",
+    "configs/football_sources.json": "910b89472d67863774ba064b7667b00ecb19fbcbcd858e1d8430cd67ba2b6f33",
+    "configs/inference_scaling.json": "f09e59aa450619ce2c9cc21149b10841cf00201c6c232ae88cda98336d070d00",
+    "configs/training_base.json": "4f5a8632cb2ee76f27b5c37bfed445ce7b086eacab8b23e9506bda0f4c2c8197",
+    "docs/evidence/F03_T03_validation.json": "72c41a732fe45cd193a9af4edfd0f7136b98a2bbb6ab0afba433196ae74ee5ea",
+    "docs/evidence/F05_T03_validation.json": "57ea7e5e2d2c40bfe658341d282377de11cbd483ead785594eb625c6d237ca15",
+    "docs/evidence/F06_T01_validation.json": "6b0dfc9f107ef7299c4ed3ca11f34ac9fa2b24690fd2828f161976a2ec51dbc5",
+    "docs/evidence/F06_T02_validation.json": "7e465e9d69a3caff02f1f7548e81b8b873cb4c0c339d7ddfbf8656c37e1d2a4e",
+    "docs/evidence/F06_T03_validation.json": "ef25bcc787eae77e7cc5d0ee663a8a2a3bb4913b6383d05ab31c4b6056e4049a",
+    "docs/evidence/F06_T04_validation.json": "a227d740ab28aa27b83d5c8895cf47743f00db37b1ec060553fece9b099e2f72",
+    "docs/evidence/F07_T01_validation.json": "e7fd0b6c184aa789726b754e057241ff6558671289781b5140d7e02157794813",
+    "docs/evidence/F07_T02_validation.json": "17239f9624d53da411314261065ac27d78c44cdcee45966ec7046b37355e2762",
+    "docs/evidence/F07_T03_validation.json": "bd5349318203ee07f2ed5e8089db92a68e88b1c1094669f2f72f7d55b79ec426",
+    "docs/evidence/F07_T04_validation.json": "c8337fcb199cfbf45db47fc17df6ae06aef7733a4420151d4093048e43d9236a",
+    "docs/evidence/F08_T01_sampling_linux.json": "620c93b7b7538a8b17ae43a3c79448278686466897b8dec9fe91d67abe309295",
+    "docs/evidence/F08_T01_validation.json": "e8065516760a7d8a2e5d4b14286c0c7012c59698c97490bf4bd53651f94692b5",
+    "docs/evidence/F08_T02_validation.json": "998359a9dca5c52aa0b8cec4fd372a39055d2fe5055915ac2771bad44e2f5627",
+    "include/data/bpe.hpp": "dfd0ab0721e363910903a1af50234e539929fb74c52989d1197d2b4f954c5d29",
+    "include/data/bpe_cuda.hpp": "cb0ac2252e5404d11d6a469a40ca226ab9ce3e1735fa8238c1d930913c5550e1",
+    "include/data/bpe_cuda_opt.hpp": "810ff2913e1cafb856110b3d5302a82b8a031d174026f2a633344bfb45fb04a8",
+    "include/data/bpe_mt.hpp": "cc4614378fe8cdda267047704096752e90e46976e472f58f6b1585e27526e8eb",
+    "include/data/config.hpp": "4e57472fec3eb650787844594b4551b5475a45b8b26e5f24e147b101094b8667",
+    "include/data/cpu_cache.hpp": "9970a51ea43187d0c39dd1659e9dbc590843ab5d3d72c38a3662e598df4a8e31",
+    "include/data/cpu_ops.hpp": "0b49d67aafee5f393d976ed49071caf9c7893108e7af17094adc270d549d15d2",
+    "include/data/cpu_ops_mt.hpp": "cfbc8e390e6d69e85a987e9ff8bddf8d8ae985b8e2c597f871fa9f7c0d861ea7",
+    "include/data/cpu_transformer.hpp": "896edccac5bf6422ad4e2803de798256656f4ab8e0ea7a319b472e268f9470c8",
+    "include/data/cpu_transformer_mt.hpp": "9205eb1068779d3f094ba15894d74e4c3317cff0473ba4ad07b508c6ba6f3bb6",
+    "include/data/cuda_attention.hpp": "7a301718dfd82613f2afdcc04add69c8b1e537b5aeb5babaa063d40bcfd4d45c",
+    "include/data/cuda_linear_opt.hpp": "bbcb2f7bd7df4cf402843f12b6fd2cea175b39a9a2ebfd2eb95c5c4d11b39e01",
+    "include/data/cuda_norm_attention_opt.hpp": "d267f24bc717e4a987d6fcc2eabec9278ef29b9f24b5c65e479f816d5deb9b83",
+    "include/data/cuda_ops.hpp": "2ba8acdbb2948349fd27f5aecddaee6ce3a72e3c7d5820a9fadd24b245a031fd",
+    "include/data/cuda_transformer.hpp": "426574dd0057cdb391190bf15422074621350916be2fe560766bc7ab6a86f718",
+    "include/data/cuda_transformer_opt.hpp": "c8618b3554231ff1eaf399932e2eb2fb0d221b2dc23f021614872068fa121134",
+    "include/data/generation.hpp": "6435b215c76e6ebaef0592a845738fbcfe8fbc61308fd77d085292a3310a7de1",
+    "include/data/sampling.hpp": "66cc198960317700a17d42bcf1f67c53de2d15e88f6d7eddc7308df428f8ecba",
+    "include/data/thread_pool.hpp": "e6217c78bf181fd1ebb013db134d4d60b362c9da75b12e337be9f3808df7e4d2",
+    "include/data/weights.hpp": "1e43540031c849d90281374791b20eee82afe142f24ee2d0924cfee4d0eb139c",
+    "models/bpe/cpu_seq/merges.tsv": "06fa2360b041dc44f703f641be76f52a8866b2dee01d29236e1ae97d08c04c10",
+    "reference/upstream/ec2/common/cuda_compat.h": "1d5fa1dafacbbd1eddb42ff6e3b4f7c707ddd50268d909b6f9990a122b92cad8",
+    "reference/upstream/final_project/reference/README.md": "2c2600d7bd58f0f7d96efc87f41b57358f304929bd0238f7b7343660808a23e8",
+    "reference/upstream/final_project/reference/bench_torch.py": "407320710419c003df7534466b02a2d98a7c4396355342a8550d7a9bc3ac48de",
+    "reference/upstream/final_project/reference/export.py": "b14055aaf2159b81ce2265f0c043a1683b27946ddbc56f7317a615db9a01d6eb",
+    "reference/upstream/final_project/reference/model.py": "f54dc8e6a7dee0f6c4409b9dd6998a37922042d6d2c65b1d09dbba3f2d4c8f97",
+    "reference/upstream/final_project/reference/train.py": "4f200e7323e8e35fcc2915d7e9773e7a360628bea6a4dbbf6ca87a08e8897451",
+    "reference/upstream/final_project/server_example/tiny_server.cpp": "c84220151fea10529acbdfea56ca210c2aa78682ac218f159b7753368cb9f53a",
+    "reference/upstream_manifest.json": "a92ded9bb342efcf21cc1515b80e5b21fe2ba9abc8683474644a66d469635c47",
+    "scripts/acquire_football.py": "87d23b97b066b503db2b37c08995b4f6f563bdcbc19e9c3bf69b128c5c71498c",
+    "scripts/audit_cuda_opt_profile.py": "95b04ddc4c0d0c348dc1798f293761aba9f9d79d2acd1248dddc07d51aecdb00",
+    "scripts/benchmark_bpe_cpu.py": "6e72cedde531e7c615b328d4b3545d16707a8f28ffbb46aa48ac011a9cad4390",
+    "scripts/benchmark_bpe_cuda.py": "072869c426ae9583755fd94d4c55fb0b8485b23dd91ed649c7fbd2c51e0ed2fd",
+    "scripts/benchmark_bpe_cuda_opt.py": "db5bc92c806280e478017071d9205abdd25b76dfde8e3d3d29e2d591f3ebac05",
+    "scripts/benchmark_cpu_inference.py": "aa22683872f9decb70f8f894f04d56a056bb2ff34cf8eaa74ecde096901f44f5",
+    "scripts/benchmark_cuda_inference.py": "d73720c814a84da4f36efaa72291e8b37b47292377c569de999312516ced2bd9",
+    "scripts/benchmark_cuda_linear.py": "a957cf08dc9a344419424010bcdb70e1d778d1994afb5c7e22b8a9e933362053",
+    "scripts/benchmark_cuda_norm_attention.py": "ec0d5029266430519bf788eb59c9422fdf0740f6fbda3e939e4df9833394feb5",
+    "scripts/benchmark_cuda_opt_inference.py": "9b5e38a3b9ce6400e9fba9f3e67423a92328fd3722f4e5b550fb0149da944357",
+    "scripts/benchmark_football_cleaning.py": "7795f8125b6df6e48560f9291c294b60f6978ed2a17b8f83b5ff90c7aed1dee7",
+    "scripts/benchmark_kv_cache.py": "e664d2d593295aa5b146f491343685cbae6a1df4cb530cc1740e29a06c75f669",
+    "scripts/check_cpu_forward_full.py": "81df73c164fadd77947cfa00005138bd049019228bdda21df9d3060bffe77ac5",
+    "scripts/check_f03_t03_logits.py": "cb4063ac69c0b007491bc0ff64c4b8adb15e4bfa2cb8016fba55b68fdadd3ab8",
+    "scripts/clean_football.py": "662fb4438b971b3d46ddcd6cfdf4b88b2ee60b25155848cffa18f266dac0a481",
+    "scripts/environment.py": "39aaad76230d683dd3b902152ef6854edfe5e075c9d9cb20b34276a039cc847b",
+    "scripts/export_bpe_dataset.py": "ef6ebd71a4fa6e7be59deeb1ffde99b1022355206d33aa0313f69887aeccb725",
+    "scripts/export_inference.py": "c8d00fce13bd39cd2f5bfd7414c7249d57aafba765f8549e078c5a432354d2d3",
+    "scripts/generate_cpu_ops_reference.py": "9c6a58fc000972152d927a7e1e004316bfb95a66b271aa084f816f5dc7d06672",
+    "scripts/generate_text.py": "8d318c7d94face846738e6b3cd75bbc5d69e3b626d9ab9b910e7508e34fb183f",
+    "scripts/import_references.py": "52479dd38fb5591f3304b6cdb9b3b9f51055a0c44327844ad3d627d1a77941d2",
+    "scripts/package_bpe_colab.py": "5253604642eed561a06538e87a6c591034d1bb5bd62fc640b137d9693d3f4378",
+    "scripts/package_bpe_opt_colab.py": "7d88203472e451a7f997cd7f84811568a76e53bf7da07177491132fd9d5611a7",
+    "scripts/package_cuda_attention_colab.py": "0bce426f165158e9551e2642363f434d1591401aa42dcc12ad352f2bc85d11f7",
+    "scripts/package_cuda_benchmark_colab.py": "12ac60429b44b7fcb83ae6ef656c9e5014d18f34835cfe91f5dc8b4274b003b5",
+    "scripts/package_cuda_linear_colab.py": "846a30249343d5acc86242bc6ec2e8042d7cf720e1e89d87033ce33b77368e39",
+    "scripts/package_cuda_norm_attention_colab.py": "b0841b669794d494e5fe46f107d4f49b8471ea1079a46362f76d10c61e41827d",
+    "scripts/package_cuda_ops_colab.py": "7eb4ffe928a7a9b73d6e838e171e465cbd9f8f416b7f1d9ef7c78ce9b6c6a198",
+    "scripts/package_cuda_opt_benchmark_colab.py": "d30a21d13bc35b26cf172c6a0f1b92286468182ce76b1317bd6a79d26192848e",
+    "scripts/package_cuda_transformer_colab.py": "11300d50cb79a252350eda2523e988663b19f197b7e55db5cb29b2b9d195284c",
+    "scripts/package_cuda_transformer_opt_colab.py": "d98abd20747fd4e541c42e096671e90f84089de5ff9f91a226b1f72994c69c4c",
+    "scripts/package_generation_colab.py": "75a50aa6ae0caf9bc2c1a0534b8c501ec4b3dc7e4a5d80eb11560cd4c978f77c",
+    "scripts/package_inference_colab.py": "bc28c2e011fba7ed5a04c4a737d35f8e13d6ea97dda0ba5e764276c6918b46cb",
+    "scripts/package_kv_cache_colab.py": "cc8b795eca7c06d22b57729cbfc06565230425db59ad5087d7db2e50d9a8ad98",
+    "scripts/package_training_colab.py": "ed479b891fc6dfab0b4e55540882e980c4d8e3bbc22195e0abca7a70cfad25b1",
+    "scripts/package_training_full_colab.py": "b871aa32460b45e18442f97ca996af6364b5b92cc8e2738ede97b7d89cc75b77",
+    "scripts/run_cuda_attention_colab.py": "42503e37e80641010fd9ff2256bd9281ea6e3ba3d388c60ffdbacb3602f7b1d1",
+    "scripts/run_cuda_benchmark_colab.py": "c9a66aba9321ae03b9b1aece0b27edaa2e87563ba727aa66c3873652deac839f",
+    "scripts/run_cuda_linear_colab.py": "2cb2b003be8d0934ac0d090659af46709c7c2f74aef118d8d47e587a752dcfe9",
+    "scripts/run_cuda_norm_attention_colab.py": "6043843197d74fddad646026dab190673a5796b2c10f2d318ec1c7aaa0069ff0",
+    "scripts/run_cuda_ops_colab.py": "9895438fbd3e69c0927b0bcf956960694e2d8790a5bd70bbcfafa18b75763c70",
+    "scripts/run_cuda_opt_benchmark_colab.py": "c681142b2436e0539147d9c70a8ae88d4eac2b819e79161ee18c3e112f276336",
+    "scripts/run_cuda_transformer_colab.py": "271f090e9ff27d8d20e3c27bc08646a3be5b8b84ff6c6b443fca8122b4c8faad",
+    "scripts/run_cuda_transformer_opt_colab.py": "3d4ea9be129eab22edd5dda21bda7177044679add532221639c33730986ac2cb",
+    "scripts/run_generation_colab.py": "1be01a6eac1c72ee53db585808c1a2268f2bac363bfda5529e90a2b09e7e3ddd",
+    "scripts/run_kv_cache_colab.py": "e89232c45505304755772950aef5595d1a8087d19e0eb0617754c564270ead9a",
+    "scripts/split_football.py": "44699d393f2db51f78db1941d3d08cab450258c6e79d8bee3cbe3673c4c0685a",
+    "scripts/train_bpe_cpu.py": "7d83707652712bcf90cd292e16f02288c2cfea0d66a85b44c7ef88ade247c27a",
+    "scripts/train_full_gpu.py": "e053fbba9bbceb5c458ec7ba2894ee1cd9681ca6d7a1a3f9c4bf38d84744dfd3",
+    "scripts/train_transformer.py": "03c4c727627265dbd8a97494f33a1952368af7f088785b30662a53f3bb41ef0a",
+    "scripts/training_data.py": "fd774722a2bfe6eae82259f3557b8bc3b859d2155b5dfc61a3ad47c6724d9f3d",
+    "scripts/use_mingw.sh": "0d82c2988e0d5d1b0f49a99e8d3d7fa0511bd3df727658b46eb88871727e5152",
+    "scripts/verify_cpu_cache.py": "cdb3274f04065d25a6bc3ff4bbb85cca043e4bd0d2f8c6060f4148b20513bad1",
+    "scripts/verify_cpu_ops.py": "a5d1fdd785bb1cb89a67a552992ccf89329da5992da032394b363cd03b442a62",
+    "scripts/verify_cpu_ops_mt.py": "7e0189775af46e6a849b6942b7a65f28b0ae0c2b3231d1a2bd52532425497d5d",
+    "scripts/verify_cpu_transformer.py": "2d0babdd1a4f199cf9b4cb34050159fcd7654c9fd62da3aa6971fa6515daf0c2",
+    "scripts/verify_cpu_transformer_mt.py": "5abc945531db0f68b268bbac952f0b5dfe1dcdf5dae6363510ca7fd43e99aa17",
+    "scripts/verify_cuda_attention.py": "20c8e18ae0f459acf95fd87a642942388daa3ff851f7b478dfc0ef6cba104508",
+    "scripts/verify_cuda_linear_opt.py": "00965d43eca611d5a9536eb0d23005135f589c1d7086f64acebdea0ab952d555",
+    "scripts/verify_cuda_norm_attention_opt.py": "2532e57b2bebbbaf4dee6c4b8719fd9f5f34e41d1d520e65fefcd77b2091f59e",
+    "scripts/verify_cuda_ops.py": "60bea869f8bb7ee6ac25768eabf0902261bb6d9910cdaa82848df132730b1794",
+    "scripts/verify_cuda_transformer.py": "168970d4f0c3c7dac84e38e6ac14a532cf990a0c017e7b700f841be6dc712d76",
+    "scripts/verify_cuda_transformer_opt.py": "3085a08362e0aa984f1fc414afb70ca17e54b7eaf8d28e7d7699811ec767c055",
+    "scripts/verify_f02_t03_evidence.py": "1e9d7fa2a5257b2aba090ea2e0a4110644688517af07365b1bf9fbb2e245c695",
+    "scripts/verify_f02_t04_evidence.py": "7cfe8adf6ab0ca391afcbeaf996eaebc31e1f2148019bd8bfc63e5eff6e92004",
+    "scripts/verify_f02_t05_evidence.py": "8021e0b4e16fdb0fd83bb633ff28aba83bc0edd8e7b9ac69a98304b7e7cf9569",
+    "scripts/verify_f03_t01_evidence.py": "7633e9d7bc00fc04bd0f195f588bcecf381048b08e1622d4a7b4a67ed34b68f7",
+    "scripts/verify_f03_t02_evidence.py": "b87c54cf3acfc3e39c3388c73f0cec3c99ddefedc4daa3b7b9abb8227c46485c",
+    "scripts/verify_f03_t03_evidence.py": "e6bbb94b12b289fa911045ed685b1a9b8610f609e6564fd02b8af24887301d1c",
+    "scripts/verify_f04_t01_evidence.py": "2b0f65bd818fe147ec101f01b69548cbce2d8b38e0c4c309178dab2601f8b8c9",
+    "scripts/verify_f04_t02_evidence.py": "b0d8d3d3f0b71dbdd6150735e5a27c39c674fa6c9fc3db550e5fdcc075d78703",
+    "scripts/verify_f04_t03_evidence.py": "7a654c4590fa5a8315fac49c15c7c6a57fc79280e99450d5dc42a5c5bd0440a5",
+    "scripts/verify_f04_t04_evidence.py": "80ab815a7a5259d9db71a2f7d9c220808c5b4b1d974752c91f675cfbe6641688",
+    "scripts/verify_f05_t01_evidence.py": "8b7733d304b22c717a6e099720fd8fe47e312eacfef24e0470f909d35eb8fccb",
+    "scripts/verify_f05_t02_evidence.py": "1670b983f0e0f11316f93c993ca47bb29abc5c2cf138b2bac763533944987a49",
+    "scripts/verify_f05_t03_evidence.py": "a0af24bd2f54e5da9431c19d244a5ae8c251da0190e81a54fd0069f8676e5bb9",
+    "scripts/verify_f06_t01_evidence.py": "9187a531c3fe23c5eb000e2417261faa3b8d5865685d1a83f3e74b53597eea36",
+    "scripts/verify_f06_t02_evidence.py": "945b0abbf56bbb44506f1eda7da6974dbf4c49f03a996f76c52894a5a67dacf5",
+    "scripts/verify_f06_t03_evidence.py": "6680552ea8f38021b9089e168aed6e4d968e7436e246663413ef63aa42d2e796",
+    "scripts/verify_f06_t04_evidence.py": "4b9d393fd11aadde3cb97e2433a9acc8ae06df597fa3ec5e7ea9b8b92728aa37",
+    "scripts/verify_f07_t01_evidence.py": "5498a258e62f023d1ced0f468a6a4fb61f748d95ccc69aab8bbe1462e2feade9",
+    "scripts/verify_f07_t02_evidence.py": "99d44084d6507ab08c724417d0bae11a99f474d2bb0f6c044f1c91f45237b264",
+    "scripts/verify_f07_t03_evidence.py": "aa96f10be4ac466dd24fd077b7080faacd73b0495c933093604b943981cd44a5",
+    "scripts/verify_f07_t04_evidence.py": "37992e81f3551e24bc72ba9353f7d6ced0019f12f3d4286c6fed118de7c4fc2e",
+    "scripts/verify_f08_t01_evidence.py": "c599b5541008c9c8b6222048f0d65eb82f8b0ca2b7946b9545ed8bcabc2e1991",
+    "scripts/verify_f08_t02_evidence.py": "270741f9c9008765683eada2fbddf7fe01ad57ca1d729bc8a39ac945b542327a",
+    "scripts/verify_generation.py": "46ed22a94e719679539eecd42828ce01474553b9d029e24e7be72627966ba0f0",
+    "scripts/verify_inference_artifacts.py": "b4c21718c220443bfd0d915810a5427785285419525a8aae98ac65f4b63dd317",
+    "scripts/verify_sampling.py": "11786230c7c2f07fdccf8ff77f9638917a4d53aa8745ad2838198a4f92d81de2",
+    "scripts/verify_tllm_loader.py": "eac5f56606c4163835d815ad98b2c5bbca900daa08e788c128955c4bb828c2a9",
+    "src/core/config.cpp": "eb45e7adac3615cb7bc4676c5b71da9f27c2c0fcb10386af6f674865615d171f",
+    "src/core/main.cpp": "e4223367a329644d6c1810828df11e7f09dee0dd80e12d5e4608afb6ab94e3d0",
+    "src/inference/cpu_benchmark.cpp": "45c94d6682c5b64b7333c122951218ac3cef726c7d099653c4d732bcd7b9f2aa",
+    "src/inference/cpu_cache.cpp": "a8f09cdcb0c153b56a3ca80e920f7901e43a771943ddc7e75d79e98a4dd01c22",
+    "src/inference/cpu_cache_cli.cpp": "c7ebc7d50790227a91dce2829db5e64418f49ab187e38e701340c2e8f655f614",
+    "src/inference/cpu_ops.cpp": "bb96e61076ae63880121b1291cf514868dd8b2e26aa6bcd445191887e306be4f",
+    "src/inference/cpu_ops_mt.cpp": "2eca6b19a7daf10b715915835ee3c05d047485b664de7d5b38fe02914658cbb6",
+    "src/inference/cpu_ops_mt_probe.cpp": "f7dbc80d729f5b7c47cd5f1e01fec4f4cdbe8f09c27af7bb3c6f54a4fdc7d626",
+    "src/inference/cpu_ops_probe.cpp": "a8e74888384a0e72e5e6e9a3286c04a4d62a818859bd7deaa42071ca8193a3e0",
+    "src/inference/cpu_transformer.cpp": "af9275ff539b85b02e4aca8535c4d471a010585f90c35b7cd5701f0118b6d1b0",
+    "src/inference/cpu_transformer_cli.cpp": "e280df0492c0b08f9d31320cf55aff329487dd77124541efff93175ec6508a76",
+    "src/inference/cpu_transformer_mt.cpp": "551eaec1a57924abcc0528612a540b29386a9bbb2a7daae616aabfc95e9b8914",
+    "src/inference/cpu_transformer_mt_cli.cpp": "f420188803c8b0d174c73c63e34e37147398b5c747903ff9bd4c76375578df9d",
+    "src/inference/cuda_attention.cu": "3b36cd10cc7fb08dfc20b692b5ccd52b9c44e922ff79a95473f49157464317fd",
+    "src/inference/cuda_attention_probe.cpp": "b8e82dc22b46f25957a8eba4fb114178a981bc118270e956f67d6dc8e6a4968c",
+    "src/inference/cuda_benchmark.cpp": "9ec21d74a327a81b5d365f1663871db01b361a5de2a8b387482e054b68469655",
+    "src/inference/cuda_linear_benchmark.cpp": "90c9eaab1871f5a4f75d2aea93738fb56037ff4648474a28023b05bac7fed19e",
+    "src/inference/cuda_linear_opt.cu": "ced719ca4149c9c78f3418889399559313fe2c63ac4b586b324abfa8d5001558",
+    "src/inference/cuda_linear_opt_probe.cpp": "bd753aa007bbead887b5fae68a3d520e6238bb4caf422ad172710983b6b529b7",
+    "src/inference/cuda_norm_attention_benchmark.cpp": "7c455e5a9598e333dce233f88b8a3b68f6335f9d82565f88976542b5576c5152",
+    "src/inference/cuda_norm_attention_opt.cu": "0c0f656b7925760bf4a6d5c66bbbff62b4b6df67d4d9f418c99a27c2afad6953",
+    "src/inference/cuda_norm_attention_opt_probe.cpp": "1674b3dd5319f9c9e682944ffa4d294278250d36d6bae82e4a5e3221af47d313",
+    "src/inference/cuda_ops.cu": "e020c8e725c393e568c7038fcb0aa42c93953cad31835a2acbbb05b981c32f41",
+    "src/inference/cuda_ops_probe.cpp": "5dea3580b7950ae4a11f80beecde1063f93e5ce32bfef1e2c3aad80b6a20c161",
+    "src/inference/cuda_opt_benchmark.cpp": "0a71f0de86d6722d623130dbcaffb6ba007fd4b77f7085a18db31c3b78032f18",
+    "src/inference/cuda_opt_profile.cpp": "c22123e592cbebb86ace28fb22dcb69960a70d33fd1ada9eb6f76b50e2c6374d",
+    "src/inference/cuda_transformer.cu": "2c9f46f27d43588586aa67322b61a9bd71783ac54d3b728f85d53940511420cd",
+    "src/inference/cuda_transformer_cli.cpp": "d760a5ef6385403f3ec8210bcb1cd0af03ff2b882fb942c4aeadae34b2ecf602",
+    "src/inference/cuda_transformer_opt.cu": "910b0c4d7c9fbcc088f03a6e9c3a3a8fdad80b4a6db72011a63f9d0fa113a365",
+    "src/inference/cuda_transformer_opt_cli.cpp": "7d9f7b14db6adbfcee074fe8761ca4b9b47ed164fc1342a3fc1113ea0bc292cb",
+    "src/inference/generate_cli.cpp": "28719e1093fd2455f8e46e40625ce825e00f216302da9dc5d03cb207fc9c3288",
+    "src/inference/generation.cpp": "2b9729c459bb79d06835ec61acd9ee358e1464a79c05e9f6c19a446fcdb088f6",
+    "src/inference/kv_cache_benchmark.cpp": "7d807c815ddb6556e899982e6b27421da6412232092abe149aaa69c06cb1a823",
+    "src/inference/sampling.cpp": "c0ef4cbe8c1995329de81cca510f380aed748abfbd10a4e95dd975cc02ff1dd3",
+    "src/inference/sampling_probe.cpp": "f3cd31ac12d1457a305713f078297d874d0f9f2fddcb69bb833a6f922f113c7f",
+    "src/inference/thread_pool.cpp": "abea428ec77a24e49221c2feea5fedf5699d8f16e5431caf1d3a60228990425d",
+    "src/inference/weights.cpp": "5353db449e66be9e9eb0c45b2a25ad2a22dd522e3936d63009603a4c08390c23",
+    "src/inference/weights_cli.cpp": "d6e2291f585711aa37d4457a375cf6090d2edaf34e1ec30e0a04ac5175efc7dc",
+    "src/tokenizer/bpe.cpp": "3d99348c80cb892980617b729279815d5ea6e387915b5c85b4241827128e4377",
+    "src/tokenizer/bpe_cli.cpp": "9ae8b5adf983c91624ae76b298e4aa7c0e5dd9fff04844cfd3aaf1947fd75080",
+    "src/tokenizer/bpe_codec_cli.cpp": "44ae337ded38abd42d6c475dbdf1cd71545e00f2b2de6154dcf1a582dad801c4",
+    "src/tokenizer/bpe_cuda.cu": "4a2a7dd43b022c86fdb89c975eae5af7e8e80e16f6ee7e0e08566142d98621a6",
+    "src/tokenizer/bpe_cuda_cli.cpp": "bedb2aa2a9e169d3638e13011374b078dcddd2bae2fab48c408c10d39815ea60",
+    "src/tokenizer/bpe_cuda_opt.cu": "a0cf1a4ba8ee180a58ff97e02e6f350cf1c0b662d9aa7f79a9d3beaf67a35378",
+    "src/tokenizer/bpe_cuda_opt_cli.cpp": "dc6f93306fb574a4cadbe85b7fac65cc53d10c0fb40871ac7d7d6e91762b0036",
+    "src/tokenizer/bpe_mt.cpp": "15badcbe59373045d04d93121f068317c72f447046eacc3c8060e3ca3d907b6d",
+    "src/tokenizer/bpe_mt_cli.cpp": "7f562aa10b1c661996b6b2e720edaa618d6f7710188275d72d568cead8a1d4be",
+    "tests/cuda/smoke_impl.hpp": "b15bac2a1b0a68d322b12f04bef9076ef4d6c04efbbcdcbbf6f88b6f69c97c1e",
+    "tests/cuda/test_bpe_cuda.cpp": "5341b434ef07f0eccbd8d2c754df88abc9bf5ed3f804f903d264397acde6253a",
+    "tests/cuda/test_bpe_cuda_opt.cpp": "bd9156993d0a149e17b8159d2e535db8b22f1bfb397205415c6fd6fd24211939",
+    "tests/cuda/test_compat.cpp": "6b3b12f08732baf530b6fd623cb95609cc9fa6d0ece4b8199792e450faf6746e",
+    "tests/cuda/test_cuda.cu": "6b3b12f08732baf530b6fd623cb95609cc9fa6d0ece4b8199792e450faf6746e",
+    "tests/cuda/test_cuda_attention.cpp": "6a967d04e64f562752b930027a31abb2dcce4aea5ccccd1facdd0bac9ff1d134",
+    "tests/cuda/test_cuda_linear_opt.cpp": "4a04f352cc5205e49a6dc701d66fce5b3a5ef2e66d1e4212e998817e6a04526a",
+    "tests/cuda/test_cuda_norm_attention_opt.cpp": "e7626b9eb415b29b7f2865bd340a55a24032aa7c0429d6fac9fdd36530ddae0a",
+    "tests/cuda/test_cuda_ops.cpp": "681a8ad230386a6ae460001769000cb236d9320ad7b6868f734a8a8bc71e596c",
+    "tests/cuda/test_cuda_transformer.cpp": "1e917d297fdbb66b72cf95a0c9375ff9dc6919db081592239991b5569057353d",
+    "tests/cuda/test_cuda_transformer_opt.cpp": "8e7718cdfb5c881ca0e6ce1de28622606190b23e4f6a03a7658b6f9a8263c58c",
+    "tests/fixtures/cpu_ops_reference.json": "de08350c516cf31919c17da2a76d99edb7d0d7a8a288852ed964b6d50f93cf16",
+    "tests/training/test_full_training.py": "8234a06fddcaa224c5f4c8f4639d341f93cce95246d2ceff4c2d312c212bef11",
+    "tests/training/test_inference_export.py": "8291e5dd0bf05d69787bc25b30499de791899fb6a2fb867fab290b5351db604e",
+    "tests/training/test_training_pipeline.py": "210a0954b96f1d456283fd26b65ec3be381389e3972d9d39b34653854e2f1c1c",
+    "tests/unit/test_bpe.cpp": "3b57f85d243d1ab19c832afb07e1136f65990d1d897104d7371a688f28537568",
+    "tests/unit/test_bpe_export.py": "f982f6e88998579a60a09cc36ff40b0772d2729b562d8edeafe1e4252ca74e4c",
+    "tests/unit/test_bpe_mt.cpp": "1bdb32c4d365e589276fd071b347da9a4865f64fb65d38d68f605857c6720ad1",
+    "tests/unit/test_config.cpp": "37fdd4d3c589352a1bddac3952e36028a04c39d3532ce94c390ed96f5183d994",
+    "tests/unit/test_cpu_benchmark.py": "389d2b1a245d6b8ff953e8256ce8c24211a5ecd15fea8d29de208840cb795232",
+    "tests/unit/test_cpu_cache.cpp": "8ab3303e66455eba6eb85f1a8d87d4a4ef368c059a1412a85a548455eb8557a9",
+    "tests/unit/test_cpu_ops.cpp": "fec535132eb822561326c33acc3abb07fd0ed243b1ba2f01b1e2bdb21141fd96",
+    "tests/unit/test_cpu_ops_mt.cpp": "77aa07ee98e792eb444c1fe0678e5630705743242a4488484ed1f0d6ca941c16",
+    "tests/unit/test_cpu_transformer.cpp": "fdd6b479ab7caee78a363881342251bcff17b79ac923479e13905acc78215d3f",
+    "tests/unit/test_cpu_transformer_mt.cpp": "a9e63eebf8b655991abe41ea9d84535b9d21b4b63df34b8c92cbbbd9d386c5aa",
+    "tests/unit/test_cuda_attention_verifier.py": "124c63c93edd893d0e33610c0833664dbbca16941131abce190c2a1b489b1ecd",
+    "tests/unit/test_cuda_benchmark.py": "bd0858cc67df1827d5e0248ebc1b4c43d503ab8e49b52f4d0149f5b08dae0ac3",
+    "tests/unit/test_cuda_linear_benchmark.py": "d7cbb466f27b66f494f209497565138dec4c15cffcd4db2dac61888be41622da",
+    "tests/unit/test_cuda_norm_attention_benchmark.py": "f13f3df86ca193c32849186d325fd759e30675c0314d7211372994f210dea996",
+    "tests/unit/test_cuda_ops_verifier.py": "eb7e2c47f245c43505a752a9a6911c067ef2272076e4c328f51fb407461b56bb",
+    "tests/unit/test_cuda_opt_benchmark.py": "e97e06c21a4f606ccff9ede463febaf475046d1c06787de19e1635e60a457429",
+    "tests/unit/test_cuda_opt_profile.py": "e3378b5f291f322254a0b7fb5f7d278c6ba302f88c3fa192932c3c738e868d37",
+    "tests/unit/test_cuda_transformer_opt_verifier.py": "d118a0e5c1f3cc0eefc497553a33709cac9378d84273e6b0dee7861af8efe103",
+    "tests/unit/test_cuda_transformer_verifier.py": "4929dda33c5c73bc51d1f39b7830a74c050db53b415a0b7dee6cc1fe04699bb2",
+    "tests/unit/test_football_acquisition.py": "911bb2b9eecbbb1a6d9fe4a626124ecd9efa3b954bc2a73cee23497fa947a3be",
+    "tests/unit/test_football_cleaning.py": "f7e737049e28405118f1e98aeb54489c31fa02a9a4ababccfaf1cd726608e959",
+    "tests/unit/test_football_cleaning_review.py": "7024c473c6f6ac48d2b6204e8ece1a537a70e6f7cefb64be8875d68f811838c9",
+    "tests/unit/test_football_split.py": "f9e0647cd4107ed6b38e003ef4659e65efe8e408209247ac61b371f847b0f6b6",
+    "tests/unit/test_generation.cpp": "b4afb8b4da2925018cd8966c1a54cdd7df97d3f6a1fdc608d7de89e681c38ad9",
+    "tests/unit/test_generation_reference.py": "fd8c0b71f562e29a21e331da3ef7a4d82ec33f4f8046eb8a32692cdc754a5882",
+    "tests/unit/test_kv_cache_benchmark.py": "bbd7caf2c917c1a596edf2a16f5c7d7a879a394f088a15e2556dac685cc19b0d",
+    "tests/unit/test_sampling.cpp": "59e88acc6449fd2aaf0b2af394f77984bf6e0f40d17c370b69fdec5d8dd71d37",
+    "tests/unit/test_sampling_reference.py": "e0663709ba52c99516352d1b9e69e8b5cdefcadae5aa8a9274833d452e4bba36",
+    "tests/unit/test_weights.cpp": "730f96998f505f6bd863f166666c8a3ade448b196820fe31efe87cd007008546"
+  },
+  "evidence_sha256": {
+    "F08_T03_ColabEvidence.zip": "ed98b244f0fcaff06eb1fc37fb17e506152fa946437ac483e473ae37b7959f06",
+    "F08_T03_linux_evidence.zip": "7cda0ff3fbac13a2ad94a9c4b9692e98a13f32c0dabffabef8f26e1683e745d5",
+    "F08_T03_windows_terminal.txt": "863e34d35facf0ad8565045822597c090e3f23b598e9a7998f884bcf22a6242f"
+  },
+  "colab_summary": {
+    "smoke": [
+      {
+        "prompt": 1,
+        "backend": "CPU-seq/cache",
+        "runs": 2,
+        "cache_bytes": 17152,
+        "processed_positions": 5,
+        "prefill_ms": {
+          "median": 0.052513,
+          "p05": 0.047824,
+          "p95": 0.057201999999999996,
+          "minimum": 0.047303,
+          "maximum": 0.057723
+        },
+        "decode_ms_per_token": {
+          "median": 0.04614625,
+          "p05": 0.04473775,
+          "p95": 0.04755475,
+          "minimum": 0.04458125,
+          "maximum": 0.04771125
+        },
+        "total_ms": {
+          "median": 0.23709799999999998,
+          "p05": 0.236153,
+          "p95": 0.23804299999999998,
+          "minimum": 0.236048,
+          "maximum": 0.23814799999999997
+        },
+        "decode_tokens_s": {
+          "median": 21695.18602285422,
+          "p05": 21032.99419766387,
+          "p95": 22357.37784804457,
+          "minimum": 20959.417328198277,
+          "maximum": 22430.95471751016
+        },
+        "speedup_vs_recompute": {
+          "prefill_ms": 0.9157732371031935,
+          "decode_ms_per_token": 2.178898610396294,
+          "total_ms": 1.8991387527520267
+        },
+        "positions_ratio": 3.0,
+        "pair_max_abs": 0.0,
+        "pair_max_tolerance_fraction": 0.0
+      },
+      {
+        "prompt": 1,
+        "backend": "CPU-seq/recompute",
+        "runs": 2,
+        "cache_bytes": 0,
+        "processed_positions": 15,
+        "prefill_ms": {
+          "median": 0.048089999999999994,
+          "p05": 0.0448401,
+          "p95": 0.051339899999999994,
+          "minimum": 0.044479,
+          "maximum": 0.051701
+        },
+        "decode_ms_per_token": {
+          "median": 0.100548,
+          "p05": 0.0984357,
+          "p95": 0.1026603,
+          "minimum": 0.098201,
+          "maximum": 0.102895
+        },
+        "total_ms": {
+          "median": 0.45028199999999996,
+          "p05": 0.4385829,
+          "p95": 0.4619811,
+          "minimum": 0.437283,
+          "maximum": 0.463281
+        },
+        "decode_tokens_s": {
+          "median": 9950.920455663898,
+          "p05": 9741.872744336983,
+          "p95": 10159.968166990815,
+          "minimum": 9718.645220856213,
+          "maximum": 10183.195690471584
+        }
+      },
+      {
+        "prompt": 1,
+        "backend": "CPU-MT2/cache",
+        "runs": 2,
+        "cache_bytes": 17152,
+        "processed_positions": 5,
+        "prefill_ms": {
+          "median": 0.3163005,
+          "p05": 0.30851324999999996,
+          "p95": 0.32408775,
+          "minimum": 0.307648,
+          "maximum": 0.324953
+        },
+        "decode_ms_per_token": {
+          "median": 0.278692125,
+          "p05": 0.2717206125,
+          "p95": 0.2856636375,
+          "minimum": 0.270946,
+          "maximum": 0.28643825
+        },
+        "total_ms": {
+          "median": 1.431069,
+          "p05": 1.4109702000000002,
+          "p95": 1.4511678,
+          "minimum": 1.4087370000000001,
+          "maximum": 1.453401
+        },
+        "decode_tokens_s": {
+          "median": 3590.963091774952,
+          "p05": 3501.1347764562192,
+          "p95": 3680.791407093685,
+          "minimum": 3491.1538525319156,
+          "maximum": 3690.7723310179886
+        },
+        "speedup_vs_recompute": {
+          "prefill_ms": 0.8792398368007639,
+          "decode_ms_per_token": 1.8936810647233036,
+          "total_ms": 1.6694652738617077
+        },
+        "positions_ratio": 3.0,
+        "pair_max_abs": 0.0,
+        "pair_max_tolerance_fraction": 0.0
+      },
+      {
+        "prompt": 1,
+        "backend": "CPU-MT2/recompute",
+        "runs": 2,
+        "cache_bytes": 0,
+        "processed_positions": 15,
+        "prefill_ms": {
+          "median": 0.278104,
+          "p05": 0.2707879,
+          "p95": 0.2854201,
+          "minimum": 0.269975,
+          "maximum": 0.286233
+        },
+        "decode_ms_per_token": {
+          "median": 0.5277540000000001,
+          "p05": 0.526855575,
+          "p95": 0.528652425,
+          "minimum": 0.52675575,
+          "maximum": 0.52875225
+        },
+        "total_ms": {
+          "median": 2.38912,
+          "p05": 2.3853976,
+          "p95": 2.3928424,
+          "minimum": 2.384984,
+          "maximum": 2.393256
+        },
+        "decode_tokens_s": {
+          "median": 1894.8289881436617,
+          "p05": 1891.603315323232,
+          "p95": 1898.0546609640912,
+          "minimum": 1891.244907232073,
+          "maximum": 1898.4130690552502
+        }
+      },
+      {
+        "prompt": 1,
+        "backend": "CUDA-naive/cache",
+        "runs": 2,
+        "cache_bytes": 17152,
+        "processed_positions": 5,
+        "prefill_ms": {
+          "median": 0.5179514999999999,
+          "p05": 0.50458065,
+          "p95": 0.5313223499999999,
+          "minimum": 0.503095,
+          "maximum": 0.532808
+        },
+        "decode_ms_per_token": {
+          "median": 0.463141,
+          "p05": 0.453638575,
+          "p95": 0.472643425,
+          "minimum": 0.45258275,
+          "maximum": 0.47369925
+        },
+        "total_ms": {
+          "median": 2.3705154999999998,
+          "p05": 2.3458766499999997,
+          "p95": 2.3951543500000003,
+          "minimum": 2.343139,
+          "maximum": 2.397892
+        },
+        "decode_tokens_s": {
+          "median": 2160.2923858337003,
+          "p05": 2115.9689154986277,
+          "p95": 2204.615856168773,
+          "minimum": 2111.0440854613976,
+          "maximum": 2209.540686206003
+        },
+        "speedup_vs_recompute": {
+          "prefill_ms": 0.8697609718284436,
+          "decode_ms_per_token": 1.1763812208377145,
+          "total_ms": 1.1093854902024476
+        },
+        "positions_ratio": 3.0,
+        "pair_max_abs": 0.0,
+        "pair_max_tolerance_fraction": 0.0
+      },
+      {
+        "prompt": 1,
+        "backend": "CUDA-naive/recompute",
+        "runs": 2,
+        "cache_bytes": 0,
+        "processed_positions": 15,
+        "prefill_ms": {
+          "median": 0.450494,
+          "p05": 0.4347449,
+          "p95": 0.4662431,
+          "minimum": 0.432995,
+          "maximum": 0.467993
+        },
+        "decode_ms_per_token": {
+          "median": 0.544830375,
+          "p05": 0.5104441875,
+          "p95": 0.5792165625,
+          "minimum": 0.5066235,
+          "maximum": 0.58303725
+        },
+        "total_ms": {
+          "median": 2.6298155,
+          "p05": 2.47652165,
+          "p95": 2.7831093499999997,
+          "minimum": 2.459489,
+          "maximum": 2.8001419999999997
+        },
+        "decode_tokens_s": {
+          "median": 1844.504328081403,
+          "p05": 1728.0910835555842,
+          "p95": 1960.9175726072217,
+          "minimum": 1715.156278608271,
+          "maximum": 1973.852377554535
+        }
+      },
+      {
+        "prompt": 1,
+        "backend": "CUDA-opt/cache",
+        "runs": 2,
+        "cache_bytes": 17152,
+        "processed_positions": 5,
+        "prefill_ms": {
+          "median": 0.172093,
+          "p05": 0.17151519999999998,
+          "p95": 0.1726708,
+          "minimum": 0.171451,
+          "maximum": 0.172735
+        },
+        "decode_ms_per_token": {
+          "median": 0.170747125,
+          "p05": 0.1697374375,
+          "p95": 0.1717568125,
+          "minimum": 0.16962525,
+          "maximum": 0.171869
+        },
+        "total_ms": {
+          "median": 0.8550815,
+          "p05": 0.85046495,
+          "p95": 0.85969805,
+          "minimum": 0.849952,
+          "maximum": 0.860211
+        },
+        "decode_tokens_s": {
+          "median": 5856.866824978095,
+          "p05": 5822.23312193715,
+          "p95": 5891.500528019039,
+          "minimum": 5818.384932710378,
+          "maximum": 5895.348717245811
+        },
+        "speedup_vs_recompute": {
+          "prefill_ms": 1.2414857083088795,
+          "decode_ms_per_token": 1.351186733012342,
+          "total_ms": 1.3291083949307754
+        },
+        "positions_ratio": 3.0,
+        "pair_max_abs": 5.960464477539063e-08,
+        "pair_max_tolerance_fraction": 5.8143834823133435e-05
+      },
+      {
+        "prompt": 1,
+        "backend": "CUDA-opt/recompute",
+        "runs": 2,
+        "cache_bytes": 0,
+        "processed_positions": 15,
+        "prefill_ms": {
+          "median": 0.213651,
+          "p05": 0.2038068,
+          "p95": 0.2234952,
+          "minimum": 0.202713,
+          "maximum": 0.224589
+        },
+        "decode_ms_per_token": {
+          "median": 0.23071124999999998,
+          "p05": 0.23060415,
+          "p95": 0.23081834999999998,
+          "minimum": 0.23059225,
+          "maximum": 0.23083025
+        },
+        "total_ms": {
+          "median": 1.136496,
+          "p05": 1.1270802,
+          "p95": 1.1459118,
+          "minimum": 1.126034,
+          "maximum": 1.146958
+        },
+        "decode_tokens_s": {
+          "median": 4334.423510105611,
+          "p05": 4332.411398611558,
+          "p95": 4336.435621599664,
+          "minimum": 4332.1878306677745,
+          "maximum": 4336.659189543448
+        }
+      },
+      {
+        "prompt": 8,
+        "backend": "CPU-seq/cache",
+        "runs": 2,
+        "cache_bytes": 17152,
+        "processed_positions": 12,
+        "prefill_ms": {
+          "median": 0.23089500000000002,
+          "p05": 0.21340530000000002,
+          "p95": 0.24838469999999999,
+          "minimum": 0.211462,
+          "maximum": 0.250328
+        },
+        "decode_ms_per_token": {
+          "median": 0.047993375000000005,
+          "p05": 0.0458647625,
+          "p95": 0.0501219875,
+          "minimum": 0.04562825,
+          "maximum": 0.0503585
+        },
+        "total_ms": {
+          "median": 0.4228685,
+          "p05": 0.39686435000000003,
+          "p95": 0.44887265,
+          "minimum": 0.393975,
+          "maximum": 0.451762
+        },
+        "decode_tokens_s": {
+          "median": 20886.933960149036,
+          "p05": 19960.55216861536,
+          "p95": 21813.315751682716,
+          "minimum": 19857.62085844495,
+          "maximum": 21916.247061853126
+        },
+        "speedup_vs_recompute": {
+          "prefill_ms": 0.8979189674960479,
+          "decode_ms_per_token": 5.601109007232767,
+          "total_ms": 3.0330693820892307
+        },
+        "positions_ratio": 4.166666666666667,
+        "pair_max_abs": 0.0,
+        "pair_max_tolerance_fraction": 0.0
+      },
+      {
+        "prompt": 8,
+        "backend": "CPU-seq/recompute",
+        "runs": 2,
+        "cache_bytes": 0,
+        "processed_positions": 50,
+        "prefill_ms": {
+          "median": 0.207325,
+          "p05": 0.2037277,
+          "p95": 0.2109223,
+          "minimum": 0.203328,
+          "maximum": 0.211322
+        },
+        "decode_ms_per_token": {
+          "median": 0.26881612499999996,
+          "p05": 0.2553299625,
+          "p95": 0.28230228749999997,
+          "minimum": 0.2538315,
+          "maximum": 0.28380075
+        },
+        "total_ms": {
+          "median": 1.2825894999999998,
+          "p05": 1.22504755,
+          "p95": 1.34013145,
+          "minimum": 1.218654,
+          "maximum": 1.346525
+        },
+        "decode_tokens_s": {
+          "median": 3731.610112962725,
+          "p05": 3544.399987937455,
+          "p95": 3918.820237987995,
+          "minimum": 3523.598862934647,
+          "maximum": 3939.621362990803
+        }
+      },
+      {
+        "prompt": 8,
+        "backend": "CPU-MT2/cache",
+        "runs": 2,
+        "cache_bytes": 17152,
+        "processed_positions": 12,
+        "prefill_ms": {
+          "median": 0.8665965,
+          "p05": 0.86253255,
+          "p95": 0.87066045,
+          "minimum": 0.862081,
+          "maximum": 0.871112
+        },
+        "decode_ms_per_token": {
+          "median": 0.26270125,
+          "p05": 0.2580487,
+          "p95": 0.2673538,
+          "minimum": 0.25753175,
+          "maximum": 0.26787075
+        },
+        "total_ms": {
+          "median": 1.9174015,
+          "p05": 1.8947273500000001,
+          "p95": 1.9400756499999998,
+          "minimum": 1.8922080000000001,
+          "maximum": 1.9425949999999998
+        },
+        "decode_tokens_s": {
+          "median": 3808.080027788564,
+          "p05": 3740.6373234493667,
+          "p95": 3875.5227321277616,
+          "minimum": 3733.1436896339,
+          "maximum": 3883.0163659432283
+        },
+        "speedup_vs_recompute": {
+          "prefill_ms": 0.8284870755882352,
+          "decode_ms_per_token": 3.6293403628646614,
+          "total_ms": 2.3634554369546494
+        },
+        "positions_ratio": 4.166666666666667,
+        "pair_max_abs": 0.0,
+        "pair_max_tolerance_fraction": 0.0
+      },
+      {
+        "prompt": 8,
+        "backend": "CPU-MT2/recompute",
+        "runs": 2,
+        "cache_bytes": 0,
+        "processed_positions": 50,
+        "prefill_ms": {
+          "median": 0.717964,
+          "p05": 0.7124712999999999,
+          "p95": 0.7234567000000001,
+          "minimum": 0.711861,
+          "maximum": 0.724067
+        },
+        "decode_ms_per_token": {
+          "median": 0.9534322500000001,
+          "p05": 0.951292275,
+          "p95": 0.955572225,
+          "minimum": 0.9510545,
+          "maximum": 0.95581
+        },
+        "total_ms": {
+          "median": 4.531693000000001,
+          "p05": 4.5286258,
+          "p95": 4.5347602,
+          "minimum": 4.528285,
+          "maximum": 4.535101
+        },
+        "decode_tokens_s": {
+          "median": 1048.848745675481,
+          "p05": 1046.4946087197332,
+          "p95": 1051.202882631229,
+          "minimum": 1046.2330379468722,
+          "maximum": 1051.46445340409
+        }
+      },
+      {
+        "prompt": 8,
+        "backend": "CUDA-naive/cache",
+        "runs": 2,
+        "cache_bytes": 17152,
+        "processed_positions": 12,
+        "prefill_ms": {
+          "median": 0.6237315,
+          "p05": 0.6081196499999999,
+          "p95": 0.6393433500000001,
+          "minimum": 0.606385,
+          "maximum": 0.641078
+        },
+        "decode_ms_per_token": {
+          "median": 0.459275875,
+          "p05": 0.4527813625,
+          "p95": 0.4657703875,
+          "minimum": 0.45205975,
+          "maximum": 0.466492
+        },
+        "total_ms": {
+          "median": 2.460835,
+          "p05": 2.4504688,
+          "p95": 2.4712012,
+          "minimum": 2.4493169999999997,
+          "maximum": 2.472353
+        },
+        "decode_tokens_s": {
+          "median": 2177.878223412231,
+          "p05": 2147.081357921683,
+          "p95": 2208.6750889027785,
+          "minimum": 2143.659483978289,
+          "maximum": 2212.0969628461726
+        },
+        "speedup_vs_recompute": {
+          "prefill_ms": 0.9134844079543841,
+          "decode_ms_per_token": 1.2795465797109415,
+          "total_ms": 1.1867632328051252
+        },
+        "positions_ratio": 4.166666666666667,
+        "pair_max_abs": 0.0,
+        "pair_max_tolerance_fraction": 0.0
+      },
+      {
+        "prompt": 8,
+        "backend": "CUDA-naive/recompute",
+        "runs": 2,
+        "cache_bytes": 0,
+        "processed_positions": 50,
+        "prefill_ms": {
+          "median": 0.569769,
+          "p05": 0.5604359999999999,
+          "p95": 0.579102,
+          "minimum": 0.559399,
+          "maximum": 0.580139
+        },
+        "decode_ms_per_token": {
+          "median": 0.587664875,
+          "p05": 0.5800246625,
+          "p95": 0.5953050875,
+          "minimum": 0.57917575,
+          "maximum": 0.596154
+        },
+        "total_ms": {
+          "median": 2.9204285,
+          "p05": 2.88053465,
+          "p95": 2.9603223499999998,
+          "minimum": 2.876102,
+          "maximum": 2.964755
+        },
+        "decode_tokens_s": {
+          "median": 1702.005274036675,
+          "p05": 1679.8775571644342,
+          "p95": 1724.132990908916,
+          "minimum": 1677.4189219564073,
+          "maximum": 1726.591626116943
+        }
+      },
+      {
+        "prompt": 8,
+        "backend": "CUDA-opt/cache",
+        "runs": 2,
+        "cache_bytes": 17152,
+        "processed_positions": 12,
+        "prefill_ms": {
+          "median": 0.210756,
+          "p05": 0.2088129,
+          "p95": 0.2126991,
+          "minimum": 0.208597,
+          "maximum": 0.212915
+        },
+        "decode_ms_per_token": {
+          "median": 0.17357012500000002,
+          "p05": 0.17136276250000002,
+          "p95": 0.1757774875,
+          "minimum": 0.1711175,
+          "maximum": 0.17602275
+        },
+        "total_ms": {
+          "median": 0.9050365,
+          "p05": 0.89426395,
+          "p95": 0.91580905,
+          "minimum": 0.893067,
+          "maximum": 0.917006
+        },
+        "decode_tokens_s": {
+          "median": 5762.510741179891,
+          "p05": 5689.226527575,
+          "p95": 5835.794954784782,
+          "minimum": 5681.083837174456,
+          "maximum": 5843.937645185326
+        },
+        "speedup_vs_recompute": {
+          "prefill_ms": 1.1105069369318075,
+          "decode_ms_per_token": 1.3588686417089344,
+          "total_ms": 1.3010326102869882
+        },
+        "positions_ratio": 4.166666666666667,
+        "pair_max_abs": 5.960464477539063e-08,
+        "pair_max_tolerance_fraction": 5.78696547022448e-05
+      },
+      {
+        "prompt": 8,
+        "backend": "CUDA-opt/recompute",
+        "runs": 2,
+        "cache_bytes": 0,
+        "processed_positions": 50,
+        "prefill_ms": {
+          "median": 0.234046,
+          "p05": 0.2326249,
+          "p95": 0.2354671,
+          "minimum": 0.232467,
+          "maximum": 0.235625
+        },
+        "decode_ms_per_token": {
+          "median": 0.23585899999999999,
+          "p05": 0.23507735,
+          "p95": 0.23664065,
+          "minimum": 0.2349905,
+          "maximum": 0.2367275
+        },
+        "total_ms": {
+          "median": 1.177482,
+          "p05": 1.1757765,
+          "p95": 1.1791875,
+          "minimum": 1.175587,
+          "maximum": 1.1793770000000001
+        },
+        "decode_tokens_s": {
+          "median": 4239.878738589034,
+          "p05": 4225.8275418315725,
+          "p95": 4253.929935346496,
+          "minimum": 4224.26629774741,
+          "maximum": 4255.491179430658
+        }
+      }
+    ],
+    "greedy": [
+      {
+        "prompt": 8,
+        "backend": "CPU-seq/cache",
+        "runs": 1,
+        "cache_bytes": 3164160,
+        "processed_positions": 57,
+        "prefill_ms": {
+          "median": 46.755974,
+          "p05": 46.755974,
+          "p95": 46.755974,
+          "minimum": 46.755974,
+          "maximum": 46.755974
+        },
+        "decode_ms_per_token": {
+          "median": 6.838534081632653,
+          "p05": 6.838534081632653,
+          "p95": 6.838534081632653,
+          "minimum": 6.838534081632653,
+          "maximum": 6.838534081632653
+        },
+        "total_ms": {
+          "median": 381.844144,
+          "p05": 381.844144,
+          "p95": 381.844144,
+          "minimum": 381.844144,
+          "maximum": 381.844144
+        },
+        "decode_tokens_s": {
+          "median": 146.2301698087402,
+          "p05": 146.2301698087402,
+          "p95": 146.2301698087402,
+          "minimum": 146.2301698087402,
+          "maximum": 146.2301698087402
+        },
+        "speedup_vs_recompute": {
+          "prefill_ms": 1.0622612203522912,
+          "decode_ms_per_token": 29.965692605620784,
+          "total_ms": 26.426531124175106
+        },
+        "positions_ratio": 28.50877192982456,
+        "pair_max_abs": 0.0,
+        "pair_max_tolerance_fraction": 0.0
+      },
+      {
+        "prompt": 8,
+        "backend": "CPU-seq/recompute",
+        "runs": 1,
+        "cache_bytes": 0,
+        "processed_positions": 1625,
+        "prefill_ms": {
+          "median": 49.667058,
+          "p05": 49.667058,
+          "p95": 49.667058,
+          "minimum": 49.667058,
+          "maximum": 49.667058
+        },
+        "decode_ms_per_token": {
+          "median": 204.9214101632653,
+          "p05": 204.9214101632653,
+          "p95": 204.9214101632653,
+          "minimum": 204.9214101632653,
+          "maximum": 204.9214101632653
+        },
+        "total_ms": {
+          "median": 10090.816156,
+          "p05": 10090.816156,
+          "p95": 10090.816156,
+          "minimum": 10090.816156,
+          "maximum": 10090.816156
+        },
+        "decode_tokens_s": {
+          "median": 4.879919571133531,
+          "p05": 4.879919571133531,
+          "p95": 4.879919571133531,
+          "minimum": 4.879919571133531,
+          "maximum": 4.879919571133531
+        }
+      },
+      {
+        "prompt": 8,
+        "backend": "CPU-MT2/cache",
+        "runs": 1,
+        "cache_bytes": 3164160,
+        "processed_positions": 57,
+        "prefill_ms": {
+          "median": 43.364075,
+          "p05": 43.364075,
+          "p95": 43.364075,
+          "minimum": 43.364075,
+          "maximum": 43.364075
+        },
+        "decode_ms_per_token": {
+          "median": 7.779218204081633,
+          "p05": 7.779218204081633,
+          "p95": 7.779218204081633,
+          "minimum": 7.779218204081633,
+          "maximum": 7.779218204081633
+        },
+        "total_ms": {
+          "median": 424.545767,
+          "p05": 424.545767,
+          "p95": 424.545767,
+          "minimum": 424.545767,
+          "maximum": 424.545767
+        },
+        "decode_tokens_s": {
+          "median": 128.54762185168116,
+          "p05": 128.54762185168116,
+          "p95": 128.54762185168116,
+          "minimum": 128.54762185168116,
+          "maximum": 128.54762185168116
+        },
+        "speedup_vs_recompute": {
+          "prefill_ms": 0.8984535470893823,
+          "decode_ms_per_token": 20.47577053359635,
+          "total_ms": 18.47609862990343
+        },
+        "positions_ratio": 28.50877192982456,
+        "pair_max_abs": 0.0,
+        "pair_max_tolerance_fraction": 0.0
+      },
+      {
+        "prompt": 8,
+        "backend": "CPU-MT2/recompute",
+        "runs": 1,
+        "cache_bytes": 0,
+        "processed_positions": 1625,
+        "prefill_ms": {
+          "median": 38.960607,
+          "p05": 38.960607,
+          "p95": 38.960607,
+          "minimum": 38.960607,
+          "maximum": 38.960607
+        },
+        "decode_ms_per_token": {
+          "median": 159.28548687755102,
+          "p05": 159.28548687755102,
+          "p95": 159.28548687755102,
+          "minimum": 159.28548687755102,
+          "maximum": 159.28548687755102
+        },
+        "total_ms": {
+          "median": 7843.949464,
+          "p05": 7843.949464,
+          "p95": 7843.949464,
+          "minimum": 7843.949464,
+          "maximum": 7843.949464
+        },
+        "decode_tokens_s": {
+          "median": 6.278035868821741,
+          "p05": 6.278035868821741,
+          "p95": 6.278035868821741,
+          "minimum": 6.278035868821741,
+          "maximum": 6.278035868821741
+        }
+      },
+      {
+        "prompt": 8,
+        "backend": "CUDA-naive/cache",
+        "runs": 1,
+        "cache_bytes": 3164160,
+        "processed_positions": 57,
+        "prefill_ms": {
+          "median": 9.22698,
+          "p05": 9.22698,
+          "p95": 9.22698,
+          "minimum": 9.22698,
+          "maximum": 9.22698
+        },
+        "decode_ms_per_token": {
+          "median": 6.3057700816326525,
+          "p05": 6.3057700816326525,
+          "p95": 6.3057700816326525,
+          "minimum": 6.3057700816326525,
+          "maximum": 6.3057700816326525
+        },
+        "total_ms": {
+          "median": 318.209714,
+          "p05": 318.209714,
+          "p95": 318.209714,
+          "minimum": 318.209714,
+          "maximum": 318.209714
+        },
+        "decode_tokens_s": {
+          "median": 158.58491303271336,
+          "p05": 158.58491303271336,
+          "p95": 158.58491303271336,
+          "minimum": 158.58491303271336,
+          "maximum": 158.58491303271336
+        },
+        "speedup_vs_recompute": {
+          "prefill_ms": 0.7081534803370118,
+          "decode_ms_per_token": 1.217340221994411,
+          "total_ms": 1.2025755693932083
+        },
+        "positions_ratio": 28.50877192982456,
+        "pair_max_abs": 0.0,
+        "pair_max_tolerance_fraction": 0.0
+      },
+      {
+        "prompt": 8,
+        "backend": "CUDA-naive/recompute",
+        "runs": 1,
+        "cache_bytes": 0,
+        "processed_positions": 1625,
+        "prefill_ms": {
+          "median": 6.534118,
+          "p05": 6.534118,
+          "p95": 6.534118,
+          "minimum": 6.534118,
+          "maximum": 6.534118
+        },
+        "decode_ms_per_token": {
+          "median": 7.676267551020408,
+          "p05": 7.676267551020408,
+          "p95": 7.676267551020408,
+          "minimum": 7.676267551020408,
+          "maximum": 7.676267551020408
+        },
+        "total_ms": {
+          "median": 382.671228,
+          "p05": 382.671228,
+          "p95": 382.671228,
+          "minimum": 382.671228,
+          "maximum": 382.671228
+        },
+        "decode_tokens_s": {
+          "median": 130.2716448265368,
+          "p05": 130.2716448265368,
+          "p95": 130.2716448265368,
+          "minimum": 130.2716448265368,
+          "maximum": 130.2716448265368
+        }
+      },
+      {
+        "prompt": 8,
+        "backend": "CUDA-opt/cache",
+        "runs": 1,
+        "cache_bytes": 3164160,
+        "processed_positions": 57,
+        "prefill_ms": {
+          "median": 0.774475,
+          "p05": 0.774475,
+          "p95": 0.774475,
+          "minimum": 0.774475,
+          "maximum": 0.774475
+        },
+        "decode_ms_per_token": {
+          "median": 0.40409783673469385,
+          "p05": 0.40409783673469385,
+          "p95": 0.40409783673469385,
+          "minimum": 0.40409783673469385,
+          "maximum": 0.40409783673469385
+        },
+        "total_ms": {
+          "median": 20.575269,
+          "p05": 20.575269,
+          "p95": 20.575269,
+          "minimum": 20.575269,
+          "maximum": 20.575269
+        },
+        "decode_tokens_s": {
+          "median": 2474.6482388534523,
+          "p05": 2474.6482388534523,
+          "p95": 2474.6482388534523,
+          "minimum": 2474.6482388534523,
+          "maximum": 2474.6482388534523
+        },
+        "speedup_vs_recompute": {
+          "prefill_ms": 1.0115174795829431,
+          "decode_ms_per_token": 2.434201779989227,
+          "total_ms": 2.3806504303783345
+        },
+        "positions_ratio": 28.50877192982456,
+        "pair_max_abs": 7.62939453125e-06,
+        "pair_max_tolerance_fraction": 0.004023467679936767
+      },
+      {
+        "prompt": 8,
+        "backend": "CUDA-opt/recompute",
+        "runs": 1,
+        "cache_bytes": 0,
+        "processed_positions": 1625,
+        "prefill_ms": {
+          "median": 0.783395,
+          "p05": 0.783395,
+          "p95": 0.783395,
+          "minimum": 0.783395,
+          "maximum": 0.783395
+        },
+        "decode_ms_per_token": {
+          "median": 0.9836556734693878,
+          "p05": 0.9836556734693878,
+          "p95": 0.9836556734693878,
+          "minimum": 0.9836556734693878,
+          "maximum": 0.9836556734693878
+        },
+        "total_ms": {
+          "median": 48.982523,
+          "p05": 48.982523,
+          "p95": 48.982523,
+          "minimum": 48.982523,
+          "maximum": 48.982523
+        },
+        "decode_tokens_s": {
+          "median": 1016.6159022627961,
+          "p05": 1016.6159022627961,
+          "p95": 1016.6159022627961,
+          "minimum": 1016.6159022627961,
+          "maximum": 1016.6159022627961
+        }
+      }
+    ],
+    "formal": [
+      {
+        "prompt": 8,
+        "backend": "CPU-seq/cache",
+        "runs": 10,
+        "cache_bytes": 3164160,
+        "processed_positions": 23,
+        "prefill_ms": {
+          "median": 48.332807,
+          "p05": 46.8638767,
+          "p95": 52.314637299999994,
+          "minimum": 46.591264,
+          "maximum": 53.473597
+        },
+        "decode_ms_per_token": {
+          "median": 6.8544503,
+          "p05": 6.646411766666667,
+          "p95": 7.010449693333333,
+          "minimum": 6.596594666666666,
+          "maximum": 7.014735733333334
+        },
+        "total_ms": {
+          "median": 150.375128,
+          "p05": 146.77255785,
+          "p95": 156.67951365,
+          "minimum": 146.14598999999998,
+          "maximum": 158.694633
+        },
+        "decode_tokens_s": {
+          "median": 145.89409322149058,
+          "p05": 142.64426686640874,
+          "p95": 150.46743869897523,
+          "minimum": 142.55704534215002,
+          "maximum": 151.59336756783196
+        },
+        "speedup_vs_recompute": {
+          "prefill_ms": 0.987444625345265,
+          "decode_ms_per_token": 14.09201279058074,
+          "total_ms": 9.965520009399427
+        },
+        "positions_ratio": 10.782608695652174,
+        "pair_max_abs": 0.0,
+        "pair_max_tolerance_fraction": 0.0
+      },
+      {
+        "prompt": 8,
+        "backend": "CPU-seq/recompute",
+        "runs": 10,
+        "cache_bytes": 0,
+        "processed_positions": 248,
+        "prefill_ms": {
+          "median": 47.7259705,
+          "p05": 46.51368065,
+          "p95": 50.33839244999999,
+          "minimum": 46.4714,
+          "maximum": 51.130626
+        },
+        "decode_ms_per_token": {
+          "median": 96.5930013,
+          "p05": 94.39820672666667,
+          "p95": 99.99152279666667,
+          "minimum": 94.36080086666666,
+          "maximum": 100.20559526666666
+        },
+        "total_ms": {
+          "median": 1498.566347,
+          "p05": 1464.1402939,
+          "p95": 1547.7274894,
+          "minimum": 1463.898787,
+          "maximum": 1549.698655
+        },
+        "decode_tokens_s": {
+          "median": 10.352982417561048,
+          "p05": 10.000903844235586,
+          "p95": 10.593423610160372,
+          "minimum": 9.9794826560214,
+          "maximum": 10.597620948692626
+        }
+      },
+      {
+        "prompt": 8,
+        "backend": "CPU-MT2/cache",
+        "runs": 10,
+        "cache_bytes": 3164160,
+        "processed_positions": 23,
+        "prefill_ms": {
+          "median": 43.064549,
+          "p05": 39.09931455,
+          "p95": 59.259798649999986,
+          "minimum": 38.112681,
+          "maximum": 62.869403
+        },
+        "decode_ms_per_token": {
+          "median": 7.6402718,
+          "p05": 7.478962826666667,
+          "p95": 8.308014673333332,
+          "minimum": 7.420596866666667,
+          "maximum": 8.532415933333333
+        },
+        "total_ms": {
+          "median": 157.575537,
+          "p05": 151.8182865,
+          "p95": 183.88001874999998,
+          "minimum": 151.614153,
+          "maximum": 190.855642
+        },
+        "decode_tokens_s": {
+          "median": 130.88551482757532,
+          "p05": 120.47377183084298,
+          "p95": 133.71831582288854,
+          "minimum": 117.20009992636787,
+          "maximum": 134.76004935559854
+        },
+        "speedup_vs_recompute": {
+          "prefill_ms": 1.0286445470495929,
+          "decode_ms_per_token": 10.029822612680698,
+          "total_ms": 7.549003256768214
+        },
+        "positions_ratio": 10.782608695652174,
+        "pair_max_abs": 0.0,
+        "pair_max_tolerance_fraction": 0.0
+      },
+      {
+        "prompt": 8,
+        "backend": "CPU-MT2/recompute",
+        "runs": 10,
+        "cache_bytes": 0,
+        "processed_positions": 248,
+        "prefill_ms": {
+          "median": 44.2981135,
+          "p05": 40.0462746,
+          "p95": 58.78398789999999,
+          "minimum": 39.745635,
+          "maximum": 60.753592
+        },
+        "decode_ms_per_token": {
+          "median": 76.63057086666666,
+          "p05": 72.84906621,
+          "p95": 108.56353977333333,
+          "minimum": 72.5268444,
+          "maximum": 108.95244213333334
+        },
+        "total_ms": {
+          "median": 1189.538242,
+          "p05": 1136.3511422499998,
+          "p95": 1686.7993947,
+          "minimum": 1133.233963,
+          "maximum": 1690.663326
+        },
+        "decode_tokens_s": {
+          "median": 13.052284273714026,
+          "p05": 9.211340189025163,
+          "p95": 13.72733983983037,
+          "minimum": 9.178316524343938,
+          "maximum": 13.787998199463921
+        }
+      },
+      {
+        "prompt": 8,
+        "backend": "CUDA-naive/cache",
+        "runs": 10,
+        "cache_bytes": 3164160,
+        "processed_positions": 23,
+        "prefill_ms": {
+          "median": 9.179038,
+          "p05": 4.219860300000001,
+          "p95": 9.357455850000001,
+          "minimum": 4.026822,
+          "maximum": 9.438252
+        },
+        "decode_ms_per_token": {
+          "median": 7.520795833333334,
+          "p05": 4.596513833333334,
+          "p95": 7.92527254,
+          "minimum": 3.6921605333333334,
+          "maximum": 7.925990799999999
+        },
+        "total_ms": {
+          "median": 121.9869375,
+          "p05": 73.2104652,
+          "p95": 128.20151505,
+          "minimum": 59.838204,
+          "maximum": 128.328114
+        },
+        "decode_tokens_s": {
+          "median": 132.9757539939083,
+          "p05": 126.17862729539382,
+          "p95": 227.88623793442113,
+          "minimum": 126.1671916147064,
+          "maximum": 270.84412797652277
+        },
+        "speedup_vs_recompute": {
+          "prefill_ms": 0.9861116709615975,
+          "decode_ms_per_token": 1.1345859209270295,
+          "total_ms": 1.118433246182609
+        },
+        "positions_ratio": 10.782608695652174,
+        "pair_max_abs": 0.0,
+        "pair_max_tolerance_fraction": 0.0
+      },
+      {
+        "prompt": 8,
+        "backend": "CUDA-naive/recompute",
+        "runs": 10,
+        "cache_bytes": 0,
+        "processed_positions": 248,
+        "prefill_ms": {
+          "median": 9.0515565,
+          "p05": 5.714415300000001,
+          "p95": 9.503003,
+          "minimum": 4.304217,
+          "maximum": 9.554771
+        },
+        "decode_ms_per_token": {
+          "median": 8.532989066666666,
+          "p05": 6.3706290333333335,
+          "p95": 11.100272939999998,
+          "minimum": 5.4554583333333335,
+          "maximum": 11.8342026
+        },
+        "total_ms": {
+          "median": 136.43424650000003,
+          "p05": 102.00164749999999,
+          "p95": 175.09913419999998,
+          "minimum": 86.13609199999999,
+          "maximum": 186.75345199999998
+        },
+        "decode_tokens_s": {
+          "median": 118.05145058623732,
+          "p05": 90.57906314393858,
+          "p95": 160.90321784439692,
+          "minimum": 84.500834893599,
+          "maximum": 183.30265559722295
+        }
+      },
+      {
+        "prompt": 8,
+        "backend": "CUDA-opt/cache",
+        "runs": 10,
+        "cache_bytes": 3164160,
+        "processed_positions": 23,
+        "prefill_ms": {
+          "median": 1.0800589999999999,
+          "p05": 0.8451404,
+          "p95": 1.68012675,
+          "minimum": 0.825137,
+          "maximum": 1.695051
+        },
+        "decode_ms_per_token": {
+          "median": 0.48526536666666664,
+          "p05": 0.39003741000000003,
+          "p95": 0.6767952166666666,
+          "minimum": 0.3830682,
+          "maximum": 0.6817084666666666
+        },
+        "total_ms": {
+          "median": 8.3590395,
+          "p05": 6.69570155,
+          "p95": 11.832054999999999,
+          "minimum": 6.57116,
+          "maximum": 11.920677999999999
+        },
+        "decode_tokens_s": {
+          "median": 2063.95546624832,
+          "p05": 1477.6471473041127,
+          "p95": 2564.853518901524,
+          "minimum": 1466.9027141318572,
+          "maximum": 2610.5012110115117
+        },
+        "speedup_vs_recompute": {
+          "prefill_ms": 1.0073088599789457,
+          "decode_ms_per_token": 2.383898335762818,
+          "total_ms": 2.2060312671090982
+        },
+        "positions_ratio": 10.782608695652174,
+        "pair_max_abs": 5.7220458984375e-06,
+        "pair_max_tolerance_fraction": 0.004248156444926416
+      },
+      {
+        "prompt": 8,
+        "backend": "CUDA-opt/recompute",
+        "runs": 10,
+        "cache_bytes": 0,
+        "processed_positions": 248,
+        "prefill_ms": {
+          "median": 1.087953,
+          "p05": 0.8533051,
+          "p95": 1.6867619999999999,
+          "minimum": 0.83599,
+          "maximum": 1.71594
+        },
+        "decode_ms_per_token": {
+          "median": 1.1568233,
+          "p05": 0.9045520166666666,
+          "p95": 1.7335206799999998,
+          "minimum": 0.8790770666666667,
+          "maximum": 1.8681386000000002
+        },
+        "total_ms": {
+          "median": 18.4403025,
+          "p05": 14.42158535,
+          "p95": 27.613937099999994,
+          "minimum": 14.022146000000001,
+          "maximum": 29.738019
+        },
+        "decode_tokens_s": {
+          "median": 866.5864253743598,
+          "p05": 581.2198416548553,
+          "p95": 1106.585686968964,
+          "minimum": 535.2921887059128,
+          "maximum": 1137.5566920336753
+        }
+      },
+      {
+        "prompt": 32,
+        "backend": "CPU-seq/cache",
+        "runs": 10,
+        "cache_bytes": 3164160,
+        "processed_positions": 47,
+        "prefill_ms": {
+          "median": 189.508548,
+          "p05": 185.9130778,
+          "p95": 202.8050017,
+          "minimum": 184.644598,
+          "maximum": 204.157366
+        },
+        "decode_ms_per_token": {
+          "median": 6.7533955,
+          "p05": 6.62057446,
+          "p95": 7.099424966666667,
+          "minimum": 6.6185068000000005,
+          "maximum": 7.125467666666666
+        },
+        "total_ms": {
+          "median": 290.176852,
+          "p05": 286.65778695,
+          "p95": 309.2963762,
+          "minimum": 286.30215599999997,
+          "maximum": 311.039381
+        },
+        "decode_tokens_s": {
+          "median": 148.073667301988,
+          "p05": 140.8587970114764,
+          "p95": 151.04431273218344,
+          "minimum": 140.3416655271703,
+          "maximum": 151.0914818430042
+        },
+        "speedup_vs_recompute": {
+          "prefill_ms": 1.00605385093236,
+          "decode_ms_per_token": 35.639108855192426,
+          "total_ms": 13.103564418708354
+        },
+        "positions_ratio": 13.446808510638299,
+        "pair_max_abs": 0.0,
+        "pair_max_tolerance_fraction": 0.0
+      },
+      {
+        "prompt": 32,
+        "backend": "CPU-seq/recompute",
+        "runs": 10,
+        "cache_bytes": 0,
+        "processed_positions": 632,
+        "prefill_ms": {
+          "median": 190.6558045,
+          "p05": 185.8427787,
+          "p95": 204.79948205,
+          "minimum": 185.607822,
+          "maximum": 206.990897
+        },
+        "decode_ms_per_token": {
+          "median": 240.68499736666666,
+          "p05": 235.8675632766667,
+          "p95": 255.02412815333332,
+          "minimum": 235.81257906666667,
+          "maximum": 257.0846927333333
+        },
+        "total_ms": {
+          "median": 3802.351073,
+          "p05": 3726.03942645,
+          "p95": 4023.6698182,
+          "minimum": 3724.629315,
+          "maximum": 4063.261288
+        },
+        "decode_tokens_s": {
+          "median": 4.154904840719588,
+          "p05": 3.9215110715018966,
+          "p95": 4.2396676021203845,
+          "minimum": 3.889768734839735,
+          "maximum": 4.240655880012616
+        }
+      },
+      {
+        "prompt": 32,
+        "backend": "CPU-MT2/cache",
+        "runs": 10,
+        "cache_bytes": 3164160,
+        "processed_positions": 47,
+        "prefill_ms": {
+          "median": 132.4598505,
+          "p05": 124.3579443,
+          "p95": 206.8606152,
+          "minimum": 120.724251,
+          "maximum": 209.60811
+        },
+        "decode_ms_per_token": {
+          "median": 7.698042266666667,
+          "p05": 7.498927226666667,
+          "p95": 7.896848866666667,
+          "minimum": 7.466423066666667,
+          "maximum": 7.952091466666667
+        },
+        "total_ms": {
+          "median": 249.7215495,
+          "p05": 239.87157465,
+          "p95": 319.53174079999997,
+          "minimum": 234.6618,
+          "maximum": 322.831328
+        },
+        "decode_tokens_s": {
+          "median": 129.9060446388089,
+          "p05": 126.64037591881956,
+          "p95": 133.35546689058725,
+          "minimum": 125.7530807073547,
+          "maximum": 133.93294099077124
+        },
+        "speedup_vs_recompute": {
+          "prefill_ms": 1.0382127488510189,
+          "decode_ms_per_token": 21.171044509896777,
+          "total_ms": 10.328780992927483
+        },
+        "positions_ratio": 13.446808510638299,
+        "pair_max_abs": 0.0,
+        "pair_max_tolerance_fraction": 0.0
+      },
+      {
+        "prompt": 32,
+        "backend": "CPU-MT2/recompute",
+        "runs": 10,
+        "cache_bytes": 0,
+        "processed_positions": 632,
+        "prefill_ms": {
+          "median": 137.5215055,
+          "p05": 128.1574117,
+          "p95": 183.61020859999994,
+          "minimum": 127.247248,
+          "maximum": 205.756415
+        },
+        "decode_ms_per_token": {
+          "median": 162.97559546666668,
+          "p05": 160.70866567333334,
+          "p95": 229.94500867333332,
+          "minimum": 160.07402533333334,
+          "maximum": 232.51082773333334
+        },
+        "total_ms": {
+          "median": 2579.3191939999997,
+          "p05": 2540.55541215,
+          "p95": 3595.3097918,
+          "minimum": 2528.357628,
+          "maximum": 3625.281473
+        },
+        "decode_tokens_s": {
+          "median": 6.135888010896563,
+          "p05": 4.349529420839997,
+          "p95": 6.222558314688396,
+          "minimum": 4.300874973215871,
+          "maximum": 6.247109722627578
+        }
+      },
+      {
+        "prompt": 32,
+        "backend": "CUDA-naive/cache",
+        "runs": 10,
+        "cache_bytes": 3164160,
+        "processed_positions": 47,
+        "prefill_ms": {
+          "median": 19.145457,
+          "p05": 19.0776802,
+          "p95": 19.7389474,
+          "minimum": 19.056919,
+          "maximum": 20.086405
+        },
+        "decode_ms_per_token": {
+          "median": 7.752293366666667,
+          "p05": 7.444568416666667,
+          "p95": 8.268200089999999,
+          "minimum": 7.437326266666667,
+          "maximum": 8.321517199999999
+        },
+        "total_ms": {
+          "median": 135.4282705,
+          "p05": 130.81698590000002,
+          "p95": 143.76194875,
+          "minimum": 130.701569,
+          "maximum": 144.90916299999998
+        },
+        "decode_tokens_s": {
+          "median": 128.9956185007954,
+          "p05": 120.95146316852875,
+          "p95": 134.32627661447006,
+          "minimum": 120.17039392768426,
+          "maximum": 134.45692230578848
+        },
+        "speedup_vs_recompute": {
+          "prefill_ms": 0.9921857441167373,
+          "decode_ms_per_token": 1.870514669764325,
+          "total_ms": 1.7167516622757137
+        },
+        "positions_ratio": 13.446808510638299,
+        "pair_max_abs": 0.0,
+        "pair_max_tolerance_fraction": 0.0
+      },
+      {
+        "prompt": 32,
+        "backend": "CUDA-naive/recompute",
+        "runs": 10,
+        "cache_bytes": 0,
+        "processed_positions": 632,
+        "prefill_ms": {
+          "median": 18.9958495,
+          "p05": 14.92967955,
+          "p95": 19.4249361,
+          "minimum": 14.431512,
+          "maximum": 19.634313
+        },
+        "decode_ms_per_token": {
+          "median": 14.500778466666667,
+          "p05": 12.502856913333334,
+          "p95": 17.590319413333326,
+          "minimum": 12.207999333333333,
+          "maximum": 19.876917133333333
+        },
+        "total_ms": {
+          "median": 232.4967085,
+          "p05": 206.7483751,
+          "p95": 282.9357328999999,
+          "minimum": 202.078087,
+          "maximum": 317.322788
+        },
+        "decode_tokens_s": {
+          "median": 68.96390938608997,
+          "p05": 58.084757336344495,
+          "p95": 80.03584154080303,
+          "minimum": 50.30961256678044,
+          "maximum": 81.9135038179065
+        }
+      },
+      {
+        "prompt": 32,
+        "backend": "CUDA-opt/cache",
+        "runs": 10,
+        "cache_bytes": 3164160,
+        "processed_positions": 47,
+        "prefill_ms": {
+          "median": 1.0103879999999998,
+          "p05": 0.93725765,
+          "p95": 1.702385749999999,
+          "minimum": 0.920834,
+          "maximum": 2.083655
+        },
+        "decode_ms_per_token": {
+          "median": 0.44992830000000006,
+          "p05": 0.43171974999999996,
+          "p95": 0.6398113699999998,
+          "minimum": 0.4219636,
+          "maximum": 0.7305302
+        },
+        "total_ms": {
+          "median": 7.7610195,
+          "p05": 7.4130538999999995,
+          "p95": 11.299556299999995,
+          "minimum": 7.250288,
+          "maximum": 13.041608
+        },
+        "decode_tokens_s": {
+          "median": 2222.576663951737,
+          "p05": 1603.6475421280632,
+          "p95": 2317.756919096158,
+          "minimum": 1368.8688024122753,
+          "maximum": 2369.8726620021253
+        },
+        "speedup_vs_recompute": {
+          "prefill_ms": 1.0122744925711709,
+          "decode_ms_per_token": 2.56782069498629,
+          "total_ms": 2.3646909404105996
+        },
+        "positions_ratio": 13.446808510638299,
+        "pair_max_abs": 5.811452865600586e-06,
+        "pair_max_tolerance_fraction": 0.005579181465755458
+      },
+      {
+        "prompt": 32,
+        "backend": "CUDA-opt/recompute",
+        "runs": 10,
+        "cache_bytes": 0,
+        "processed_positions": 632,
+        "prefill_ms": {
+          "median": 1.02279,
+          "p05": 0.9388826,
+          "p95": 1.3360062499999998,
+          "minimum": 0.926783,
+          "maximum": 1.406213
+        },
+        "decode_ms_per_token": {
+          "median": 1.1553352000000001,
+          "p05": 1.0724002566666666,
+          "p95": 1.502347353333333,
+          "minimum": 1.0526472666666666,
+          "maximum": 1.6282509333333333
+        },
+        "total_ms": {
+          "median": 18.3524125,
+          "p05": 17.02488645,
+          "p95": 23.842354899999993,
+          "minimum": 16.716492,
+          "maximum": 25.829977
+        },
+        "decode_tokens_s": {
+          "median": 865.5812961109423,
+          "p05": 671.498500530889,
+          "p95": 932.8729114427712,
+          "minimum": 614.1559507371592,
+          "maximum": 949.985842044334
+        }
+      },
+      {
+        "prompt": 64,
+        "backend": "CPU-seq/cache",
+        "runs": 10,
+        "cache_bytes": 3164160,
+        "processed_positions": 79,
+        "prefill_ms": {
+          "median": 380.20129099999997,
+          "p05": 370.8540789,
+          "p95": 407.89164389999996,
+          "minimum": 370.122171,
+          "maximum": 427.54857
+        },
+        "decode_ms_per_token": {
+          "median": 7.142714766666667,
+          "p05": 6.841591816666667,
+          "p95": 7.392005663333333,
+          "minimum": 6.759083866666667,
+          "maximum": 7.418359133333333
+        },
+        "total_ms": {
+          "median": 485.4734785,
+          "p05": 475.97681085,
+          "p95": 518.2466581,
+          "minimum": 475.554291,
+          "maximum": 537.945508
+        },
+        "decode_tokens_s": {
+          "median": 140.0093415320615,
+          "p05": 135.28338488155583,
+          "p95": 146.190731693925,
+          "minimum": 134.80069945746402,
+          "maximum": 147.9490445342208
+        },
+        "speedup_vs_recompute": {
+          "prefill_ms": 1.0085632205283594,
+          "decode_ms_per_token": 60.55325822124504,
+          "total_ms": 14.152060958567894
+        },
+        "positions_ratio": 14.481012658227849,
+        "pair_max_abs": 0.0,
+        "pair_max_tolerance_fraction": 0.0
+      },
+      {
+        "prompt": 64,
+        "backend": "CPU-seq/recompute",
+        "runs": 10,
+        "cache_bytes": 0,
+        "processed_positions": 1144,
+        "prefill_ms": {
+          "median": 383.45703849999995,
+          "p05": 374.63000415,
+          "p95": 416.64623824999995,
+          "minimum": 372.040908,
+          "maximum": 427.138967
+        },
+        "decode_ms_per_token": {
+          "median": 432.5146516666667,
+          "p05": 422.51977063666664,
+          "p95": 446.89488929666663,
+          "minimum": 421.62656986666667,
+          "maximum": 453.71606426666665
+        },
+        "total_ms": {
+          "median": 6870.4502615,
+          "p05": 6721.1682054,
+          "p95": 7100.258373999999,
+          "minimum": 6712.33335,
+          "maximum": 7177.781872
+        },
+        "decode_tokens_s": {
+          "median": 2.312060505512701,
+          "p05": 2.2383021619261103,
+          "p95": 2.3667660757999056,
+          "minimum": 2.2040215869726425,
+          "maximum": 2.3717670362098753
+        }
+      },
+      {
+        "prompt": 64,
+        "backend": "CPU-MT2/cache",
+        "runs": 10,
+        "cache_bytes": 3164160,
+        "processed_positions": 79,
+        "prefill_ms": {
+          "median": 245.86217249999999,
+          "p05": 227.975271,
+          "p95": 444.32864284999994,
+          "minimum": 226.151097,
+          "maximum": 458.141171
+        },
+        "decode_ms_per_token": {
+          "median": 7.880889766666666,
+          "p05": 7.717040596666666,
+          "p95": 9.027709173333331,
+          "minimum": 7.658484466666667,
+          "maximum": 9.540162933333333
+        },
+        "total_ms": {
+          "median": 364.7670815,
+          "p05": 345.60175749999996,
+          "p95": 565.29396215,
+          "minimum": 345.082084,
+          "maximum": 574.970309
+        },
+        "decode_tokens_s": {
+          "median": 126.88935880282841,
+          "p05": 111.21365639281336,
+          "p95": 129.59245774160706,
+          "minimum": 104.82001271760251,
+          "maximum": 130.5741370048436
+        },
+        "speedup_vs_recompute": {
+          "prefill_ms": 1.0023587646448542,
+          "decode_ms_per_token": 42.143762857605935,
+          "total_ms": 14.770206162367202
+        },
+        "positions_ratio": 14.481012658227849,
+        "pair_max_abs": 0.0,
+        "pair_max_tolerance_fraction": 0.0
+      },
+      {
+        "prompt": 64,
+        "backend": "CPU-MT2/recompute",
+        "runs": 10,
+        "cache_bytes": 0,
+        "processed_positions": 1144,
+        "prefill_ms": {
+          "median": 246.4421035,
+          "p05": 234.77477185,
+          "p95": 440.5801989,
+          "minimum": 233.905402,
+          "maximum": 441.791688
+        },
+        "decode_ms_per_token": {
+          "median": 332.1303494333333,
+          "p05": 275.48344323666663,
+          "p95": 361.23907252,
+          "minimum": 273.1073310666667,
+          "maximum": 362.45528079999997
+        },
+        "total_ms": {
+          "median": 5387.684995,
+          "p05": 4368.322336,
+          "p95": 5664.33338965,
+          "minimum": 4332.447301,
+          "maximum": 5676.323299
+        },
+        "decode_tokens_s": {
+          "median": 3.0129738764530165,
+          "p05": 2.7682882076844155,
+          "p95": 3.630311678906197,
+          "minimum": 2.7589610442227004,
+          "maximum": 3.6615641040990425
+        }
+      },
+      {
+        "prompt": 64,
+        "backend": "CUDA-naive/cache",
+        "runs": 10,
+        "cache_bytes": 3164160,
+        "processed_positions": 79,
+        "prefill_ms": {
+          "median": 35.559597499999995,
+          "p05": 35.5289246,
+          "p95": 35.69770665,
+          "minimum": 35.528255,
+          "maximum": 35.762751
+        },
+        "decode_ms_per_token": {
+          "median": 7.870909266666667,
+          "p05": 7.42402684,
+          "p95": 7.926410353333333,
+          "minimum": 7.3873624,
+          "maximum": 7.930304533333333
+        },
+        "total_ms": {
+          "median": 153.622955,
+          "p05": 146.95622445,
+          "p95": 154.4449681,
+          "minimum": 146.428644,
+          "maximum": 154.485253
+        },
+        "decode_tokens_s": {
+          "median": 127.05013911702042,
+          "p05": 126.1605506730528,
+          "p95": 134.7017999405864,
+          "minimum": 126.0985622679072,
+          "maximum": 135.36631152683128
+        },
+        "speedup_vs_recompute": {
+          "prefill_ms": 0.9122688607484943,
+          "decode_ms_per_token": 2.3195446440542122,
+          "total_ms": 1.992334605853663
+        },
+        "positions_ratio": 14.481012658227849,
+        "pair_max_abs": 0.0,
+        "pair_max_tolerance_fraction": 0.0
+      },
+      {
+        "prompt": 64,
+        "backend": "CUDA-naive/recompute",
+        "runs": 10,
+        "cache_bytes": 0,
+        "processed_positions": 1144,
+        "prefill_ms": {
+          "median": 32.4399135,
+          "p05": 21.02088565,
+          "p95": 35.49098715,
+          "minimum": 19.805725,
+          "maximum": 35.49759
+        },
+        "decode_ms_per_token": {
+          "median": 18.256925433333333,
+          "p05": 16.665458533333332,
+          "p95": 21.302054479999995,
+          "minimum": 16.529677333333332,
+          "maximum": 23.140157600000002
+        },
+        "total_ms": {
+          "median": 306.0683295,
+          "p05": 284.74507625,
+          "p95": 351.96875414999994,
+          "minimum": 283.322291,
+          "maximum": 382.599954
+        },
+        "decode_tokens_s": {
+          "median": 54.77374453928491,
+          "p05": 47.38345361399583,
+          "p95": 60.009209494165006,
+          "minimum": 43.2149174299487,
+          "maximum": 60.497248665793684
+        }
+      },
+      {
+        "prompt": 64,
+        "backend": "CUDA-opt/cache",
+        "runs": 10,
+        "cache_bytes": 3164160,
+        "processed_positions": 79,
+        "prefill_ms": {
+          "median": 1.292855,
+          "p05": 1.2862103,
+          "p95": 2.449103349999998,
+          "minimum": 1.285016,
+          "maximum": 3.296767
+        },
+        "decode_ms_per_token": {
+          "median": 0.5006128,
+          "p05": 0.49835883666666664,
+          "p95": 0.6126526566666666,
+          "minimum": 0.49807446666666666,
+          "maximum": 0.6777966666666667
+        },
+        "total_ms": {
+          "median": 8.799625,
+          "p05": 8.7622494,
+          "p95": 11.638893199999995,
+          "minimum": 8.756133,
+          "maximum": 13.463716999999999
+        },
+        "decode_tokens_s": {
+          "median": 1997.5645567846545,
+          "p05": 1655.679467062215,
+          "p95": 2006.5870700574164,
+          "minimum": 1475.3687192324148,
+          "maximum": 2007.7319094320167
+        },
+        "speedup_vs_recompute": {
+          "prefill_ms": 1.0171515753893514,
+          "decode_ms_per_token": 2.7681970976371364,
+          "total_ms": 2.510758128897538
+        },
+        "positions_ratio": 14.481012658227849,
+        "pair_max_abs": 5.125999450683594e-06,
+        "pair_max_tolerance_fraction": 0.004631773209059223
+      },
+      {
+        "prompt": 64,
+        "backend": "CUDA-opt/recompute",
+        "runs": 10,
+        "cache_bytes": 0,
+        "processed_positions": 1144,
+        "prefill_ms": {
+          "median": 1.3150295,
+          "p05": 1.290092,
+          "p95": 1.6696222499999995,
+          "minimum": 1.28768,
+          "maximum": 1.857027
+        },
+        "decode_ms_per_token": {
+          "median": 1.3857949,
+          "p05": 1.3780385533333332,
+          "p95": 1.762031463333333,
+          "minimum": 1.3754653333333333,
+          "maximum": 1.9751967333333333
+        },
+        "total_ms": {
+          "median": 22.09373,
+          "p05": 22.01596665,
+          "p95": 28.10009419999999,
+          "minimum": 22.001189999999998,
+          "maximum": 31.484977999999998
+        },
+        "decode_tokens_s": {
+          "median": 721.6075305152839,
+          "p05": 578.1543469135232,
+          "p95": 725.6721936522556,
+          "minimum": 506.27868258591354,
+          "maximum": 727.0266838180339
+        }
+      },
+      {
+        "prompt": 128,
+        "backend": "CPU-seq/cache",
+        "runs": 10,
+        "cache_bytes": 3164160,
+        "processed_positions": 143,
+        "prefill_ms": {
+          "median": 764.6813755000001,
+          "p05": 753.71825165,
+          "p95": 831.6049529,
+          "minimum": 751.180028,
+          "maximum": 865.0082
+        },
+        "decode_ms_per_token": {
+          "median": 7.029777966666666,
+          "p05": 6.873374373333333,
+          "p95": 7.236080156666667,
+          "minimum": 6.8629017333333335,
+          "maximum": 7.253555666666667
+        },
+        "total_ms": {
+          "median": 870.9643120000001,
+          "p05": 859.67868945,
+          "p95": 938.3945673999999,
+          "minimum": 855.483987,
+          "maximum": 970.150225
+        },
+        "decode_tokens_s": {
+          "median": 142.25319087310362,
+          "p05": 138.19735420419028,
+          "p95": 145.48935968629735,
+          "minimum": 137.86342119016848,
+          "maximum": 145.7109600073345
+        },
+        "speedup_vs_recompute": {
+          "prefill_ms": 0.9955673864846208,
+          "decode_ms_per_token": 118.75984234381156,
+          "total_ms": 15.250854733069707
+        },
+        "positions_ratio": 15.160839160839162,
+        "pair_max_abs": 0.0,
+        "pair_max_tolerance_fraction": 0.0
+      },
+      {
+        "prompt": 128,
+        "backend": "CPU-seq/recompute",
+        "runs": 10,
+        "cache_bytes": 0,
+        "processed_positions": 2168,
+        "prefill_ms": {
+          "median": 761.2918385,
+          "p05": 750.96515825,
+          "p95": 861.8599849499999,
+          "minimum": 748.555262,
+          "maximum": 877.0572
+        },
+        "decode_ms_per_token": {
+          "median": 834.8553230333334,
+          "p05": 821.46230276,
+          "p95": 839.45929126,
+          "minimum": 819.2316367999999,
+          "maximum": 840.0227391999999
+        },
+        "total_ms": {
+          "median": 13282.950200000001,
+          "p05": 13113.11846045,
+          "p95": 13403.10990625,
+          "minimum": 13037.029814,
+          "maximum": 13441.786747
+        },
+        "decode_tokens_s": {
+          "median": 1.1978138629129396,
+          "p05": 1.1912436506715225,
+          "p95": 1.2173522799026522,
+          "minimum": 1.190443964591191,
+          "maximum": 1.2206559843148872
+        }
+      },
+      {
+        "prompt": 128,
+        "backend": "CPU-MT2/cache",
+        "runs": 10,
+        "cache_bytes": 3164160,
+        "processed_positions": 143,
+        "prefill_ms": {
+          "median": 474.5605975,
+          "p05": 456.6829537,
+          "p95": 630.8943272999998,
+          "minimum": 455.456755,
+          "maximum": 738.241713
+        },
+        "decode_ms_per_token": {
+          "median": 8.022857066666667,
+          "p05": 7.59091224,
+          "p95": 8.556938766666667,
+          "minimum": 7.5566388,
+          "maximum": 8.791054266666666
+        },
+        "total_ms": {
+          "median": 595.0288785,
+          "p05": 572.962471,
+          "p95": 747.5286104999997,
+          "minimum": 569.948785,
+          "maximum": 851.591295
+        },
+        "decode_tokens_s": {
+          "median": 124.64441673143801,
+          "p05": 116.97189520998396,
+          "p95": 131.73975142748162,
+          "minimum": 113.75199943785279,
+          "maximum": 132.3339683775808
+        },
+        "speedup_vs_recompute": {
+          "prefill_ms": 0.9949651782879003,
+          "decode_ms_per_token": 71.06008851493436,
+          "total_ms": 15.258314427339174
+        },
+        "positions_ratio": 15.160839160839162,
+        "pair_max_abs": 0.0,
+        "pair_max_tolerance_fraction": 0.0
+      },
+      {
+        "prompt": 128,
+        "backend": "CPU-MT2/recompute",
+        "runs": 10,
+        "cache_bytes": 0,
+        "processed_positions": 2168,
+        "prefill_ms": {
+          "median": 472.1712695,
+          "p05": 459.53928064999997,
+          "p95": 685.8550453499996,
+          "minimum": 458.181452,
+          "maximum": 846.551475
+        },
+        "decode_ms_per_token": {
+          "median": 570.1049333,
+          "p05": 500.9843965,
+          "p95": 593.1819676033333,
+          "minimum": 500.88740440000004,
+          "maximum": 598.3014403333333
+        },
+        "total_ms": {
+          "median": 9079.1377215,
+          "p05": 7988.677048550001,
+          "p95": 9372.8773834,
+          "minimum": 7974.509915000001,
+          "maximum": 9446.752816
+        },
+        "decode_tokens_s": {
+          "median": 1.7542173704484054,
+          "p05": 1.6859771137847883,
+          "p95": 1.9960702424981216,
+          "minimum": 1.6713982828503091,
+          "maximum": 1.9964566711312575
+        }
+      },
+      {
+        "prompt": 128,
+        "backend": "CUDA-naive/cache",
+        "runs": 10,
+        "cache_bytes": 3164160,
+        "processed_positions": 143,
+        "prefill_ms": {
+          "median": 65.4987445,
+          "p05": 65.36588010000001,
+          "p95": 67.11346035,
+          "minimum": 65.36571,
+          "maximum": 67.847328
+        },
+        "decode_ms_per_token": {
+          "median": 7.428086499999999,
+          "p05": 7.0001168966666665,
+          "p95": 8.301978870000001,
+          "minimum": 6.935078666666667,
+          "maximum": 8.5076034
+        },
+        "total_ms": {
+          "median": 176.8714245,
+          "p05": 170.44012519999998,
+          "p95": 191.22670315,
+          "minimum": 169.52369299999998,
+          "maximum": 193.83056200000001
+        },
+        "decode_tokens_s": {
+          "median": 134.67069828979697,
+          "p05": 120.54409186544167,
+          "p95": 142.8697998090144,
+          "minimum": 117.54191550584034,
+          "maximum": 144.1944710456541
+        },
+        "speedup_vs_recompute": {
+          "prefill_ms": 0.74322948281856,
+          "decode_ms_per_token": 3.8723086400963878,
+          "total_ms": 2.718302701293617
+        },
+        "positions_ratio": 15.160839160839162,
+        "pair_max_abs": 0.0,
+        "pair_max_tolerance_fraction": 0.0
+      },
+      {
+        "prompt": 128,
+        "backend": "CUDA-naive/recompute",
+        "runs": 10,
+        "cache_bytes": 0,
+        "processed_positions": 2168,
+        "prefill_ms": {
+          "median": 48.680598,
+          "p05": 32.98571455,
+          "p95": 65.39102305,
+          "minimum": 32.613889,
+          "maximum": 65.520412
+        },
+        "decode_ms_per_token": {
+          "median": 28.763843533333333,
+          "p05": 28.10613621,
+          "p95": 31.583993519999996,
+          "minimum": 27.9808758,
+          "maximum": 33.2966628
+        },
+        "total_ms": {
+          "median": 480.790071,
+          "p05": 458.17918415,
+          "p95": 531.30467275,
+          "minimum": 456.50237300000003,
+          "maximum": 564.970354
+        },
+        "decode_tokens_s": {
+          "median": 34.76653497269464,
+          "p05": 31.77720359833908,
+          "p95": 35.58028200706832,
+          "minimum": 30.033039827643027,
+          "maximum": 35.738695498587646
+        }
+      },
+      {
+        "prompt": 128,
+        "backend": "CUDA-opt/cache",
+        "runs": 10,
+        "cache_bytes": 3164160,
+        "processed_positions": 143,
+        "prefill_ms": {
+          "median": 2.380917,
+          "p05": 2.3782089,
+          "p95": 2.981597949999999,
+          "minimum": 2.377209,
+          "maximum": 3.43711
+        },
+        "decode_ms_per_token": {
+          "median": 0.6788854,
+          "p05": 0.6739942533333333,
+          "p95": 0.8245818866666665,
+          "minimum": 0.6733323333333333,
+          "maximum": 0.8767742666666667
+        },
+        "total_ms": {
+          "median": 12.565787,
+          "p05": 12.48986365,
+          "p95": 15.350326249999997,
+          "minimum": 12.479893,
+          "maximum": 16.588724
+        },
+        "decode_tokens_s": {
+          "median": 1473.0067188471594,
+          "p05": 1218.788924068213,
+          "p95": 1483.6939241277794,
+          "minimum": 1140.5444229126554,
+          "maximum": 1485.150720520872
+        },
+        "speedup_vs_recompute": {
+          "prefill_ms": 1.0080540396830295,
+          "decode_ms_per_token": 3.9843969738240554,
+          "total_ms": 3.419151701361801
+        },
+        "positions_ratio": 15.160839160839162,
+        "pair_max_abs": 6.67572021484375e-06,
+        "pair_max_tolerance_fraction": 0.00430518262189206
+      },
+      {
+        "prompt": 128,
+        "backend": "CUDA-opt/recompute",
+        "runs": 10,
+        "cache_bytes": 0,
+        "processed_positions": 2168,
+        "prefill_ms": {
+          "median": 2.400093,
+          "p05": 2.38283805,
+          "p95": 3.011433449999999,
+          "minimum": 2.379954,
+          "maximum": 3.441723
+        },
+        "decode_ms_per_token": {
+          "median": 2.704948933333333,
+          "p05": 2.662941276666667,
+          "p95": 3.3009333699999988,
+          "minimum": 2.647719066666667,
+          "maximum": 3.7335334
+        },
+        "total_ms": {
+          "median": 42.964332,
+          "p05": 42.33819305,
+          "p95": 52.52543399999998,
+          "minimum": 42.10409,
+          "maximum": 59.444724
+        },
+        "decode_tokens_s": {
+          "median": 369.69507000216146,
+          "p05": 309.6394846529791,
+          "p95": 375.53959500612063,
+          "minimum": 267.8427893533777,
+          "maximum": 377.6835739823958
+        }
+      },
+      {
+        "prompt": 192,
+        "backend": "CPU-seq/cache",
+        "runs": 10,
+        "cache_bytes": 3164160,
+        "processed_positions": 207,
+        "prefill_ms": {
+          "median": 1165.0302565,
+          "p05": 1139.6630083999999,
+          "p95": 1265.61378505,
+          "minimum": 1138.3997,
+          "maximum": 1276.274452
+        },
+        "decode_ms_per_token": {
+          "median": 7.367312633333333,
+          "p05": 7.111920296666666,
+          "p95": 7.88267196,
+          "minimum": 7.016645666666666,
+          "maximum": 7.9440018
+        },
+        "total_ms": {
+          "median": 1276.897617,
+          "p05": 1247.32190475,
+          "p95": 1378.6320550500002,
+          "minimum": 1243.649385,
+          "maximum": 1393.0504380000002
+        },
+        "decode_tokens_s": {
+          "median": 135.73480184685405,
+          "p05": 126.86994007390089,
+          "p95": 140.6397571519988,
+          "minimum": 125.88113965432385,
+          "maximum": 142.51824126599524
+        },
+        "speedup_vs_recompute": {
+          "prefill_ms": 1.00732028069865,
+          "decode_ms_per_token": 166.91879694856985,
+          "total_ms": 15.382586878145924
+        },
+        "positions_ratio": 15.420289855072463,
+        "pair_max_abs": 0.0,
+        "pair_max_tolerance_fraction": 0.0
+      },
+      {
+        "prompt": 192,
+        "backend": "CPU-seq/recompute",
+        "runs": 10,
+        "cache_bytes": 0,
+        "processed_positions": 3192,
+        "prefill_ms": {
+          "median": 1173.5586050000002,
+          "p05": 1134.998992,
+          "p95": 1266.15464275,
+          "minimum": 1133.896492,
+          "maximum": 1275.674206
+        },
+        "decode_ms_per_token": {
+          "median": 1229.7429615,
+          "p05": 1209.02337676,
+          "p95": 1247.9343807033333,
+          "minimum": 1208.4100126,
+          "maximum": 1253.1207045333333
+        },
+        "total_ms": {
+          "median": 19641.988528,
+          "p05": 19286.3991231,
+          "p95": 19889.05669115,
+          "minimum": 19262.496681,
+          "maximum": 19996.424312
+        },
+        "decode_tokens_s": {
+          "median": 0.8131784039886616,
+          "p05": 0.8013411164175619,
+          "p95": 0.8271141267877575,
+          "minimum": 0.7980077229450961,
+          "maximum": 0.8275336926813543
+        }
+      },
+      {
+        "prompt": 192,
+        "backend": "CPU-MT2/cache",
+        "runs": 10,
+        "cache_bytes": 3164160,
+        "processed_positions": 207,
+        "prefill_ms": {
+          "median": 700.695744,
+          "p05": 690.69446885,
+          "p95": 1022.4995500999994,
+          "minimum": 689.194055,
+          "maximum": 1273.506311
+        },
+        "decode_ms_per_token": {
+          "median": 8.1236557,
+          "p05": 7.93342843,
+          "p95": 8.46621403,
+          "minimum": 7.8496672,
+          "maximum": 8.605315
+        },
+        "total_ms": {
+          "median": 823.5950455,
+          "p05": 810.1772747,
+          "p95": 1146.0685270999995,
+          "minimum": 806.939063,
+          "maximum": 1396.4445770000002
+        },
+        "decode_tokens_s": {
+          "median": 123.09779991188199,
+          "p05": 118.15567772808551,
+          "p95": 126.0660446455692,
+          "minimum": 116.20725098383966,
+          "maximum": 127.39393588558761
+        },
+        "speedup_vs_recompute": {
+          "prefill_ms": 1.0145593869912246,
+          "decode_ms_per_token": 100.9925604470575,
+          "total_ms": 15.862284765286388
+        },
+        "positions_ratio": 15.420289855072463,
+        "pair_max_abs": 0.0,
+        "pair_max_tolerance_fraction": 0.0
+      },
+      {
+        "prompt": 192,
+        "backend": "CPU-MT2/recompute",
+        "runs": 10,
+        "cache_bytes": 0,
+        "processed_positions": 3192,
+        "prefill_ms": {
+          "median": 710.8974445,
+          "p05": 690.6480096,
+          "p95": 975.7960243999999,
+          "minimum": 690.064473,
+          "maximum": 1042.05068
+        },
+        "decode_ms_per_token": {
+          "median": 820.4287893333333,
+          "p05": 807.62276179,
+          "p95": 832.1277612433333,
+          "minimum": 801.2739874,
+          "maximum": 834.2786761333333
+        },
+        "total_ms": {
+          "median": 13064.099143,
+          "p05": 12949.8015135,
+          "p95": 13226.0279906,
+          "minimum": 12922.096845,
+          "maximum": 13276.093781
+        },
+        "decode_tokens_s": {
+          "median": 1.2188780242512438,
+          "p05": 1.2017483582111579,
+          "p95": 1.2382952166994001,
+          "minimum": 1.1986402488851116,
+          "maximum": 1.2480125596549474
+        }
+      },
+      {
+        "prompt": 192,
+        "backend": "CUDA-naive/cache",
+        "runs": 10,
+        "cache_bytes": 3164160,
+        "processed_positions": 207,
+        "prefill_ms": {
+          "median": 98.4955145,
+          "p05": 97.90752845,
+          "p95": 99.94576195,
+          "minimum": 97.784732,
+          "maximum": 99.951796
+        },
+        "decode_ms_per_token": {
+          "median": 7.125303166666667,
+          "p05": 6.451323526666666,
+          "p95": 8.251985796666666,
+          "minimum": 6.350174866666666,
+          "maximum": 8.310286266666667
+        },
+        "total_ms": {
+          "median": 205.24200000000002,
+          "p05": 195.38033489999998,
+          "p95": 222.95242050000002,
+          "minimum": 193.998564,
+          "maximum": 223.200402
+        },
+        "decode_tokens_s": {
+          "median": 140.3989647449833,
+          "p05": 121.1903572037764,
+          "p95": 155.05337668485083,
+          "minimum": 120.33279816257271,
+          "maximum": 157.47597837804426
+        },
+        "speedup_vs_recompute": {
+          "prefill_ms": 0.7022165004275398,
+          "decode_ms_per_token": 5.630354016047832,
+          "total_ms": 3.2627218892819205
+        },
+        "positions_ratio": 15.420289855072463,
+        "pair_max_abs": 0.0,
+        "pair_max_tolerance_fraction": 0.0
+      },
+      {
+        "prompt": 192,
+        "backend": "CUDA-naive/recompute",
+        "runs": 10,
+        "cache_bytes": 0,
+        "processed_positions": 3192,
+        "prefill_ms": {
+          "median": 69.1651755,
+          "p05": 45.39157755,
+          "p95": 91.27988814999998,
+          "minimum": 44.587644,
+          "maximum": 98.815261
+        },
+        "decode_ms_per_token": {
+          "median": 40.1179793,
+          "p05": 39.36708467333333,
+          "p95": 44.312981629999996,
+          "minimum": 39.22802033333333,
+          "maximum": 45.9917624
+        },
+        "total_ms": {
+          "median": 669.647566,
+          "p05": 643.6137646999999,
+          "p95": 744.4495037499998,
+          "minimum": 641.054765,
+          "maximum": 788.691697
+        },
+        "decode_tokens_s": {
+          "median": 24.926615165743407,
+          "p05": 22.60674367128947,
+          "p95": 25.402318921018484,
+          "minimum": 21.74302413773124,
+          "maximum": 25.491982299964988
+        }
+      },
+      {
+        "prompt": 192,
+        "backend": "CUDA-opt/cache",
+        "runs": 10,
+        "cache_bytes": 3164160,
+        "processed_positions": 207,
+        "prefill_ms": {
+          "median": 3.637366,
+          "p05": 3.6228143999999998,
+          "p95": 6.585281999999994,
+          "minimum": 3.622368,
+          "maximum": 8.965125
+        },
+        "decode_ms_per_token": {
+          "median": 0.8378465666666667,
+          "p05": 0.8355517499999999,
+          "p95": 1.228160646666666,
+          "minimum": 0.8350422,
+          "maximum": 1.5350676666666667
+        },
+        "total_ms": {
+          "median": 16.200681000000003,
+          "p05": 16.156971300000002,
+          "p95": 25.000132149999985,
+          "minimum": 16.148001,
+          "maximum": 31.99114
+        },
+        "decode_tokens_s": {
+          "median": 1193.5363195573605,
+          "p05": 885.8080193365512,
+          "p95": 1196.814505485532,
+          "minimum": 651.4370810580988,
+          "maximum": 1197.5442678226323
+        },
+        "speedup_vs_recompute": {
+          "prefill_ms": 1.057119217587672,
+          "decode_ms_per_token": 5.2720661225283205,
+          "total_ms": 4.324880108434947
+        },
+        "positions_ratio": 15.420289855072463,
+        "pair_max_abs": 4.5299530029296875e-06,
+        "pair_max_tolerance_fraction": 0.0037999276151498514
+      },
+      {
+        "prompt": 192,
+        "backend": "CUDA-opt/recompute",
+        "runs": 10,
+        "cache_bytes": 0,
+        "processed_positions": 3192,
+        "prefill_ms": {
+          "median": 3.8451295,
+          "p05": 3.8072181499999997,
+          "p95": 6.811628449999994,
+          "minimum": 3.797792,
+          "maximum": 9.144212
+        },
+        "decode_ms_per_token": {
+          "median": 4.417182499999999,
+          "p05": 4.342053333333333,
+          "p95": 5.342361746666665,
+          "minimum": 4.3404327333333335,
+          "maximum": 6.010208666666667
+        },
+        "total_ms": {
+          "median": 70.066003,
+          "p05": 68.9727002,
+          "p95": 86.93992079999997,
+          "minimum": 68.93897000000001,
+          "maximum": 99.297342
+        },
+        "decode_tokens_s": {
+          "median": 226.3899522063296,
+          "p05": 190.9342137902875,
+          "p95": 230.30582387568114,
+          "minimum": 166.38357425859755,
+          "maximum": 230.39177460815696
+        }
+      }
+    ]
+  },
+  "windows_terminal_medians": {
+    "smoke": [
+      [
+        1,
+        "CPU-seq/cache",
+        0.0296,
+        0.0288,
+        0.1447
+      ],
+      [
+        1,
+        "CPU-seq/recompute",
+        0.0295,
+        0.0597,
+        0.2683
+      ],
+      [
+        1,
+        "CPU-MT2/cache",
+        0.233,
+        0.2221,
+        1.1215
+      ],
+      [
+        1,
+        "CPU-MT2/recompute",
+        0.2366,
+        0.4581,
+        2.0692
+      ],
+      [
+        8,
+        "CPU-seq/cache",
+        0.1192,
+        0.0285,
+        0.233
+      ],
+      [
+        8,
+        "CPU-seq/recompute",
+        0.1175,
+        0.1344,
+        0.6551
+      ],
+      [
+        8,
+        "CPU-MT2/cache",
+        0.5699,
+        0.2647,
+        1.6286
+      ],
+      [
+        8,
+        "CPU-MT2/recompute",
+        0.5921,
+        0.6728,
+        3.2835
+      ]
+    ],
+    "greedy": [
+      [
+        8,
+        "CPU-seq/cache",
+        24.6043,
+        3.3158,
+        187.0785
+      ],
+      [
+        8,
+        "CPU-seq/recompute",
+        25.0443,
+        99.7676,
+        4913.6585
+      ],
+      [
+        8,
+        "CPU-MT2/cache",
+        15.0947,
+        2.7532,
+        150.0006
+      ],
+      [
+        8,
+        "CPU-MT2/recompute",
+        14.8355,
+        56.1792,
+        2767.6157
+      ]
+    ]
+  }
+}
