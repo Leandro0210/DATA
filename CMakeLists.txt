@@ -347,3 +347,7 @@ if(BUILD_TESTING)
 endif()
 add_executable(data_batch_diagnostic src/inference/batch_diagnostic.cpp)
 target_link_libraries(data_batch_diagnostic PRIVATE data_continuous_server data_cpu_cache)
+
+# F09-T04: closed-loop server load and isolated metrics synchronization benchmark.
+add_executable(data_concurrent_benchmark src/server/concurrent_benchmark.cpp)
+target_link_libraries(data_concurrent_benchmark PRIVATE data_continuous_server)
