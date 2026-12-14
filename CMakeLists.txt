@@ -378,3 +378,11 @@ if(USE_CUDA)
   target_compile_definitions(data_scaling_benchmark PRIVATE DATA_SCALE_CUDA=1)
   target_link_libraries(data_scaling_benchmark PRIVATE data_cuda_batch_scaled)
 endif()
+
+# F10-T03A: sampled decode and isolated top-p benchmark.
+add_executable(data_sampled_benchmark src/inference/sampled_benchmark.cpp)
+target_link_libraries(data_sampled_benchmark PRIVATE data_continuous_server data_cpu_cache data_cpu_transformer_mt data_sampling)
+if(USE_CUDA)
+  target_compile_definitions(data_sampled_benchmark PRIVATE DATA_SCALE_CUDA=1)
+  target_link_libraries(data_sampled_benchmark PRIVATE data_cuda_batch_scaled)
+endif()
