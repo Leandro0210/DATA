@@ -351,3 +351,11 @@ target_link_libraries(data_batch_diagnostic PRIVATE data_continuous_server data_
 # F09-T04: closed-loop server load and isolated metrics synchronization benchmark.
 add_executable(data_concurrent_benchmark src/server/concurrent_benchmark.cpp)
 target_link_libraries(data_concurrent_benchmark PRIVATE data_continuous_server)
+
+# F10-T01: same-input cached inference comparison with external Torch baseline.
+add_executable(data_unified_benchmark src/inference/unified_benchmark.cpp)
+target_link_libraries(data_unified_benchmark PRIVATE data_cpu_cache data_cpu_transformer_mt)
+if(USE_CUDA)
+  target_compile_definitions(data_unified_benchmark PRIVATE DATA_CACHE_BENCH_CUDA=1)
+  target_link_libraries(data_unified_benchmark PRIVATE data_cuda_transformer_opt)
+endif()

@@ -1,0 +1,2004 @@
+{
+  "task": "F10-T01",
+  "schema_version": 1,
+  "bundle_members_sha256": {
+    "CMakeLists.txt": "9ad2f3d4eb6ec6169e182159c290e95ce54dee0577e58771b08b44ad2649860c",
+    "artifacts/inference/f03_base_v1/manifest.json": "e7af3cc25785640c53cd1ba6eae8467d1ffb293cdb1d4b3df75bdcadf5a53164",
+    "artifacts/inference/f03_base_v1/tiny_random/config.json": "6a86dd23481f040335ac87048b6c662813c220b10d518fc807c951c8bebba996",
+    "artifacts/inference/f03_base_v1/tiny_random/incremental_reference.json": "bd5b236654415c80a3d53af2d6f54ab7585f041433cdc00216e52c77143027c0",
+    "artifacts/inference/f03_base_v1/tiny_random/reference.json": "0865e4282affb2ebdc5e566952da785f76a33830eadb5364dc18ec98752a5f30",
+    "artifacts/inference/f03_base_v1/tiny_random/weights.bin": "5956f4daa6134435cb09ec264b45774dcaaa8f6fe008f5bdc6e5cbd518698e02",
+    "artifacts/inference/f03_base_v1/tiny_window8/config.json": "f264f1be68c405b31923fc7be1d52cca2fda6906e58ec9e73ea7ad9d4b08161a",
+    "artifacts/inference/f03_base_v1/tiny_window8/incremental_reference.json": "4833d632bb4bac73dc80a19874c29abadc39eefc8b0ce3a3f048073d72d4fafc",
+    "artifacts/inference/f03_base_v1/tiny_window8/reference.json": "5b994491d7e7640510a5bb7e51aedaa6410c458b02f09ace7378c6898a5e444a",
+    "artifacts/inference/f03_base_v1/tiny_window8/weights.bin": "24c49143628272645f366bc77fdb444c89050d51af5ea1a600946a23f97cc61a",
+    "artifacts/inference/f03_base_v1/trained/config.json": "66cb18552cd20ce92f5184b8f95ca9f4fb4944f1d63257a3fc1617d139e97f14",
+    "artifacts/inference/f03_base_v1/trained/generation.json": "340699c90625b5efd3a3806f78ee83aef81eee820504795cd7bee4ae066372aa",
+    "artifacts/inference/f03_base_v1/trained/incremental_reference.json": "844b916760b8634766c41696f92c2dbda4360710866299079be5251c8d27551b",
+    "artifacts/inference/f03_base_v1/trained/reference.json": "5cd9a940ecbea1c1f6d8bab8c7707b35cdf913e48a76b5393f39605b61333ecc",
+    "artifacts/inference/f03_base_v1/trained/weights.bin": "01bf50b1e6af6ef517625fe23d6f5b98406fa9db920557b16b8f3d4984b40b3a",
+    "configs/football_cleaning.json": "fd6bf8bb3b3642c340787ffb08293be0ebb425bbb8bae26360c9dea51c0d8048",
+    "configs/football_cleaning_reviewed.json": "4508c3687886a6ce4d6f1aa52958a275f0f334169fd2777479b28c517aba0c06",
+    "configs/football_sources.json": "910b89472d67863774ba064b7667b00ecb19fbcbcd858e1d8430cd67ba2b6f33",
+    "configs/inference_scaling.json": "f09e59aa450619ce2c9cc21149b10841cf00201c6c232ae88cda98336d070d00",
+    "configs/training_base.json": "4f5a8632cb2ee76f27b5c37bfed445ce7b086eacab8b23e9506bda0f4c2c8197",
+    "docs/evidence/F03_T03_validation.json": "72c41a732fe45cd193a9af4edfd0f7136b98a2bbb6ab0afba433196ae74ee5ea",
+    "docs/evidence/F05_T03_validation.json": "57ea7e5e2d2c40bfe658341d282377de11cbd483ead785594eb625c6d237ca15",
+    "docs/evidence/F06_T01_validation.json": "6b0dfc9f107ef7299c4ed3ca11f34ac9fa2b24690fd2828f161976a2ec51dbc5",
+    "docs/evidence/F06_T02_validation.json": "7e465e9d69a3caff02f1f7548e81b8b873cb4c0c339d7ddfbf8656c37e1d2a4e",
+    "docs/evidence/F06_T03_validation.json": "ef25bcc787eae77e7cc5d0ee663a8a2a3bb4913b6383d05ab31c4b6056e4049a",
+    "docs/evidence/F06_T04_validation.json": "a227d740ab28aa27b83d5c8895cf47743f00db37b1ec060553fece9b099e2f72",
+    "docs/evidence/F07_T01_validation.json": "e7fd0b6c184aa789726b754e057241ff6558671289781b5140d7e02157794813",
+    "docs/evidence/F07_T02_validation.json": "17239f9624d53da411314261065ac27d78c44cdcee45966ec7046b37355e2762",
+    "docs/evidence/F07_T03_validation.json": "bd5349318203ee07f2ed5e8089db92a68e88b1c1094669f2f72f7d55b79ec426",
+    "docs/evidence/F07_T04_validation.json": "c8337fcb199cfbf45db47fc17df6ae06aef7733a4420151d4093048e43d9236a",
+    "docs/evidence/F08_T01_sampling_linux.json": "620c93b7b7538a8b17ae43a3c79448278686466897b8dec9fe91d67abe309295",
+    "docs/evidence/F08_T01_validation.json": "e8065516760a7d8a2e5d4b14286c0c7012c59698c97490bf4bd53651f94692b5",
+    "docs/evidence/F08_T02_validation.json": "998359a9dca5c52aa0b8cec4fd372a39055d2fe5055915ac2771bad44e2f5627",
+    "docs/evidence/F08_T03_validation.json": "906d408b828594b062095595fa11d1b94502efd85e0941a3cdaf429cbad05bb6",
+    "docs/evidence/F09_T01_validation.json": "1a6121289796c1d51e206f5c1b197cd03b92623016a11eeb3c6b36630d120842",
+    "docs/evidence/F09_T02_validation.json": "49f4b3bf1f8bcdbce4d607c70de169775fa669a561d064893dc21924eb757770",
+    "docs/evidence/F09_T03_validation.json": "a62709e598ccdaa5dcff31f550027472352d2b53debe68555ecf7ac5624b5b09",
+    "docs/evidence/F09_T04_validation.json": "81ca2b18871105e3c3302d12ca61e32c43ec9d0070e9df506ba7223f8af63c35",
+    "include/data/batch_backend.hpp": "c706f2cd369051937220dc0d1673bd9d26ee248448e266edd4839f104625e26f",
+    "include/data/bpe.hpp": "dfd0ab0721e363910903a1af50234e539929fb74c52989d1197d2b4f954c5d29",
+    "include/data/bpe_cuda.hpp": "cb0ac2252e5404d11d6a469a40ca226ab9ce3e1735fa8238c1d930913c5550e1",
+    "include/data/bpe_cuda_opt.hpp": "810ff2913e1cafb856110b3d5302a82b8a031d174026f2a633344bfb45fb04a8",
+    "include/data/bpe_mt.hpp": "cc4614378fe8cdda267047704096752e90e46976e472f58f6b1585e27526e8eb",
+    "include/data/config.hpp": "4e57472fec3eb650787844594b4551b5475a45b8b26e5f24e147b101094b8667",
+    "include/data/continuous_server.hpp": "c290c535f61ae091d454ba3ff434fb3692b79bb79d6efe36ff8529b559184449",
+    "include/data/cpu_cache.hpp": "9970a51ea43187d0c39dd1659e9dbc590843ab5d3d72c38a3662e598df4a8e31",
+    "include/data/cpu_ops.hpp": "0b49d67aafee5f393d976ed49071caf9c7893108e7af17094adc270d549d15d2",
+    "include/data/cpu_ops_mt.hpp": "cfbc8e390e6d69e85a987e9ff8bddf8d8ae985b8e2c597f871fa9f7c0d861ea7",
+    "include/data/cpu_transformer.hpp": "896edccac5bf6422ad4e2803de798256656f4ab8e0ea7a319b472e268f9470c8",
+    "include/data/cpu_transformer_mt.hpp": "9205eb1068779d3f094ba15894d74e4c3317cff0473ba4ad07b508c6ba6f3bb6",
+    "include/data/cuda_attention.hpp": "7a301718dfd82613f2afdcc04add69c8b1e537b5aeb5babaa063d40bcfd4d45c",
+    "include/data/cuda_batch.hpp": "2fe1df446532e306baf8c19c9ae3e6c8bce8f1cbc3f2a8de93bce7152e31e5fb",
+    "include/data/cuda_linear_opt.hpp": "bbcb2f7bd7df4cf402843f12b6fd2cea175b39a9a2ebfd2eb95c5c4d11b39e01",
+    "include/data/cuda_norm_attention_opt.hpp": "d267f24bc717e4a987d6fcc2eabec9278ef29b9f24b5c65e479f816d5deb9b83",
+    "include/data/cuda_ops.hpp": "2ba8acdbb2948349fd27f5aecddaee6ce3a72e3c7d5820a9fadd24b245a031fd",
+    "include/data/cuda_transformer.hpp": "426574dd0057cdb391190bf15422074621350916be2fe560766bc7ab6a86f718",
+    "include/data/cuda_transformer_opt.hpp": "c8618b3554231ff1eaf399932e2eb2fb0d221b2dc23f021614872068fa121134",
+    "include/data/generation.hpp": "6435b215c76e6ebaef0592a845738fbcfe8fbc61308fd77d085292a3310a7de1",
+    "include/data/inference_engine.hpp": "3598d83ea335fed7dd8107da3181680c573785d1a2c26eb159dd0335def8062f",
+    "include/data/request_server.hpp": "cd142397bb2fb5e0eca2a26a0aa51df1f6e95a9c4746cfa30aa50fe794071d0a",
+    "include/data/sampling.hpp": "66cc198960317700a17d42bcf1f67c53de2d15e88f6d7eddc7308df428f8ecba",
+    "include/data/thread_pool.hpp": "e6217c78bf181fd1ebb013db134d4d60b362c9da75b12e337be9f3808df7e4d2",
+    "include/data/weights.hpp": "1e43540031c849d90281374791b20eee82afe142f24ee2d0924cfee4d0eb139c",
+    "models/bpe/cpu_seq/merges.tsv": "06fa2360b041dc44f703f641be76f52a8866b2dee01d29236e1ae97d08c04c10",
+    "notebooks/16_inference_server.ipynb": "3f6a83a93e3c0f928383085ef57b1e886f3d19a8cd29eac57f4efc8ee09ea580",
+    "notebooks/17_continuous_batching.ipynb": "4e9da5a4df90574a41dbe654a7a7a4f5e0a96c952bb15010d4730c9fc5d3559f",
+    "notebooks/18_concurrent_benchmarks.ipynb": "e7a31d97a820dedd83bf362ae7e7386b525a825a5fd54f167c36eb168d3fadc9",
+    "notebooks/19_unified_benchmark.ipynb": "9e2fc57f5e2fc95cdd466b6696b8c4ba43f5cd7e06909f953d6026f05ff0f7bf",
+    "reference/upstream/ec2/common/cuda_compat.h": "1d5fa1dafacbbd1eddb42ff6e3b4f7c707ddd50268d909b6f9990a122b92cad8",
+    "reference/upstream/final_project/reference/README.md": "2c2600d7bd58f0f7d96efc87f41b57358f304929bd0238f7b7343660808a23e8",
+    "reference/upstream/final_project/reference/bench_torch.py": "407320710419c003df7534466b02a2d98a7c4396355342a8550d7a9bc3ac48de",
+    "reference/upstream/final_project/reference/export.py": "b14055aaf2159b81ce2265f0c043a1683b27946ddbc56f7317a615db9a01d6eb",
+    "reference/upstream/final_project/reference/model.py": "f54dc8e6a7dee0f6c4409b9dd6998a37922042d6d2c65b1d09dbba3f2d4c8f97",
+    "reference/upstream/final_project/reference/train.py": "4f200e7323e8e35fcc2915d7e9773e7a360628bea6a4dbbf6ca87a08e8897451",
+    "reference/upstream/final_project/server_example/tiny_server.cpp": "c84220151fea10529acbdfea56ca210c2aa78682ac218f159b7753368cb9f53a",
+    "reference/upstream_manifest.json": "a92ded9bb342efcf21cc1515b80e5b21fe2ba9abc8683474644a66d469635c47",
+    "scripts/acquire_football.py": "87d23b97b066b503db2b37c08995b4f6f563bdcbc19e9c3bf69b128c5c71498c",
+    "scripts/audit_cuda_opt_profile.py": "95b04ddc4c0d0c348dc1798f293761aba9f9d79d2acd1248dddc07d51aecdb00",
+    "scripts/benchmark_bpe_cpu.py": "6e72cedde531e7c615b328d4b3545d16707a8f28ffbb46aa48ac011a9cad4390",
+    "scripts/benchmark_bpe_cuda.py": "072869c426ae9583755fd94d4c55fb0b8485b23dd91ed649c7fbd2c51e0ed2fd",
+    "scripts/benchmark_bpe_cuda_opt.py": "db5bc92c806280e478017071d9205abdd25b76dfde8e3d3d29e2d591f3ebac05",
+    "scripts/benchmark_concurrent.py": "927ef8272385274694a3dca9111a6c58441950fe605ecbce68f2f4091f6700fc",
+    "scripts/benchmark_cpu_inference.py": "aa22683872f9decb70f8f894f04d56a056bb2ff34cf8eaa74ecde096901f44f5",
+    "scripts/benchmark_cuda_inference.py": "d73720c814a84da4f36efaa72291e8b37b47292377c569de999312516ced2bd9",
+    "scripts/benchmark_cuda_linear.py": "a957cf08dc9a344419424010bcdb70e1d778d1994afb5c7e22b8a9e933362053",
+    "scripts/benchmark_cuda_norm_attention.py": "ec0d5029266430519bf788eb59c9422fdf0740f6fbda3e939e4df9833394feb5",
+    "scripts/benchmark_cuda_opt_inference.py": "9b5e38a3b9ce6400e9fba9f3e67423a92328fd3722f4e5b550fb0149da944357",
+    "scripts/benchmark_football_cleaning.py": "7795f8125b6df6e48560f9291c294b60f6978ed2a17b8f83b5ff90c7aed1dee7",
+    "scripts/benchmark_kv_cache.py": "e664d2d593295aa5b146f491343685cbae6a1df4cb530cc1740e29a06c75f669",
+    "scripts/benchmark_unified.py": "180f042adcda71112c520acd1d6ad12b4c43df5fdcfc97fd9bedbf82c510ed7b",
+    "scripts/check_cpu_forward_full.py": "81df73c164fadd77947cfa00005138bd049019228bdda21df9d3060bffe77ac5",
+    "scripts/check_f03_t03_logits.py": "cb4063ac69c0b007491bc0ff64c4b8adb15e4bfa2cb8016fba55b68fdadd3ab8",
+    "scripts/clean_football.py": "662fb4438b971b3d46ddcd6cfdf4b88b2ee60b25155848cffa18f266dac0a481",
+    "scripts/environment.py": "39aaad76230d683dd3b902152ef6854edfe5e075c9d9cb20b34276a039cc847b",
+    "scripts/export_bpe_dataset.py": "ef6ebd71a4fa6e7be59deeb1ffde99b1022355206d33aa0313f69887aeccb725",
+    "scripts/export_inference.py": "c8d00fce13bd39cd2f5bfd7414c7249d57aafba765f8549e078c5a432354d2d3",
+    "scripts/generate_cpu_ops_reference.py": "9c6a58fc000972152d927a7e1e004316bfb95a66b271aa084f816f5dc7d06672",
+    "scripts/generate_text.py": "8d318c7d94face846738e6b3cd75bbc5d69e3b626d9ab9b910e7508e34fb183f",
+    "scripts/import_references.py": "52479dd38fb5591f3304b6cdb9b3b9f51055a0c44327844ad3d627d1a77941d2",
+    "scripts/package_bpe_colab.py": "5253604642eed561a06538e87a6c591034d1bb5bd62fc640b137d9693d3f4378",
+    "scripts/package_bpe_opt_colab.py": "7d88203472e451a7f997cd7f84811568a76e53bf7da07177491132fd9d5611a7",
+    "scripts/package_concurrent_colab.py": "6629055bd6b0b8409810260b920f9a3b436a5e29e30c6cb9a104215d27a7ac43",
+    "scripts/package_continuous_colab.py": "239124ab094d5a9252daad2a75c8401528e282850e314cb870ae3b472fa8c7e4",
+    "scripts/package_cuda_attention_colab.py": "0bce426f165158e9551e2642363f434d1591401aa42dcc12ad352f2bc85d11f7",
+    "scripts/package_cuda_benchmark_colab.py": "12ac60429b44b7fcb83ae6ef656c9e5014d18f34835cfe91f5dc8b4274b003b5",
+    "scripts/package_cuda_linear_colab.py": "846a30249343d5acc86242bc6ec2e8042d7cf720e1e89d87033ce33b77368e39",
+    "scripts/package_cuda_norm_attention_colab.py": "b0841b669794d494e5fe46f107d4f49b8471ea1079a46362f76d10c61e41827d",
+    "scripts/package_cuda_ops_colab.py": "7eb4ffe928a7a9b73d6e838e171e465cbd9f8f416b7f1d9ef7c78ce9b6c6a198",
+    "scripts/package_cuda_opt_benchmark_colab.py": "d30a21d13bc35b26cf172c6a0f1b92286468182ce76b1317bd6a79d26192848e",
+    "scripts/package_cuda_transformer_colab.py": "11300d50cb79a252350eda2523e988663b19f197b7e55db5cb29b2b9d195284c",
+    "scripts/package_cuda_transformer_opt_colab.py": "d98abd20747fd4e541c42e096671e90f84089de5ff9f91a226b1f72994c69c4c",
+    "scripts/package_generation_colab.py": "75a50aa6ae0caf9bc2c1a0534b8c501ec4b3dc7e4a5d80eb11560cd4c978f77c",
+    "scripts/package_inference_colab.py": "bc28c2e011fba7ed5a04c4a737d35f8e13d6ea97dda0ba5e764276c6918b46cb",
+    "scripts/package_inference_server_colab.py": "3a029ad19f39439991df3e91bc12e5977920925d129d1f28a10c6accc986c680",
+    "scripts/package_kv_cache_colab.py": "cc8b795eca7c06d22b57729cbfc06565230425db59ad5087d7db2e50d9a8ad98",
+    "scripts/package_training_colab.py": "ed479b891fc6dfab0b4e55540882e980c4d8e3bbc22195e0abca7a70cfad25b1",
+    "scripts/package_training_full_colab.py": "b871aa32460b45e18442f97ca996af6364b5b92cc8e2738ede97b7d89cc75b77",
+    "scripts/package_unified_colab.py": "1717af56fefc4958330f1f8327c8e572d7a2323ef300c1750c119cbd9943b9bd",
+    "scripts/run_concurrent_colab.py": "91fdb77a7e7d580ac45920d6adc3d84c7b5f91dd63d64f778026a89d70a5718f",
+    "scripts/run_continuous_colab.py": "4d5239719f2cf4491b7f1a18853e8dbfca216120a5c08da4d17c0dbdd1f77a80",
+    "scripts/run_cuda_attention_colab.py": "42503e37e80641010fd9ff2256bd9281ea6e3ba3d388c60ffdbacb3602f7b1d1",
+    "scripts/run_cuda_benchmark_colab.py": "c9a66aba9321ae03b9b1aece0b27edaa2e87563ba727aa66c3873652deac839f",
+    "scripts/run_cuda_linear_colab.py": "2cb2b003be8d0934ac0d090659af46709c7c2f74aef118d8d47e587a752dcfe9",
+    "scripts/run_cuda_norm_attention_colab.py": "6043843197d74fddad646026dab190673a5796b2c10f2d318ec1c7aaa0069ff0",
+    "scripts/run_cuda_ops_colab.py": "9895438fbd3e69c0927b0bcf956960694e2d8790a5bd70bbcfafa18b75763c70",
+    "scripts/run_cuda_opt_benchmark_colab.py": "c681142b2436e0539147d9c70a8ae88d4eac2b819e79161ee18c3e112f276336",
+    "scripts/run_cuda_transformer_colab.py": "271f090e9ff27d8d20e3c27bc08646a3be5b8b84ff6c6b443fca8122b4c8faad",
+    "scripts/run_cuda_transformer_opt_colab.py": "3d4ea9be129eab22edd5dda21bda7177044679add532221639c33730986ac2cb",
+    "scripts/run_generation_colab.py": "1be01a6eac1c72ee53db585808c1a2268f2bac363bfda5529e90a2b09e7e3ddd",
+    "scripts/run_inference_server_colab.py": "034147bee829814b98d4246adaff087351865a22bd27b43037e734beaa47d7d0",
+    "scripts/run_kv_cache_colab.py": "e89232c45505304755772950aef5595d1a8087d19e0eb0617754c564270ead9a",
+    "scripts/run_unified_colab.py": "8c870d0bf581fcb0dfadd1f2c05199b2e24a7ec96e47afb52172363fd568dca0",
+    "scripts/split_football.py": "44699d393f2db51f78db1941d3d08cab450258c6e79d8bee3cbe3673c4c0685a",
+    "scripts/torch_fp32_reference.py": "f1c1244ff13977cc2f9689b7cb66c33a4a85cf518f3d0fc701c8e4c1b2ce713e",
+    "scripts/torch_unified_worker.py": "2276f99fc22c306344f4d20b6b61e981d78f91c617c704c3109f4ce88d7810f9",
+    "scripts/train_bpe_cpu.py": "7d83707652712bcf90cd292e16f02288c2cfea0d66a85b44c7ef88ade247c27a",
+    "scripts/train_full_gpu.py": "e053fbba9bbceb5c458ec7ba2894ee1cd9681ca6d7a1a3f9c4bf38d84744dfd3",
+    "scripts/train_transformer.py": "03c4c727627265dbd8a97494f33a1952368af7f088785b30662a53f3bb41ef0a",
+    "scripts/training_data.py": "fd774722a2bfe6eae82259f3557b8bc3b859d2155b5dfc61a3ad47c6724d9f3d",
+    "scripts/use_mingw.sh": "0d82c2988e0d5d1b0f49a99e8d3d7fa0511bd3df727658b46eb88871727e5152",
+    "scripts/verify_continuous.py": "f6e51d24e64f0c2dd70839c91c42e59492c214fd3dc2d3d7997c9a93dcac598d",
+    "scripts/verify_cpu_cache.py": "cdb3274f04065d25a6bc3ff4bbb85cca043e4bd0d2f8c6060f4148b20513bad1",
+    "scripts/verify_cpu_ops.py": "a5d1fdd785bb1cb89a67a552992ccf89329da5992da032394b363cd03b442a62",
+    "scripts/verify_cpu_ops_mt.py": "7e0189775af46e6a849b6942b7a65f28b0ae0c2b3231d1a2bd52532425497d5d",
+    "scripts/verify_cpu_transformer.py": "2d0babdd1a4f199cf9b4cb34050159fcd7654c9fd62da3aa6971fa6515daf0c2",
+    "scripts/verify_cpu_transformer_mt.py": "5abc945531db0f68b268bbac952f0b5dfe1dcdf5dae6363510ca7fd43e99aa17",
+    "scripts/verify_cuda_attention.py": "20c8e18ae0f459acf95fd87a642942388daa3ff851f7b478dfc0ef6cba104508",
+    "scripts/verify_cuda_linear_opt.py": "00965d43eca611d5a9536eb0d23005135f589c1d7086f64acebdea0ab952d555",
+    "scripts/verify_cuda_norm_attention_opt.py": "2532e57b2bebbbaf4dee6c4b8719fd9f5f34e41d1d520e65fefcd77b2091f59e",
+    "scripts/verify_cuda_ops.py": "60bea869f8bb7ee6ac25768eabf0902261bb6d9910cdaa82848df132730b1794",
+    "scripts/verify_cuda_transformer.py": "168970d4f0c3c7dac84e38e6ac14a532cf990a0c017e7b700f841be6dc712d76",
+    "scripts/verify_cuda_transformer_opt.py": "3085a08362e0aa984f1fc414afb70ca17e54b7eaf8d28e7d7699811ec767c055",
+    "scripts/verify_f02_t03_evidence.py": "1e9d7fa2a5257b2aba090ea2e0a4110644688517af07365b1bf9fbb2e245c695",
+    "scripts/verify_f02_t04_evidence.py": "7cfe8adf6ab0ca391afcbeaf996eaebc31e1f2148019bd8bfc63e5eff6e92004",
+    "scripts/verify_f02_t05_evidence.py": "8021e0b4e16fdb0fd83bb633ff28aba83bc0edd8e7b9ac69a98304b7e7cf9569",
+    "scripts/verify_f03_t01_evidence.py": "7633e9d7bc00fc04bd0f195f588bcecf381048b08e1622d4a7b4a67ed34b68f7",
+    "scripts/verify_f03_t02_evidence.py": "b87c54cf3acfc3e39c3388c73f0cec3c99ddefedc4daa3b7b9abb8227c46485c",
+    "scripts/verify_f03_t03_evidence.py": "e6bbb94b12b289fa911045ed685b1a9b8610f609e6564fd02b8af24887301d1c",
+    "scripts/verify_f04_t01_evidence.py": "2b0f65bd818fe147ec101f01b69548cbce2d8b38e0c4c309178dab2601f8b8c9",
+    "scripts/verify_f04_t02_evidence.py": "b0d8d3d3f0b71dbdd6150735e5a27c39c674fa6c9fc3db550e5fdcc075d78703",
+    "scripts/verify_f04_t03_evidence.py": "7a654c4590fa5a8315fac49c15c7c6a57fc79280e99450d5dc42a5c5bd0440a5",
+    "scripts/verify_f04_t04_evidence.py": "80ab815a7a5259d9db71a2f7d9c220808c5b4b1d974752c91f675cfbe6641688",
+    "scripts/verify_f05_t01_evidence.py": "8b7733d304b22c717a6e099720fd8fe47e312eacfef24e0470f909d35eb8fccb",
+    "scripts/verify_f05_t02_evidence.py": "1670b983f0e0f11316f93c993ca47bb29abc5c2cf138b2bac763533944987a49",
+    "scripts/verify_f05_t03_evidence.py": "a0af24bd2f54e5da9431c19d244a5ae8c251da0190e81a54fd0069f8676e5bb9",
+    "scripts/verify_f06_t01_evidence.py": "9187a531c3fe23c5eb000e2417261faa3b8d5865685d1a83f3e74b53597eea36",
+    "scripts/verify_f06_t02_evidence.py": "945b0abbf56bbb44506f1eda7da6974dbf4c49f03a996f76c52894a5a67dacf5",
+    "scripts/verify_f06_t03_evidence.py": "6680552ea8f38021b9089e168aed6e4d968e7436e246663413ef63aa42d2e796",
+    "scripts/verify_f06_t04_evidence.py": "4b9d393fd11aadde3cb97e2433a9acc8ae06df597fa3ec5e7ea9b8b92728aa37",
+    "scripts/verify_f07_t01_evidence.py": "5498a258e62f023d1ced0f468a6a4fb61f748d95ccc69aab8bbe1462e2feade9",
+    "scripts/verify_f07_t02_evidence.py": "99d44084d6507ab08c724417d0bae11a99f474d2bb0f6c044f1c91f45237b264",
+    "scripts/verify_f07_t03_evidence.py": "aa96f10be4ac466dd24fd077b7080faacd73b0495c933093604b943981cd44a5",
+    "scripts/verify_f07_t04_evidence.py": "37992e81f3551e24bc72ba9353f7d6ced0019f12f3d4286c6fed118de7c4fc2e",
+    "scripts/verify_f08_t01_evidence.py": "c599b5541008c9c8b6222048f0d65eb82f8b0ca2b7946b9545ed8bcabc2e1991",
+    "scripts/verify_f08_t02_evidence.py": "270741f9c9008765683eada2fbddf7fe01ad57ca1d729bc8a39ac945b542327a",
+    "scripts/verify_f08_t03_evidence.py": "f701ed16577bdcac6fe8db736432389c7866d00ff8fffed78d97a8be79f17157",
+    "scripts/verify_f09_t01_evidence.py": "e314a40d4f3df35910f2d1e38ef5dc7221278cc68def4205587022624545ff4d",
+    "scripts/verify_generation.py": "46ed22a94e719679539eecd42828ce01474553b9d029e24e7be72627966ba0f0",
+    "scripts/verify_inference_artifacts.py": "b4c21718c220443bfd0d915810a5427785285419525a8aae98ac65f4b63dd317",
+    "scripts/verify_inference_server.py": "82455c47ae2f13c89aea35aa448b39a0db89511fb3e82b19e5470ebc6bb152b6",
+    "scripts/verify_request_server.py": "e5bc2d2e02b2ef06c2d6996a8c05f17824635dc4f64ab2c58bc58da8e8c6ce95",
+    "scripts/verify_sampling.py": "11786230c7c2f07fdccf8ff77f9638917a4d53aa8745ad2838198a4f92d81de2",
+    "scripts/verify_tllm_loader.py": "eac5f56606c4163835d815ad98b2c5bbca900daa08e788c128955c4bb828c2a9",
+    "src/core/config.cpp": "eb45e7adac3615cb7bc4676c5b71da9f27c2c0fcb10386af6f674865615d171f",
+    "src/core/main.cpp": "e4223367a329644d6c1810828df11e7f09dee0dd80e12d5e4608afb6ab94e3d0",
+    "src/inference/batch_diagnostic.cpp": "803ea0a629bb6962344534b5830caea09ae60fbf0f7b33329d2589c0f2417f86",
+    "src/inference/cpu_benchmark.cpp": "45c94d6682c5b64b7333c122951218ac3cef726c7d099653c4d732bcd7b9f2aa",
+    "src/inference/cpu_cache.cpp": "a8f09cdcb0c153b56a3ca80e920f7901e43a771943ddc7e75d79e98a4dd01c22",
+    "src/inference/cpu_cache_cli.cpp": "c7ebc7d50790227a91dce2829db5e64418f49ab187e38e701340c2e8f655f614",
+    "src/inference/cpu_ops.cpp": "bb96e61076ae63880121b1291cf514868dd8b2e26aa6bcd445191887e306be4f",
+    "src/inference/cpu_ops_mt.cpp": "2eca6b19a7daf10b715915835ee3c05d047485b664de7d5b38fe02914658cbb6",
+    "src/inference/cpu_ops_mt_probe.cpp": "f7dbc80d729f5b7c47cd5f1e01fec4f4cdbe8f09c27af7bb3c6f54a4fdc7d626",
+    "src/inference/cpu_ops_probe.cpp": "a8e74888384a0e72e5e6e9a3286c04a4d62a818859bd7deaa42071ca8193a3e0",
+    "src/inference/cpu_transformer.cpp": "af9275ff539b85b02e4aca8535c4d471a010585f90c35b7cd5701f0118b6d1b0",
+    "src/inference/cpu_transformer_cli.cpp": "e280df0492c0b08f9d31320cf55aff329487dd77124541efff93175ec6508a76",
+    "src/inference/cpu_transformer_mt.cpp": "551eaec1a57924abcc0528612a540b29386a9bbb2a7daae616aabfc95e9b8914",
+    "src/inference/cpu_transformer_mt_cli.cpp": "f420188803c8b0d174c73c63e34e37147398b5c747903ff9bd4c76375578df9d",
+    "src/inference/cuda_attention.cu": "3b36cd10cc7fb08dfc20b692b5ccd52b9c44e922ff79a95473f49157464317fd",
+    "src/inference/cuda_attention_probe.cpp": "b8e82dc22b46f25957a8eba4fb114178a981bc118270e956f67d6dc8e6a4968c",
+    "src/inference/cuda_batch.cu": "7fb670bee21683589e9be9791b710d968668c7086db517cb552211c375f62fd3",
+    "src/inference/cuda_benchmark.cpp": "9ec21d74a327a81b5d365f1663871db01b361a5de2a8b387482e054b68469655",
+    "src/inference/cuda_linear_benchmark.cpp": "90c9eaab1871f5a4f75d2aea93738fb56037ff4648474a28023b05bac7fed19e",
+    "src/inference/cuda_linear_opt.cu": "ced719ca4149c9c78f3418889399559313fe2c63ac4b586b324abfa8d5001558",
+    "src/inference/cuda_linear_opt_probe.cpp": "bd753aa007bbead887b5fae68a3d520e6238bb4caf422ad172710983b6b529b7",
+    "src/inference/cuda_norm_attention_benchmark.cpp": "7c455e5a9598e333dce233f88b8a3b68f6335f9d82565f88976542b5576c5152",
+    "src/inference/cuda_norm_attention_opt.cu": "0c0f656b7925760bf4a6d5c66bbbff62b4b6df67d4d9f418c99a27c2afad6953",
+    "src/inference/cuda_norm_attention_opt_probe.cpp": "1674b3dd5319f9c9e682944ffa4d294278250d36d6bae82e4a5e3221af47d313",
+    "src/inference/cuda_ops.cu": "e020c8e725c393e568c7038fcb0aa42c93953cad31835a2acbbb05b981c32f41",
+    "src/inference/cuda_ops_probe.cpp": "5dea3580b7950ae4a11f80beecde1063f93e5ce32bfef1e2c3aad80b6a20c161",
+    "src/inference/cuda_opt_benchmark.cpp": "0a71f0de86d6722d623130dbcaffb6ba007fd4b77f7085a18db31c3b78032f18",
+    "src/inference/cuda_opt_profile.cpp": "c22123e592cbebb86ace28fb22dcb69960a70d33fd1ada9eb6f76b50e2c6374d",
+    "src/inference/cuda_transformer.cu": "2c9f46f27d43588586aa67322b61a9bd71783ac54d3b728f85d53940511420cd",
+    "src/inference/cuda_transformer_cli.cpp": "d760a5ef6385403f3ec8210bcb1cd0af03ff2b882fb942c4aeadae34b2ecf602",
+    "src/inference/cuda_transformer_opt.cu": "910b0c4d7c9fbcc088f03a6e9c3a3a8fdad80b4a6db72011a63f9d0fa113a365",
+    "src/inference/cuda_transformer_opt_cli.cpp": "7d9f7b14db6adbfcee074fe8761ca4b9b47ed164fc1342a3fc1113ea0bc292cb",
+    "src/inference/generate_cli.cpp": "28719e1093fd2455f8e46e40625ce825e00f216302da9dc5d03cb207fc9c3288",
+    "src/inference/generation.cpp": "2b9729c459bb79d06835ec61acd9ee358e1464a79c05e9f6c19a446fcdb088f6",
+    "src/inference/kv_cache_benchmark.cpp": "7d807c815ddb6556e899982e6b27421da6412232092abe149aaa69c06cb1a823",
+    "src/inference/sampling.cpp": "c0ef4cbe8c1995329de81cca510f380aed748abfbd10a4e95dd975cc02ff1dd3",
+    "src/inference/sampling_probe.cpp": "f3cd31ac12d1457a305713f078297d874d0f9f2fddcb69bb833a6f922f113c7f",
+    "src/inference/thread_pool.cpp": "abea428ec77a24e49221c2feea5fedf5699d8f16e5431caf1d3a60228990425d",
+    "src/inference/unified_benchmark.cpp": "9c3cce05190d274c7b6ecb90d07727bd8423b8d7324d97cd809e762eda30a9af",
+    "src/inference/weights.cpp": "5353db449e66be9e9eb0c45b2a25ad2a22dd522e3936d63009603a4c08390c23",
+    "src/inference/weights_cli.cpp": "d6e2291f585711aa37d4457a375cf6090d2edaf34e1ec30e0a04ac5175efc7dc",
+    "src/server/batch_backend.cpp": "a7be4d5c4f60f0504cb905eba72d3f4d4a7533232f007efd78d4d10ec9626fc9",
+    "src/server/concurrent_benchmark.cpp": "ed94f6a30eb1628fdc76237cb717c797d31cdc20063766bb6e2ce47f6497b7ee",
+    "src/server/continuous_probe.cpp": "c7de9248dcb38c0dcd6668d7012fb4a41b65e6e18209ab8f574f8d6bcaef4954",
+    "src/server/continuous_server.cpp": "03204f143ebaa43690c7dc1d0ff71be094b6547da3bd9895c3009cb44cdd9377",
+    "src/server/inference_engine.cpp": "02fda05eb901fa94b332eff598fb390e4527731bc7b9f59405f1919e03fffa68",
+    "src/server/inference_server_probe.cpp": "e5bfa98d2b56681632cbd63729f131f0fb5018889153a7ab4db81eb6c4f768ed",
+    "src/server/request_server.cpp": "ba899e016795d7a42f5efe3a99f7031f4b22ba3fc19571bbb55b468b1376e6e6",
+    "src/tokenizer/bpe.cpp": "3d99348c80cb892980617b729279815d5ea6e387915b5c85b4241827128e4377",
+    "src/tokenizer/bpe_cli.cpp": "9ae8b5adf983c91624ae76b298e4aa7c0e5dd9fff04844cfd3aaf1947fd75080",
+    "src/tokenizer/bpe_codec_cli.cpp": "44ae337ded38abd42d6c475dbdf1cd71545e00f2b2de6154dcf1a582dad801c4",
+    "src/tokenizer/bpe_cuda.cu": "4a2a7dd43b022c86fdb89c975eae5af7e8e80e16f6ee7e0e08566142d98621a6",
+    "src/tokenizer/bpe_cuda_cli.cpp": "bedb2aa2a9e169d3638e13011374b078dcddd2bae2fab48c408c10d39815ea60",
+    "src/tokenizer/bpe_cuda_opt.cu": "a0cf1a4ba8ee180a58ff97e02e6f350cf1c0b662d9aa7f79a9d3beaf67a35378",
+    "src/tokenizer/bpe_cuda_opt_cli.cpp": "dc6f93306fb574a4cadbe85b7fac65cc53d10c0fb40871ac7d7d6e91762b0036",
+    "src/tokenizer/bpe_mt.cpp": "15badcbe59373045d04d93121f068317c72f447046eacc3c8060e3ca3d907b6d",
+    "src/tokenizer/bpe_mt_cli.cpp": "7f562aa10b1c661996b6b2e720edaa618d6f7710188275d72d568cead8a1d4be",
+    "tests/cuda/smoke_impl.hpp": "b15bac2a1b0a68d322b12f04bef9076ef4d6c04efbbcdcbbf6f88b6f69c97c1e",
+    "tests/cuda/test_bpe_cuda.cpp": "5341b434ef07f0eccbd8d2c754df88abc9bf5ed3f804f903d264397acde6253a",
+    "tests/cuda/test_bpe_cuda_opt.cpp": "bd9156993d0a149e17b8159d2e535db8b22f1bfb397205415c6fd6fd24211939",
+    "tests/cuda/test_compat.cpp": "6b3b12f08732baf530b6fd623cb95609cc9fa6d0ece4b8199792e450faf6746e",
+    "tests/cuda/test_cuda.cu": "6b3b12f08732baf530b6fd623cb95609cc9fa6d0ece4b8199792e450faf6746e",
+    "tests/cuda/test_cuda_attention.cpp": "6a967d04e64f562752b930027a31abb2dcce4aea5ccccd1facdd0bac9ff1d134",
+    "tests/cuda/test_cuda_linear_opt.cpp": "4a04f352cc5205e49a6dc701d66fce5b3a5ef2e66d1e4212e998817e6a04526a",
+    "tests/cuda/test_cuda_norm_attention_opt.cpp": "e7626b9eb415b29b7f2865bd340a55a24032aa7c0429d6fac9fdd36530ddae0a",
+    "tests/cuda/test_cuda_ops.cpp": "681a8ad230386a6ae460001769000cb236d9320ad7b6868f734a8a8bc71e596c",
+    "tests/cuda/test_cuda_transformer.cpp": "1e917d297fdbb66b72cf95a0c9375ff9dc6919db081592239991b5569057353d",
+    "tests/cuda/test_cuda_transformer_opt.cpp": "8e7718cdfb5c881ca0e6ce1de28622606190b23e4f6a03a7658b6f9a8263c58c",
+    "tests/fixtures/cpu_ops_reference.json": "de08350c516cf31919c17da2a76d99edb7d0d7a8a288852ed964b6d50f93cf16",
+    "tests/training/test_full_training.py": "8234a06fddcaa224c5f4c8f4639d341f93cce95246d2ceff4c2d312c212bef11",
+    "tests/training/test_inference_export.py": "8291e5dd0bf05d69787bc25b30499de791899fb6a2fb867fab290b5351db604e",
+    "tests/training/test_training_pipeline.py": "210a0954b96f1d456283fd26b65ec3be381389e3972d9d39b34653854e2f1c1c",
+    "tests/unit/test_bpe.cpp": "3b57f85d243d1ab19c832afb07e1136f65990d1d897104d7371a688f28537568",
+    "tests/unit/test_bpe_export.py": "f982f6e88998579a60a09cc36ff40b0772d2729b562d8edeafe1e4252ca74e4c",
+    "tests/unit/test_bpe_mt.cpp": "1bdb32c4d365e589276fd071b347da9a4865f64fb65d38d68f605857c6720ad1",
+    "tests/unit/test_concurrent_benchmark.py": "7ddb4f21f083d8381ddd6915e1dcd7862a29e7cd8405679106f2bb7dbc8d6fce",
+    "tests/unit/test_config.cpp": "37fdd4d3c589352a1bddac3952e36028a04c39d3532ce94c390ed96f5183d994",
+    "tests/unit/test_continuous_reference.py": "a2987c1c33164c092a38688573626188f8ef21815ae519bf4ee8b78e379c1221",
+    "tests/unit/test_continuous_server.cpp": "4addf2d26eed60e4c917864f02b05fb4b3410a473fa7b7dd10cc5c6c4c966815",
+    "tests/unit/test_cpu_benchmark.py": "389d2b1a245d6b8ff953e8256ce8c24211a5ecd15fea8d29de208840cb795232",
+    "tests/unit/test_cpu_cache.cpp": "8ab3303e66455eba6eb85f1a8d87d4a4ef368c059a1412a85a548455eb8557a9",
+    "tests/unit/test_cpu_ops.cpp": "fec535132eb822561326c33acc3abb07fd0ed243b1ba2f01b1e2bdb21141fd96",
+    "tests/unit/test_cpu_ops_mt.cpp": "77aa07ee98e792eb444c1fe0678e5630705743242a4488484ed1f0d6ca941c16",
+    "tests/unit/test_cpu_transformer.cpp": "fdd6b479ab7caee78a363881342251bcff17b79ac923479e13905acc78215d3f",
+    "tests/unit/test_cpu_transformer_mt.cpp": "a9e63eebf8b655991abe41ea9d84535b9d21b4b63df34b8c92cbbbd9d386c5aa",
+    "tests/unit/test_cuda_attention_verifier.py": "124c63c93edd893d0e33610c0833664dbbca16941131abce190c2a1b489b1ecd",
+    "tests/unit/test_cuda_benchmark.py": "bd0858cc67df1827d5e0248ebc1b4c43d503ab8e49b52f4d0149f5b08dae0ac3",
+    "tests/unit/test_cuda_linear_benchmark.py": "d7cbb466f27b66f494f209497565138dec4c15cffcd4db2dac61888be41622da",
+    "tests/unit/test_cuda_norm_attention_benchmark.py": "f13f3df86ca193c32849186d325fd759e30675c0314d7211372994f210dea996",
+    "tests/unit/test_cuda_ops_verifier.py": "eb7e2c47f245c43505a752a9a6911c067ef2272076e4c328f51fb407461b56bb",
+    "tests/unit/test_cuda_opt_benchmark.py": "e97e06c21a4f606ccff9ede463febaf475046d1c06787de19e1635e60a457429",
+    "tests/unit/test_cuda_opt_profile.py": "e3378b5f291f322254a0b7fb5f7d278c6ba302f88c3fa192932c3c738e868d37",
+    "tests/unit/test_cuda_transformer_opt_verifier.py": "d118a0e5c1f3cc0eefc497553a33709cac9378d84273e6b0dee7861af8efe103",
+    "tests/unit/test_cuda_transformer_verifier.py": "4929dda33c5c73bc51d1f39b7830a74c050db53b415a0b7dee6cc1fe04699bb2",
+    "tests/unit/test_football_acquisition.py": "911bb2b9eecbbb1a6d9fe4a626124ecd9efa3b954bc2a73cee23497fa947a3be",
+    "tests/unit/test_football_cleaning.py": "f7e737049e28405118f1e98aeb54489c31fa02a9a4ababccfaf1cd726608e959",
+    "tests/unit/test_football_cleaning_review.py": "7024c473c6f6ac48d2b6204e8ece1a537a70e6f7cefb64be8875d68f811838c9",
+    "tests/unit/test_football_split.py": "f9e0647cd4107ed6b38e003ef4659e65efe8e408209247ac61b371f847b0f6b6",
+    "tests/unit/test_generation.cpp": "b4afb8b4da2925018cd8966c1a54cdd7df97d3f6a1fdc608d7de89e681c38ad9",
+    "tests/unit/test_generation_reference.py": "fd8c0b71f562e29a21e331da3ef7a4d82ec33f4f8046eb8a32692cdc754a5882",
+    "tests/unit/test_inference_server_reference.py": "f7a74e0a162d958a49d2fab62f82bad18445ac481d60c682c7fa2b8d34bccc1a",
+    "tests/unit/test_kv_cache_benchmark.py": "bbd7caf2c917c1a596edf2a16f5c7d7a879a394f088a15e2556dac685cc19b0d",
+    "tests/unit/test_request_server.cpp": "c188852ef10f2f390482a40309174e9ec07e0c246429037c61383dff9053a391",
+    "tests/unit/test_sampling.cpp": "59e88acc6449fd2aaf0b2af394f77984bf6e0f40d17c370b69fdec5d8dd71d37",
+    "tests/unit/test_sampling_reference.py": "e0663709ba52c99516352d1b9e69e8b5cdefcadae5aa8a9274833d452e4bba36",
+    "tests/unit/test_unified_benchmark.py": "ba1dbc843741c82974ab7d51b3716b95edf44f15d355e564804676340efb8b52",
+    "tests/unit/test_weights.cpp": "730f96998f505f6bd863f166666c8a3ade448b196820fe31efe87cd007008546"
+  },
+  "evidence_sha256": {
+    "F10_T01_ColabEvidence.zip": "8806b12184d4e95a9d070d87f663b1e87e7aae83692fcbdc8ea722dd59e911d3",
+    "F10_T01_windows_terminal.txt": "c656116b94cf6744975059361d7b0518eea1fb2fc02af2fea5ada1fdde84aadc",
+    "F10_T01_windows_followup.txt": "afe12258b066233f6260b43b00f0009007c2f6a2bc85b923801ef3ff396b1cd5",
+    "F10_T01_local_checks.json": "b9c0978339021416a5664b80364191f7cf6d5c6f81c9631f245dc6cd2f7aae55",
+    "F10_T01_torch_frozen_linux.json": "3612524f5cf21edea21728eaea4461ed1a6b6d5582bdc5dd13500290d3f36a8d",
+    "F10_T01_unified_linux.json": "1f542418f5aa2ff11b002fef95b7706146367392948c599d29281d886476ef65",
+    "F10_T01_unified_linux.fp32": "94de76d4a7e7981254434a3bdb2a84f46454a2ca452c91cf18120bae8272a070"
+  },
+  "colab_summary": {
+    "groups": [
+      {
+        "prompt": 1,
+        "backend": "CPU-seq",
+        "runs": 10,
+        "prefill_ms": {
+          "median": 6.5473479999999995,
+          "p05": 6.18880605,
+          "p95": 8.673875049999996,
+          "minimum": 6.092601,
+          "maximum": 9.884272
+        },
+        "decode_ms_per_token": {
+          "median": 6.475354333333334,
+          "p05": 6.258204423333334,
+          "p95": 6.944200656666666,
+          "minimum": 6.2467017333333335,
+          "maximum": 7.135156866666667
+        },
+        "total_ms": {
+          "median": 103.744521,
+          "p05": 100.10086445,
+          "p95": 112.07131435,
+          "minimum": 99.793127,
+          "maximum": 114.22185400000001
+        },
+        "prefill_tokens_s": {
+          "median": 152.73610744929567,
+          "p05": 118.19172723836999,
+          "p95": 161.62962751764147,
+          "minimum": 101.17082977886486,
+          "maximum": 164.1335121075547
+        },
+        "decode_tokens_s": {
+          "median": 154.43986291649614,
+          "p05": 144.13908999574812,
+          "p95": 159.7909016277612,
+          "minimum": 140.15108829235456,
+          "maximum": 160.08448020878774
+        },
+        "speedup_vs_seq": {
+          "prefill_ms": 1.0,
+          "decode_ms_per_token": 1.0,
+          "total_ms": 1.0
+        }
+      },
+      {
+        "prompt": 1,
+        "backend": "CPU-MT2",
+        "runs": 10,
+        "prefill_ms": {
+          "median": 7.285145,
+          "p05": 6.945710350000001,
+          "p95": 8.25765205,
+          "minimum": 6.702142,
+          "maximum": 8.354785
+        },
+        "decode_ms_per_token": {
+          "median": 7.4355088,
+          "p05": 7.249271623333333,
+          "p95": 7.658477873333334,
+          "minimum": 7.240411333333333,
+          "maximum": 7.736086733333334
+        },
+        "total_ms": {
+          "median": 118.786374,
+          "p05": 116.02520075,
+          "p95": 123.01087220000001,
+          "minimum": 115.90112900000001,
+          "maximum": 124.18023500000001
+        },
+        "prefill_tokens_s": {
+          "median": 137.26587662273084,
+          "p05": 121.12033496285929,
+          "p95": 144.188794753944,
+          "minimum": 119.69188913897844,
+          "maximum": 149.2060299528121
+        },
+        "decode_tokens_s": {
+          "median": 134.4900834677405,
+          "p05": 130.5906772086111,
+          "p95": 137.94514501375323,
+          "minimum": 129.26432115751615,
+          "maximum": 138.1137001700732
+        },
+        "speedup_vs_seq": {
+          "prefill_ms": 0.8987258318125445,
+          "decode_ms_per_token": 0.8708690296127863,
+          "total_ms": 0.8733705517435865
+        }
+      },
+      {
+        "prompt": 1,
+        "backend": "CUDA-naive",
+        "runs": 10,
+        "prefill_ms": {
+          "median": 4.1659495,
+          "p05": 3.79194105,
+          "p95": 5.2706342,
+          "minimum": 3.788616,
+          "maximum": 5.286917
+        },
+        "decode_ms_per_token": {
+          "median": 4.283974,
+          "p05": 3.7856317966666664,
+          "p95": 5.167944113333333,
+          "minimum": 3.7152616666666662,
+          "maximum": 5.176692533333334
+        },
+        "total_ms": {
+          "median": 68.237716,
+          "p05": 60.65287435,
+          "p95": 82.678037,
+          "minimum": 59.517540999999994,
+          "maximum": 82.73410700000001
+        },
+        "prefill_tokens_s": {
+          "median": 240.04177201209012,
+          "p05": 189.73270296247404,
+          "p95": 263.7174276724844,
+          "minimum": 189.14615077180142,
+          "maximum": 263.9486292619785
+        },
+        "decode_tokens_s": {
+          "median": 233.45483637649784,
+          "p05": 193.50122251039008,
+          "p95": 264.26784789791384,
+          "minimum": 193.17353572013056,
+          "maximum": 269.1600457033758
+        },
+        "speedup_vs_seq": {
+          "prefill_ms": 1.571634029649183,
+          "decode_ms_per_token": 1.5115297929757123,
+          "total_ms": 1.5203398806607185
+        }
+      },
+      {
+        "prompt": 1,
+        "backend": "CUDA-opt",
+        "runs": 10,
+        "prefill_ms": {
+          "median": 0.44861399999999996,
+          "p05": 0.375031,
+          "p95": 0.5183217499999999,
+          "minimum": 0.374527,
+          "maximum": 0.538439
+        },
+        "decode_ms_per_token": {
+          "median": 0.40191543333333335,
+          "p05": 0.3815732133333333,
+          "p95": 0.4949292666666667,
+          "minimum": 0.38139033333333333,
+          "maximum": 0.49525206666666666
+        },
+        "total_ms": {
+          "median": 6.484948,
+          "p05": 6.109163499999999,
+          "p95": 7.91599055,
+          "minimum": 6.1025979999999995,
+          "maximum": 7.919456
+        },
+        "prefill_tokens_s": {
+          "median": 2233.0887756605543,
+          "p05": 1932.8932670487764,
+          "p95": 2666.4521245573883,
+          "minimum": 1857.220595090623,
+          "maximum": 2670.0344701450094
+        },
+        "decode_tokens_s": {
+          "median": 2491.301218293037,
+          "p05": 2020.4917901176932,
+          "p95": 2620.729772902531,
+          "minimum": 2019.1738052313024,
+          "maximum": 2621.985699689994
+        },
+        "speedup_vs_seq": {
+          "prefill_ms": 14.594613632209427,
+          "decode_ms_per_token": 16.111235837920464,
+          "total_ms": 15.99774138512753
+        }
+      },
+      {
+        "prompt": 1,
+        "backend": "Torch-CPU",
+        "runs": 10,
+        "prefill_ms": {
+          "median": 7.199034999999999,
+          "p05": 4.4707481,
+          "p95": 127.55108119999979,
+          "minimum": 4.470407,
+          "maximum": 221.541908
+        },
+        "decode_ms_per_token": {
+          "median": 8.535294933333335,
+          "p05": 4.579677360000001,
+          "p95": 55.659200963333326,
+          "minimum": 4.5732222,
+          "maximum": 58.44729053333333
+        },
+        "total_ms": {
+          "median": 135.236771,
+          "p05": 73.6079409,
+          "p95": 960.8320232499997,
+          "minimum": 73.197621,
+          "maximum": 1098.251266
+        },
+        "prefill_tokens_s": {
+          "median": 149.34416652797503,
+          "p05": 37.990029841778636,
+          "p95": 223.67621363290945,
+          "minimum": 4.513818667662644,
+          "maximum": 223.69327893411048
+        },
+        "decode_tokens_s": {
+          "median": 126.14298782997247,
+          "p05": 18.0223751655179,
+          "p95": 218.35652359172371,
+          "minimum": 17.10943297584831,
+          "maximum": 218.66420573222968
+        },
+        "speedup_vs_seq": {
+          "prefill_ms": 0.9094757839071487,
+          "decode_ms_per_token": 0.7586561898458591,
+          "total_ms": 0.7671324909110704
+        }
+      },
+      {
+        "prompt": 1,
+        "backend": "Torch-GPU",
+        "runs": 10,
+        "prefill_ms": {
+          "median": 5.381663,
+          "p05": 5.1816758499999995,
+          "p95": 5.6116771,
+          "minimum": 5.170528,
+          "maximum": 5.70058
+        },
+        "decode_ms_per_token": {
+          "median": 4.059034133333332,
+          "p05": 4.006481736666666,
+          "p95": 4.226459866666667,
+          "minimum": 3.9970266666666663,
+          "maximum": 4.295099266666667
+        },
+        "total_ms": {
+          "median": 66.249989,
+          "p05": 65.36336645,
+          "p95": 68.9520326,
+          "minimum": 65.125928,
+          "maximum": 70.127069
+        },
+        "prefill_tokens_s": {
+          "median": 185.81618018827228,
+          "p05": 178.25472123596586,
+          "p95": 192.98884827068886,
+          "minimum": 175.4207466608661,
+          "maximum": 193.4038457967929
+        },
+        "decode_tokens_s": {
+          "median": 246.36569772297122,
+          "p05": 236.68120974036842,
+          "p95": 249.59724495650508,
+          "minimum": 232.82348972951172,
+          "maximum": 250.18597157220202
+        },
+        "speedup_vs_seq": {
+          "prefill_ms": 1.2166031206339007,
+          "decode_ms_per_token": 1.5952943780779905,
+          "total_ms": 1.5659552939699357
+        }
+      },
+      {
+        "prompt": 8,
+        "backend": "CPU-seq",
+        "runs": 10,
+        "prefill_ms": {
+          "median": 46.1653315,
+          "p05": 45.4888275,
+          "p95": 46.74315965,
+          "minimum": 45.359538,
+          "maximum": 46.759613
+        },
+        "decode_ms_per_token": {
+          "median": 6.219394666666666,
+          "p05": 6.160301463333333,
+          "p95": 6.335827206666666,
+          "minimum": 6.157890333333333,
+          "maximum": 6.340768866666666
+        },
+        "total_ms": {
+          "median": 139.4598685,
+          "p05": 138.3831066,
+          "p95": 141.02221695,
+          "minimum": 138.241983,
+          "maximum": 141.141399
+        },
+        "prefill_tokens_s": {
+          "median": 173.29024922189095,
+          "p05": 171.14806255004768,
+          "p95": 175.86909528954263,
+          "minimum": 171.0878146061645,
+          "maximum": 176.36863938076266
+        },
+        "decode_tokens_s": {
+          "median": 160.7894406886267,
+          "p05": 157.83270455851374,
+          "p95": 162.3297484986801,
+          "minimum": 157.70958081392718,
+          "maximum": 162.39327852054961
+        },
+        "speedup_vs_seq": {
+          "prefill_ms": 1.0,
+          "decode_ms_per_token": 1.0,
+          "total_ms": 1.0
+        }
+      },
+      {
+        "prompt": 8,
+        "backend": "CPU-MT2",
+        "runs": 10,
+        "prefill_ms": {
+          "median": 41.7573835,
+          "p05": 38.12415285,
+          "p95": 46.7013524,
+          "minimum": 37.861833,
+          "maximum": 47.299334
+        },
+        "decode_ms_per_token": {
+          "median": 7.293637733333334,
+          "p05": 7.2259893066666665,
+          "p95": 7.445316626666667,
+          "minimum": 7.208604666666667,
+          "maximum": 7.460238266666667
+        },
+        "total_ms": {
+          "median": 151.0845995,
+          "p05": 149.59148035,
+          "p95": 155.1149376,
+          "minimum": 149.268019,
+          "maximum": 155.428404
+        },
+        "prefill_tokens_s": {
+          "median": 191.5971377752069,
+          "p05": 171.3356802886524,
+          "p95": 209.85285279171637,
+          "minimum": 169.13557387509937,
+          "maximum": 211.29457731219725
+        },
+        "decode_tokens_s": {
+          "median": 137.10579549265407,
+          "p05": 134.31328197651013,
+          "p95": 138.3903335843394,
+          "minimum": 134.04397611107578,
+          "maximum": 138.7231019373421
+        },
+        "speedup_vs_seq": {
+          "prefill_ms": 1.1055609243332978,
+          "decode_ms_per_token": 0.8527150503023794,
+          "total_ms": 0.9230581340621683
+        }
+      },
+      {
+        "prompt": 8,
+        "backend": "CUDA-naive",
+        "runs": 10,
+        "prefill_ms": {
+          "median": 5.812844,
+          "p05": 5.718097650000001,
+          "p95": 7.0151619499999995,
+          "minimum": 5.690361,
+          "maximum": 7.248914
+        },
+        "decode_ms_per_token": {
+          "median": 4.9128844,
+          "p05": 4.793354389999999,
+          "p95": 5.823742736666666,
+          "minimum": 4.791332,
+          "maximum": 5.985515066666666
+        },
+        "total_ms": {
+          "median": 79.48646,
+          "p05": 77.67647865,
+          "p95": 94.371303,
+          "minimum": 77.665914,
+          "maximum": 97.03164
+        },
+        "prefill_tokens_s": {
+          "median": 1376.2742819725631,
+          "p05": 1141.948277237827,
+          "p95": 1399.1068902010718,
+          "minimum": 1103.6135895666578,
+          "maximum": 1405.886199487168
+        },
+        "decode_tokens_s": {
+          "median": 203.54783700622977,
+          "p05": 171.87398154528344,
+          "p95": 208.62221654981866,
+          "minimum": 167.06999963445085,
+          "maximum": 208.71022922227056
+        },
+        "speedup_vs_seq": {
+          "prefill_ms": 7.941952596697933,
+          "decode_ms_per_token": 1.2659354790979136,
+          "total_ms": 1.7545110009931253
+        }
+      },
+      {
+        "prompt": 8,
+        "backend": "CUDA-opt",
+        "runs": 10,
+        "prefill_ms": {
+          "median": 1.1292900000000001,
+          "p05": 1.10665835,
+          "p95": 1.24877015,
+          "minimum": 1.104974,
+          "maximum": 1.258181
+        },
+        "decode_ms_per_token": {
+          "median": 0.4963923,
+          "p05": 0.4934019233333333,
+          "p95": 0.53964152,
+          "minimum": 0.4933247333333333,
+          "maximum": 0.5454344
+        },
+        "total_ms": {
+          "median": 8.596566500000002,
+          "p05": 8.50770565,
+          "p95": 9.34130165,
+          "minimum": 8.504845,
+          "maximum": 9.418784
+        },
+        "prefill_tokens_s": {
+          "median": 7084.288039912401,
+          "p05": 6406.748493162012,
+          "p95": 7228.990449402537,
+          "minimum": 6358.385637678522,
+          "maximum": 7239.989357215645
+        },
+        "decode_tokens_s": {
+          "median": 2014.5562348448152,
+          "p05": 1853.3436743800996,
+          "p95": 2026.7453015928152,
+          "minimum": 1833.401046945334,
+          "maximum": 2027.0623636547177
+        },
+        "speedup_vs_seq": {
+          "prefill_ms": 40.87996130311966,
+          "decode_ms_per_token": 12.529192468671786,
+          "total_ms": 16.22274061394162
+        }
+      },
+      {
+        "prompt": 8,
+        "backend": "Torch-CPU",
+        "runs": 10,
+        "prefill_ms": {
+          "median": 6.1640735,
+          "p05": 5.8307424,
+          "p95": 13.997403199999985,
+          "minimum": 5.747478,
+          "maximum": 20.02124
+        },
+        "decode_ms_per_token": {
+          "median": 4.632952033333334,
+          "p05": 4.4791566933333335,
+          "p95": 11.188766203333323,
+          "minimum": 4.463234133333333,
+          "maximum": 15.056070133333332
+        },
+        "total_ms": {
+          "median": 75.5439245,
+          "p05": 73.1787482,
+          "p95": 181.56160479999986,
+          "minimum": 72.69599,
+          "maximum": 245.862292
+        },
+        "prefill_tokens_s": {
+          "median": 1297.84330768076,
+          "p05": 762.349083413081,
+          "p95": 1372.3789482148375,
+          "minimum": 399.5756506590002,
+          "maximum": 1391.9148537845642
+        },
+        "decode_tokens_s": {
+          "median": 215.84545951291182,
+          "p05": 106.16733810169839,
+          "p95": 223.25975654676563,
+          "minimum": 66.41839411906389,
+          "maximum": 224.05277655760298
+        },
+        "speedup_vs_seq": {
+          "prefill_ms": 7.489419375028543,
+          "decode_ms_per_token": 1.342425870572183,
+          "total_ms": 1.846076563046443
+        }
+      },
+      {
+        "prompt": 8,
+        "backend": "Torch-GPU",
+        "runs": 10,
+        "prefill_ms": {
+          "median": 4.6949875,
+          "p05": 4.5911372,
+          "p95": 5.4342567,
+          "minimum": 4.585208,
+          "maximum": 5.51907
+        },
+        "decode_ms_per_token": {
+          "median": 4.097032433333333,
+          "p05": 4.04720208,
+          "p95": 4.683951996666666,
+          "minimum": 4.0444776,
+          "maximum": 4.916672466666666
+        },
+        "total_ms": {
+          "median": 66.748467,
+          "p05": 65.30048599999999,
+          "p95": 75.23822574999998,
+          "minimum": 65.265548,
+          "maximum": 78.97788999999999
+        },
+        "prefill_tokens_s": {
+          "median": 1703.9474771780615,
+          "p05": 1472.5823878243134,
+          "p95": 1742.4912291928279,
+          "minimum": 1449.5195748559086,
+          "maximum": 1744.740914697872
+        },
+        "decode_tokens_s": {
+          "median": 244.07918784027044,
+          "p05": 214.14825642795583,
+          "p95": 247.08441387913376,
+          "minimum": 203.38959057770333,
+          "maximum": 247.25072034024868
+        },
+        "speedup_vs_seq": {
+          "prefill_ms": 9.832897638172627,
+          "decode_ms_per_token": 1.5180242694848733,
+          "total_ms": 2.089334403739939
+        }
+      },
+      {
+        "prompt": 32,
+        "backend": "CPU-seq",
+        "runs": 10,
+        "prefill_ms": {
+          "median": 183.635118,
+          "p05": 181.5961742,
+          "p95": 199.0552979,
+          "minimum": 181.266983,
+          "maximum": 201.517256
+        },
+        "decode_ms_per_token": {
+          "median": 6.470464999999999,
+          "p05": 6.36115755,
+          "p95": 7.916398543333332,
+          "minimum": 6.3494718,
+          "maximum": 8.462070133333333
+        },
+        "total_ms": {
+          "median": 281.55496300000004,
+          "p05": 277.33849960000003,
+          "p95": 317.11119699999995,
+          "minimum": 276.898585,
+          "maximum": 328.448308
+        },
+        "prefill_tokens_s": {
+          "median": 174.25903713189336,
+          "p05": 160.78949358750035,
+          "p95": 176.21587356357614,
+          "minimum": 158.79533413257673,
+          "maximum": 176.53518291304047
+        },
+        "decode_tokens_s": {
+          "median": 154.54850542463043,
+          "p05": 127.06944846740399,
+          "p95": 157.20474067198367,
+          "minimum": 118.17439281918188,
+          "maximum": 157.49341543654072
+        },
+        "speedup_vs_seq": {
+          "prefill_ms": 1.0,
+          "decode_ms_per_token": 1.0,
+          "total_ms": 1.0
+        }
+      },
+      {
+        "prompt": 32,
+        "backend": "CPU-MT2",
+        "runs": 10,
+        "prefill_ms": {
+          "median": 133.370802,
+          "p05": 123.40448725,
+          "p95": 218.46477414999998,
+          "minimum": 121.817182,
+          "maximum": 226.237162
+        },
+        "decode_ms_per_token": {
+          "median": 7.4540242,
+          "p05": 7.403918983333334,
+          "p95": 7.514541873333333,
+          "minimum": 7.402109533333333,
+          "maximum": 7.533044733333333
+        },
+        "total_ms": {
+          "median": 244.8272735,
+          "p05": 235.7724942,
+          "p95": 330.11785519999995,
+          "minimum": 234.81285300000002,
+          "maximum": 338.344136
+        },
+        "prefill_tokens_s": {
+          "median": 239.93851324626493,
+          "p05": 146.705468838489,
+          "p95": 259.3621543988958,
+          "minimum": 141.44449000823303,
+          "maximum": 262.68872317207274
+        },
+        "decode_tokens_s": {
+          "median": 134.15572343124757,
+          "p05": 133.07629806951462,
+          "p95": 135.06361634245675,
+          "minimum": 132.74844838967326,
+          "maximum": 135.09662286092623
+        },
+        "speedup_vs_seq": {
+          "prefill_ms": 1.3768764620610139,
+          "decode_ms_per_token": 0.8680499051773939,
+          "total_ms": 1.1500146980152521
+        }
+      },
+      {
+        "prompt": 32,
+        "backend": "CUDA-naive",
+        "runs": 10,
+        "prefill_ms": {
+          "median": 12.8213285,
+          "p05": 10.414043300000001,
+          "p95": 16.002548249999997,
+          "minimum": 10.381097,
+          "maximum": 17.007396
+        },
+        "decode_ms_per_token": {
+          "median": 5.366451866666667,
+          "p05": 4.43681853,
+          "p95": 6.627396703333332,
+          "minimum": 4.4242362,
+          "maximum": 7.051263133333333
+        },
+        "total_ms": {
+          "median": 93.3181065,
+          "p05": 76.9675268,
+          "p95": 115.41349879999999,
+          "minimum": 76.74464,
+          "maximum": 122.776343
+        },
+        "prefill_tokens_s": {
+          "median": 2499.1945505730564,
+          "p05": 2009.5027031038062,
+          "p95": 3072.811419780502,
+          "minimum": 1881.534363050052,
+          "maximum": 3082.5258640777556
+        },
+        "decode_tokens_s": {
+          "median": 186.45862743885363,
+          "p05": 151.65794757595233,
+          "p95": 225.3889395270498,
+          "minimum": 141.81856230449188,
+          "maximum": 226.02771524721035
+        },
+        "speedup_vs_seq": {
+          "prefill_ms": 14.322627955441591,
+          "decode_ms_per_token": 1.2057249670291148,
+          "total_ms": 3.0171525501323804
+        }
+      },
+      {
+        "prompt": 32,
+        "backend": "CUDA-opt",
+        "runs": 10,
+        "prefill_ms": {
+          "median": 1.483781,
+          "p05": 1.2602529500000001,
+          "p95": 1.6619855,
+          "minimum": 1.239773,
+          "maximum": 1.705928
+        },
+        "decode_ms_per_token": {
+          "median": 0.6123186333333334,
+          "p05": 0.5384137333333333,
+          "p95": 0.6753501566666666,
+          "minimum": 0.5378077333333333,
+          "maximum": 0.6850364666666666
+        },
+        "total_ms": {
+          "median": 10.668560500000002,
+          "p05": 9.343709299999999,
+          "p95": 11.775625649999999,
+          "minimum": 9.327088999999999,
+          "maximum": 11.981475
+        },
+        "prefill_tokens_s": {
+          "median": 21568.370160778773,
+          "p05": 19270.641230761878,
+          "p95": 25399.896719420987,
+          "minimum": 18758.118748270736,
+          "maximum": 25811.176723480832
+        },
+        "decode_tokens_s": {
+          "median": 1633.1663663405013,
+          "p05": 1481.0869338407088,
+          "p95": 1857.3106257021,
+          "minimum": 1459.7763019331235,
+          "maximum": 1859.4005590101842
+        },
+        "speedup_vs_seq": {
+          "prefill_ms": 123.76160498078895,
+          "decode_ms_per_token": 10.567153517403437,
+          "total_ms": 26.391092125315314
+        }
+      },
+      {
+        "prompt": 32,
+        "backend": "Torch-CPU",
+        "runs": 10,
+        "prefill_ms": {
+          "median": 11.5204945,
+          "p05": 11.1505023,
+          "p95": 12.28735715,
+          "minimum": 11.093373,
+          "maximum": 12.463367
+        },
+        "decode_ms_per_token": {
+          "median": 4.6257886,
+          "p05": 4.349171946666667,
+          "p95": 5.592339596666665,
+          "minimum": 4.342971666666667,
+          "maximum": 6.284363066666667
+        },
+        "total_ms": {
+          "median": 81.4542845,
+          "p05": 76.76447335,
+          "p95": 95.04829164999997,
+          "minimum": 76.729066,
+          "maximum": 105.485773
+        },
+        "prefill_tokens_s": {
+          "median": 2777.7442619321046,
+          "p05": 2604.958290571176,
+          "p95": 2869.9178449644346,
+          "minimum": 2567.5244899712893,
+          "maximum": 2884.605070072015
+        },
+        "decode_tokens_s": {
+          "median": 216.18151243213134,
+          "p05": 182.3248514997409,
+          "p95": 229.92939702736604,
+          "minimum": 159.1251156866112,
+          "maximum": 230.2570858739964
+        },
+        "speedup_vs_seq": {
+          "prefill_ms": 15.93986421329397,
+          "decode_ms_per_token": 1.398780955965,
+          "total_ms": 3.456601021398697
+        }
+      },
+      {
+        "prompt": 32,
+        "backend": "Torch-GPU",
+        "runs": 10,
+        "prefill_ms": {
+          "median": 4.955817,
+          "p05": 4.7768243,
+          "p95": 5.32280125,
+          "minimum": 4.775162,
+          "maximum": 5.393881
+        },
+        "decode_ms_per_token": {
+          "median": 4.103872333333333,
+          "p05": 4.013462906666667,
+          "p95": 4.628075536666666,
+          "minimum": 4.005197066666667,
+          "maximum": 4.954382866666666
+        },
+        "total_ms": {
+          "median": 66.565476,
+          "p05": 65.0915508,
+          "p95": 74.47471859999999,
+          "minimum": 65.008614,
+          "maximum": 79.09090499999999
+        },
+        "prefill_tokens_s": {
+          "median": 6457.224861339194,
+          "p05": 6013.186526850105,
+          "p95": 6699.012299017954,
+          "minimum": 5932.648495582309,
+          "maximum": 6701.343326153124
+        },
+        "decode_tokens_s": {
+          "median": 243.6779348346506,
+          "p05": 217.41452406302065,
+          "p95": 249.16268199236063,
+          "minimum": 201.8414859957735,
+          "maximum": 249.67560480919158
+        },
+        "speedup_vs_seq": {
+          "prefill_ms": 37.05445903268826,
+          "decode_ms_per_token": 1.576673072269873,
+          "total_ms": 4.229744605146368
+        }
+      },
+      {
+        "prompt": 128,
+        "backend": "CPU-seq",
+        "runs": 10,
+        "prefill_ms": {
+          "median": 746.3458075000001,
+          "p05": 739.7574498500001,
+          "p95": 802.9366671500001,
+          "minimum": 738.969143,
+          "maximum": 812.230406
+        },
+        "decode_ms_per_token": {
+          "median": 6.767719733333333,
+          "p05": 6.485176686666667,
+          "p95": 7.060775423333333,
+          "minimum": 6.425003466666666,
+          "maximum": 7.094307533333334
+        },
+        "total_ms": {
+          "median": 848.768835,
+          "p05": 838.4001594,
+          "p95": 907.3872888999999,
+          "minimum": 835.344195,
+          "maximum": 917.527282
+        },
+        "prefill_tokens_s": {
+          "median": 171.50253311945838,
+          "p05": 159.44098970770077,
+          "p95": 173.02992708885765,
+          "minimum": 157.59075141050556,
+          "maximum": 173.21426911055744
+        },
+        "decode_tokens_s": {
+          "median": 147.76035941168197,
+          "p05": 141.63141234591887,
+          "p95": 154.21399699787003,
+          "minimum": 140.95808439391683,
+          "maximum": 155.64193936829213
+        },
+        "speedup_vs_seq": {
+          "prefill_ms": 1.0,
+          "decode_ms_per_token": 1.0,
+          "total_ms": 1.0
+        }
+      },
+      {
+        "prompt": 128,
+        "backend": "CPU-MT2",
+        "runs": 10,
+        "prefill_ms": {
+          "median": 463.415245,
+          "p05": 452.20330245,
+          "p95": 771.3216767499998,
+          "minimum": 451.766397,
+          "maximum": 838.471471
+        },
+        "decode_ms_per_token": {
+          "median": 7.792650399999999,
+          "p05": 7.655970273333333,
+          "p95": 8.091484406666666,
+          "minimum": 7.654197933333333,
+          "maximum": 8.238650666666667
+        },
+        "total_ms": {
+          "median": 582.8997025,
+          "p05": 567.6598223999999,
+          "p95": 887.8879894999998,
+          "minimum": 567.216108,
+          "maximum": 953.3435179999999
+        },
+        "prefill_tokens_s": {
+          "median": 276.2688521698244,
+          "p05": 167.5314406133264,
+          "p95": 283.05884834079484,
+          "minimum": 152.65874204084878,
+          "maximum": 283.332272718814
+        },
+        "decode_tokens_s": {
+          "median": 128.32623690407067,
+          "p05": 123.63690781507205,
+          "p95": 130.61702564077726,
+          "minimum": 121.37909961954935,
+          "maximum": 130.6472616347026
+        },
+        "speedup_vs_seq": {
+          "prefill_ms": 1.6105335669308851,
+          "decode_ms_per_token": 0.8684747019234089,
+          "total_ms": 1.456114716407837
+        }
+      },
+      {
+        "prompt": 128,
+        "backend": "CUDA-naive",
+        "runs": 10,
+        "prefill_ms": {
+          "median": 45.9165795,
+          "p05": 27.097079100000002,
+          "p95": 66.30376515,
+          "minimum": 26.312262,
+          "maximum": 66.313392
+        },
+        "decode_ms_per_token": {
+          "median": 5.809442633333333,
+          "p05": 3.5777493466666663,
+          "p95": 7.974145873333334,
+          "minimum": 3.4815652666666663,
+          "maximum": 8.060053333333334
+        },
+        "total_ms": {
+          "median": 133.058219,
+          "p05": 80.7633193,
+          "p95": 185.87482595,
+          "minimum": 78.535741,
+          "maximum": 187.21419200000003
+        },
+        "prefill_tokens_s": {
+          "median": 2788.4917582507533,
+          "p05": 1930.5088181424046,
+          "p95": 4728.573473476282,
+          "minimum": 1930.22851251524,
+          "maximum": 4864.652077423066
+        },
+        "decode_tokens_s": {
+          "median": 172.15515387780584,
+          "p05": 125.42311504999812,
+          "p95": 279.7509793852204,
+          "minimum": 124.06865794105579,
+          "maximum": 287.2271301572996
+        },
+        "speedup_vs_seq": {
+          "prefill_ms": 16.254386011048584,
+          "decode_ms_per_token": 1.1649516417464236,
+          "total_ms": 6.378928271991976
+        }
+      },
+      {
+        "prompt": 128,
+        "backend": "CUDA-opt",
+        "runs": 10,
+        "prefill_ms": {
+          "median": 3.4503275,
+          "p05": 2.4451028,
+          "p95": 5.204110749999998,
+          "minimum": 2.439449,
+          "maximum": 5.845966
+        },
+        "decode_ms_per_token": {
+          "median": 0.8816791666666666,
+          "p05": 0.6847044466666667,
+          "p95": 1.1555733333333331,
+          "minimum": 0.6843352666666667,
+          "maximum": 1.2288099333333333
+        },
+        "total_ms": {
+          "median": 16.675514999999997,
+          "p05": 12.732626400000001,
+          "p95": 22.509578549999997,
+          "minimum": 12.704478,
+          "maximum": 24.278115
+        },
+        "prefill_tokens_s": {
+          "median": 37234.090616676185,
+          "p05": 25075.283933253333,
+          "p95": 52349.87912940152,
+          "minimum": 21895.440377176332,
+          "maximum": 52470.86534705173
+        },
+        "decode_tokens_s": {
+          "median": 1136.4584329304475,
+          "p05": 869.7018400728912,
+          "p95": 1460.4846808667521,
+          "minimum": 813.795504799793,
+          "maximum": 1461.272052908959
+        },
+        "speedup_vs_seq": {
+          "prefill_ms": 216.31158419019644,
+          "decode_ms_per_token": 7.675943800418709,
+          "total_ms": 50.899107763688264
+        }
+      },
+      {
+        "prompt": 128,
+        "backend": "Torch-CPU",
+        "runs": 10,
+        "prefill_ms": {
+          "median": 21.3665865,
+          "p05": 20.4151409,
+          "p95": 22.34504875,
+          "minimum": 20.354066,
+          "maximum": 22.391437
+        },
+        "decode_ms_per_token": {
+          "median": 4.879380666666667,
+          "p05": 4.66486478,
+          "p95": 5.955533306666665,
+          "minimum": 4.6536986,
+          "maximum": 6.577499066666666
+        },
+        "total_ms": {
+          "median": 95.06993200000001,
+          "p05": 90.50000195,
+          "p95": 110.38952839999999,
+          "minimum": 90.15954500000001,
+          "maximum": 119.152274
+        },
+        "prefill_tokens_s": {
+          "median": 5990.883835321367,
+          "p05": 5728.368552034987,
+          "p95": 6269.924850507757,
+          "minimum": 5716.470988440805,
+          "maximum": 6288.669792070046
+        },
+        "decode_tokens_s": {
+          "median": 204.94433889146717,
+          "p05": 170.23427516423445,
+          "p95": 214.3699863644106,
+          "minimum": 152.03346893164644,
+          "maximum": 214.8828460871961
+        },
+        "speedup_vs_seq": {
+          "prefill_ms": 34.93051206377771,
+          "decode_ms_per_token": 1.3870038424275428,
+          "total_ms": 8.927836773881356
+        }
+      },
+      {
+        "prompt": 128,
+        "backend": "Torch-GPU",
+        "runs": 10,
+        "prefill_ms": {
+          "median": 4.986814,
+          "p05": 4.84757635,
+          "p95": 6.164271349999998,
+          "minimum": 4.83025,
+          "maximum": 7.021331
+        },
+        "decode_ms_per_token": {
+          "median": 4.084466933333333,
+          "p05": 4.04030487,
+          "p95": 4.632480143333332,
+          "minimum": 4.0400154,
+          "maximum": 4.980410333333333
+        },
+        "total_ms": {
+          "median": 66.235683,
+          "p05": 65.5849265,
+          "p95": 75.41731279999999,
+          "minimum": 65.46898399999999,
+          "maximum": 79.743449
+        },
+        "prefill_tokens_s": {
+          "median": 25668.548570722505,
+          "p05": 21283.725824663325,
+          "p95": 26405.359668218825,
+          "minimum": 18230.161774170738,
+          "maximum": 26499.663578489723
+        },
+        "decode_tokens_s": {
+          "median": 244.83000992927776,
+          "p05": 217.39134891543762,
+          "p95": 247.50607650894335,
+          "minimum": 200.78666878251195,
+          "maximum": 247.52380894389663
+        },
+        "speedup_vs_seq": {
+          "prefill_ms": 149.66385501845468,
+          "decode_ms_per_token": 1.6569407572141115,
+          "total_ms": 12.814374315427532
+        }
+      },
+      {
+        "prompt": 241,
+        "backend": "CPU-seq",
+        "runs": 10,
+        "prefill_ms": {
+          "median": 1425.389664,
+          "p05": 1415.56729345,
+          "p95": 1546.47795435,
+          "minimum": 1412.71,
+          "maximum": 1547.474037
+        },
+        "decode_ms_per_token": {
+          "median": 6.969089666666666,
+          "p05": 6.7613068033333334,
+          "p95": 8.134861089999998,
+          "minimum": 6.682651933333333,
+          "maximum": 8.807060799999999
+        },
+        "total_ms": {
+          "median": 1531.414608,
+          "p05": 1519.177453,
+          "p95": 1666.0015217999999,
+          "minimum": 1516.796143,
+          "maximum": 1677.366432
+        },
+        "prefill_tokens_s": {
+          "median": 169.07761703811676,
+          "p05": 155.8380586929557,
+          "p95": 170.2506130783912,
+          "minimum": 155.73766941331888,
+          "maximum": 170.5941063629478
+        },
+        "decode_tokens_s": {
+          "median": 143.49089704251668,
+          "p05": 123.98175976288002,
+          "p95": 147.92480678513107,
+          "minimum": 113.5452590494209,
+          "maximum": 149.64119184660214
+        },
+        "speedup_vs_seq": {
+          "prefill_ms": 1.0,
+          "decode_ms_per_token": 1.0,
+          "total_ms": 1.0
+        }
+      },
+      {
+        "prompt": 241,
+        "backend": "CPU-MT2",
+        "runs": 10,
+        "prefill_ms": {
+          "median": 870.1064555,
+          "p05": 851.38727625,
+          "p95": 1264.0802856999992,
+          "minimum": 846.256986,
+          "maximum": 1578.815737
+        },
+        "decode_ms_per_token": {
+          "median": 8.134352533333333,
+          "p05": 7.991049563333333,
+          "p95": 8.390815823333334,
+          "minimum": 7.971269933333334,
+          "maximum": 8.463213533333334
+        },
+        "total_ms": {
+          "median": 991.5218175,
+          "p05": 974.84868795,
+          "p95": 1386.9869804999992,
+          "minimum": 967.758429,
+          "maximum": 1703.350683
+        },
+        "prefill_tokens_s": {
+          "median": 276.9783460055507,
+          "p05": 207.27754436797414,
+          "p95": 283.07996641207393,
+          "minimum": 152.64605891117998,
+          "maximum": 284.783468836262
+        },
+        "decode_tokens_s": {
+          "median": 122.93759477519436,
+          "p05": 119.18878851621588,
+          "p95": 125.14094378194592,
+          "minimum": 118.15842718151747,
+          "maximum": 125.45052524420429
+        },
+        "speedup_vs_seq": {
+          "prefill_ms": 1.638178472289245,
+          "decode_ms_per_token": 0.8567479265385171,
+          "total_ms": 1.5445092392028983
+        }
+      },
+      {
+        "prompt": 241,
+        "backend": "CUDA-naive",
+        "runs": 10,
+        "prefill_ms": {
+          "median": 86.315928,
+          "p05": 46.3437591,
+          "p95": 123.75152875,
+          "minimum": 46.228524,
+          "maximum": 123.812119
+        },
+        "decode_ms_per_token": {
+          "median": 5.245430566666666,
+          "p05": 3.6139395366666665,
+          "p95": 8.309272233333333,
+          "minimum": 3.5455980666666664,
+          "maximum": 8.366827533333334
+        },
+        "total_ms": {
+          "median": 166.964942,
+          "p05": 100.55285215,
+          "p95": 248.2537992,
+          "minimum": 99.412495,
+          "maximum": 249.06578100000002
+        },
+        "prefill_tokens_s": {
+          "median": 3289.3471907594862,
+          "p05": 1947.4512602218992,
+          "p95": 5200.307978336597,
+          "minimum": 1946.4976607015344,
+          "maximum": 5213.231553748071
+        },
+        "decode_tokens_s": {
+          "median": 199.98568563759912,
+          "p05": 120.3545516246166,
+          "p95": 276.8268329896605,
+          "minimum": 119.51961433602077,
+          "maximum": 282.03986498112374
+        },
+        "speedup_vs_seq": {
+          "prefill_ms": 16.51363423909432,
+          "decode_ms_per_token": 1.3286020238173393,
+          "total_ms": 9.17207282951651
+        }
+      },
+      {
+        "prompt": 241,
+        "backend": "CUDA-opt",
+        "runs": 10,
+        "prefill_ms": {
+          "median": 8.333194500000001,
+          "p05": 4.973581350000001,
+          "p95": 13.242306,
+          "minimum": 4.972203,
+          "maximum": 13.253655
+        },
+        "decode_ms_per_token": {
+          "median": 1.0658316333333335,
+          "p05": 0.9759158766666667,
+          "p95": 1.8480855433333334,
+          "minimum": 0.9745950666666666,
+          "maximum": 1.8490021333333333
+        },
+        "total_ms": {
+          "median": 25.385252,
+          "p05": 19.6123195,
+          "p95": 40.9528668,
+          "minimum": 19.591129000000002,
+          "maximum": 40.963467
+        },
+        "prefill_tokens_s": {
+          "median": 32240.24994360673,
+          "p05": 18199.26351124534,
+          "p95": 48456.03312017477,
+          "minimum": 18183.663298916414,
+          "maximum": 48469.461122162546
+        },
+        "decode_tokens_s": {
+          "median": 938.2736204468642,
+          "p05": 541.1006564534558,
+          "p95": 1024.6807762776714,
+          "minimum": 540.8322586395429,
+          "maximum": 1026.0671679985246
+        },
+        "speedup_vs_seq": {
+          "prefill_ms": 171.04960936649204,
+          "decode_ms_per_token": 6.538640296189368,
+          "total_ms": 60.326941327980514
+        }
+      },
+      {
+        "prompt": 241,
+        "backend": "Torch-CPU",
+        "runs": 10,
+        "prefill_ms": {
+          "median": 38.577676,
+          "p05": 37.57877405,
+          "p95": 40.38840055,
+          "minimum": 37.526426,
+          "maximum": 40.588876
+        },
+        "decode_ms_per_token": {
+          "median": 5.3954976666666665,
+          "p05": 4.949819216666667,
+          "p95": 6.66970465,
+          "minimum": 4.896233666666666,
+          "maximum": 7.0244242
+        },
+        "total_ms": {
+          "median": 121.043914,
+          "p05": 113.3944162,
+          "p95": 138.44518649999998,
+          "minimum": 112.872445,
+          "maximum": 143.79606900000002
+        },
+        "prefill_tokens_s": {
+          "median": 6247.189481134919,
+          "p05": 5967.2396596923245,
+          "p95": 6413.210050218752,
+          "minimum": 5937.587431590862,
+          "maximum": 6422.141026699425
+        },
+        "decode_tokens_s": {
+          "median": 185.53596359241732,
+          "p05": 150.45804022675605,
+          "p95": 202.05645372518998,
+          "minimum": 142.36042293687217,
+          "maximum": 204.2386185136453
+        },
+        "speedup_vs_seq": {
+          "prefill_ms": 36.94856227212858,
+          "decode_ms_per_token": 1.2916490928578537,
+          "total_ms": 12.65172743835762
+        }
+      },
+      {
+        "prompt": 241,
+        "backend": "Torch-GPU",
+        "runs": 10,
+        "prefill_ms": {
+          "median": 5.0081315,
+          "p05": 4.8913352,
+          "p95": 5.1368579,
+          "minimum": 4.877171,
+          "maximum": 5.164532
+        },
+        "decode_ms_per_token": {
+          "median": 4.074753733333333,
+          "p05": 3.996470303333333,
+          "p95": 4.32333926,
+          "minimum": 3.982258733333333,
+          "maximum": 4.4128796
+        },
+        "total_ms": {
+          "median": 66.141467,
+          "p05": 64.95524544999999,
+          "p95": 69.8299873,
+          "minimum": 64.664473,
+          "maximum": 71.23138900000001
+        },
+        "prefill_tokens_s": {
+          "median": 48123.47375664272,
+          "p05": 46917.505665501005,
+          "p95": 49271.304987253054,
+          "minimum": 46664.44123107379,
+          "maximum": 49413.89178275685
+        },
+        "decode_tokens_s": {
+          "median": 245.41442410426768,
+          "p05": 231.4245781294731,
+          "p95": 250.22466515801185,
+          "minimum": 226.6094003561756,
+          "maximum": 251.11376908525332
+        },
+        "speedup_vs_seq": {
+          "prefill_ms": 284.6150633225186,
+          "decode_ms_per_token": 1.710309413218363,
+          "total_ms": 23.153623248181052
+        }
+      }
+    ],
+    "labels": [
+      "CPU-seq",
+      "CPU-MT2",
+      "CUDA-naive",
+      "CUDA-opt",
+      "Torch-CPU",
+      "Torch-GPU"
+    ],
+    "measured_runs": 300,
+    "warmup_runs": 60,
+    "captured_logits": 491520,
+    "runner_checked_logits": 5898240,
+    "max_abs": {
+      "CPU-seq": 0.0,
+      "CPU-MT2": 0.0,
+      "CUDA-naive": 9.5367431640625e-06,
+      "CUDA-opt": 1.430511474609375e-05,
+      "Torch-CPU": 1.52587890625e-05,
+      "Torch-GPU": 1.621246337890625e-05
+    },
+    "frozen": {
+      "Torch-CPU": {
+        "vectors": 23,
+        "logits": 23552,
+        "max_abs": 1.049041748046875e-05
+      },
+      "Torch-GPU": {
+        "vectors": 23,
+        "logits": 23552,
+        "max_abs": 1.1444091796875e-05
+      }
+    }
+  },
+  "compiled_reason": "ValueError: worker exit 1",
+  "linux_summary": {
+    "groups": [
+      {
+        "prompt": 1,
+        "backend": "CPU-seq",
+        "runs": 2,
+        "prefill_ms": {
+          "median": 0.0366815,
+          "p05": 0.02430335,
+          "p95": 0.049059649999999996,
+          "minimum": 0.022928,
+          "maximum": 0.050435
+        },
+        "decode_ms_per_token": {
+          "median": 0.025218375,
+          "p05": 0.0230899875,
+          "p95": 0.0273467625,
+          "minimum": 0.0228535,
+          "maximum": 0.02758325
+        },
+        "total_ms": {
+          "median": 0.13755499999999998,
+          "p05": 0.1166633,
+          "p95": 0.1584467,
+          "minimum": 0.114342,
+          "maximum": 0.160768
+        },
+        "prefill_tokens_s": {
+          "median": 31721.14744085147,
+          "p05": 21016.865413263295,
+          "p95": 42425.429468439645,
+          "minimum": 19827.500743531276,
+          "maximum": 43614.79413817167
+        },
+        "decode_tokens_s": {
+          "median": 40005.429865547965,
+          "p05": 36629.04035361633,
+          "p95": 43381.8193774796,
+          "minimum": 36253.8859634017,
+          "maximum": 43756.97376769423
+        },
+        "speedup_vs_seq": {
+          "prefill_ms": 1.0,
+          "decode_ms_per_token": 1.0,
+          "total_ms": 1.0
+        }
+      },
+      {
+        "prompt": 1,
+        "backend": "CPU-MT2",
+        "runs": 2,
+        "prefill_ms": {
+          "median": 0.594757,
+          "p05": 0.5839966,
+          "p95": 0.6055174,
+          "minimum": 0.582801,
+          "maximum": 0.606713
+        },
+        "decode_ms_per_token": {
+          "median": 0.706417625,
+          "p05": 0.6520026125,
+          "p95": 0.7608326375000001,
+          "minimum": 0.6459565,
+          "maximum": 0.76687875
+        },
+        "total_ms": {
+          "median": 3.4204275,
+          "p05": 3.21352785,
+          "p95": 3.62732715,
+          "minimum": 3.1905390000000002,
+          "maximum": 3.650316
+        },
+        "prefill_tokens_s": {
+          "median": 1682.0386593799458,
+          "p05": 1651.607056573435,
+          "p95": 1712.4702621864567,
+          "minimum": 1648.2257673727117,
+          "maximum": 1715.85155138718
+        },
+        "decode_tokens_s": {
+          "median": 1426.0394821211871,
+          "p05": 1316.1923414229097,
+          "p95": 1535.8866228194645,
+          "minimum": 1303.9871035675455,
+          "maximum": 1548.0918606748287
+        },
+        "speedup_vs_seq": {
+          "prefill_ms": 0.06167476801450004,
+          "decode_ms_per_token": 0.03569896065376341,
+          "total_ms": 0.04021573326725971
+        }
+      },
+      {
+        "prompt": 1,
+        "backend": "Torch-CPU",
+        "runs": 2,
+        "prefill_ms": {
+          "median": 0.7125680000000001,
+          "p05": 0.6477167,
+          "p95": 0.7774193,
+          "minimum": 0.640511,
+          "maximum": 0.784625
+        },
+        "decode_ms_per_token": {
+          "median": 0.7577892500000001,
+          "p05": 0.653425475,
+          "p95": 0.862153025,
+          "minimum": 0.6418295,
+          "maximum": 0.873749
+        },
+        "total_ms": {
+          "median": 3.743725,
+          "p05": 3.2614186000000003,
+          "p95": 4.2260314,
+          "minimum": 3.2078290000000003,
+          "maximum": 4.279621
+        },
+        "prefill_tokens_s": {
+          "median": 1417.8738109147039,
+          "p05": 1288.8321476997228,
+          "p95": 1546.9154741296852,
+          "minimum": 1274.4941851202805,
+          "maximum": 1561.2534367091275
+        },
+        "decode_tokens_s": {
+          "median": 1351.2698102055153,
+          "p05": 1165.1710783528517,
+          "p95": 1537.368542058179,
+          "minimum": 1144.4934414803336,
+          "maximum": 1558.0461789306971
+        },
+        "speedup_vs_seq": {
+          "prefill_ms": 0.051477894039586386,
+          "decode_ms_per_token": 0.03327887667976288,
+          "total_ms": 0.036742816312629795
+        }
+      },
+      {
+        "prompt": 8,
+        "backend": "CPU-seq",
+        "runs": 2,
+        "prefill_ms": {
+          "median": 0.1291975,
+          "p05": 0.10933315,
+          "p95": 0.14906185,
+          "minimum": 0.107126,
+          "maximum": 0.151269
+        },
+        "decode_ms_per_token": {
+          "median": 0.026386375,
+          "p05": 0.0241450375,
+          "p95": 0.0286277125,
+          "minimum": 0.023896,
+          "maximum": 0.02887675
+        },
+        "total_ms": {
+          "median": 0.234743,
+          "p05": 0.2059133,
+          "p95": 0.2635727,
+          "minimum": 0.20271,
+          "maximum": 0.266776
+        },
+        "prefill_tokens_s": {
+          "median": 63782.167266965174,
+          "p05": 53975.543343518206,
+          "p95": 73588.79119041214,
+          "minimum": 52885.91846313521,
+          "maximum": 74678.41607079514
+        },
+        "decode_tokens_s": {
+          "median": 38238.97194143069,
+          "p05": 34990.83945738252,
+          "p95": 41487.10442547886,
+          "minimum": 34629.93584804384,
+          "maximum": 41848.00803481754
+        },
+        "speedup_vs_seq": {
+          "prefill_ms": 1.0,
+          "decode_ms_per_token": 1.0,
+          "total_ms": 1.0
+        }
+      },
+      {
+        "prompt": 8,
+        "backend": "CPU-MT2",
+        "runs": 2,
+        "prefill_ms": {
+          "median": 2.8114014999999997,
+          "p05": 2.34936445,
+          "p95": 3.27343855,
+          "minimum": 2.298027,
+          "maximum": 3.324776
+        },
+        "decode_ms_per_token": {
+          "median": 0.985036,
+          "p05": 0.8737899250000001,
+          "p95": 1.096282075,
+          "minimum": 0.86142925,
+          "maximum": 1.10864275
+        },
+        "total_ms": {
+          "median": 6.7515455,
+          "p05": 5.84452415,
+          "p95": 7.65856685,
+          "minimum": 5.7437439999999995,
+          "maximum": 7.759347
+        },
+        "prefill_tokens_s": {
+          "median": 2943.7121560774685,
+          "p05": 2459.9306397614346,
+          "p95": 3427.493672393503,
+          "minimum": 2406.1771379485417,
+          "maximum": 3481.247174206396
+        },
+        "decode_tokens_s": {
+          "median": 1031.432632247163,
+          "p05": 914.9467048654071,
+          "p95": 1147.918559628919,
+          "minimum": 902.003824045212,
+          "maximum": 1160.861440449114
+        },
+        "speedup_vs_seq": {
+          "prefill_ms": 0.04595483782732563,
+          "decode_ms_per_token": 0.026787218944282237,
+          "total_ms": 0.034768779977858405
+        }
+      },
+      {
+        "prompt": 8,
+        "backend": "Torch-CPU",
+        "runs": 2,
+        "prefill_ms": {
+          "median": 0.768445,
+          "p05": 0.7018603,
+          "p95": 0.8350297,
+          "minimum": 0.694462,
+          "maximum": 0.842428
+        },
+        "decode_ms_per_token": {
+          "median": 0.453573625,
+          "p05": 0.44903143749999996,
+          "p95": 0.4581158125,
+          "minimum": 0.44852675,
+          "maximum": 0.4586205
+        },
+        "total_ms": {
+          "median": 2.5827394999999997,
+          "p05": 2.53432355,
+          "p95": 2.63115545,
+          "minimum": 2.528944,
+          "maximum": 2.636535
+        },
+        "prefill_tokens_s": {
+          "median": 10508.034650796386,
+          "p05": 9597.527932927336,
+          "p95": 11418.541368665436,
+          "minimum": 9496.360519830776,
+          "maximum": 11519.708781761996
+        },
+        "decode_tokens_s": {
+          "median": 2204.9867285809946,
+          "p05": 2182.9054994173134,
+          "p95": 2227.067957744676,
+          "minimum": 2180.452029510238,
+          "maximum": 2229.5214276517513
+        },
+        "speedup_vs_seq": {
+          "prefill_ms": 0.16812849325586085,
+          "decode_ms_per_token": 0.058174403328676794,
+          "total_ms": 0.09088915084157734
+        }
+      }
+    ],
+    "labels": [
+      "CPU-seq",
+      "CPU-MT2",
+      "Torch-CPU"
+    ],
+    "measured_runs": 12,
+    "warmup_runs": 6,
+    "captured_logits": 30720,
+    "runner_checked_logits": 92160,
+    "max_abs": {
+      "CPU-seq": 0.0,
+      "CPU-MT2": 0.0,
+      "Torch-CPU": 1.341104507446289e-07
+    },
+    "frozen": {
+      "Torch-CPU": {
+        "vectors": 13,
+        "logits": 13312,
+        "max_abs": 8.940696716308594e-08
+      }
+    }
+  },
+  "linux_frozen": {
+    "tiny_random": {
+      "vectors": 13,
+      "logits": 13312,
+      "max_abs": 8.940696716308594e-08
+    },
+    "tiny_window8": {
+      "vectors": 13,
+      "logits": 13312,
+      "max_abs": 1.1920928955078125e-07
+    },
+    "trained": {
+      "vectors": 23,
+      "logits": 23552,
+      "max_abs": 1.049041748046875e-05
+    }
+  }
+}
