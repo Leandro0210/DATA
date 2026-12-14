@@ -1,0 +1,347 @@
+{
+  "task": "F10-T01",
+  "base_merge": "44985e8",
+  "source_sha256_lf": {
+    "CMakeLists.txt": "9ad2f3d4eb6ec6169e182159c290e95ce54dee0577e58771b08b44ad2649860c",
+    "src/inference/unified_benchmark.cpp": "9c3cce05190d274c7b6ecb90d07727bd8423b8d7324d97cd809e762eda30a9af",
+    "scripts/benchmark_unified.py": "180f042adcda71112c520acd1d6ad12b4c43df5fdcfc97fd9bedbf82c510ed7b",
+    "scripts/torch_fp32_reference.py": "f1c1244ff13977cc2f9689b7cb66c33a4a85cf518f3d0fc701c8e4c1b2ce713e",
+    "scripts/torch_unified_worker.py": "2276f99fc22c306344f4d20b6b61e981d78f91c617c704c3109f4ce88d7810f9",
+    "tests/unit/test_unified_benchmark.py": "ba1dbc843741c82974ab7d51b3716b95edf44f15d355e564804676340efb8b52"
+  },
+  "build": {
+    "exit_code": 0,
+    "output": "[  1%] Building CXX object CMakeFiles/data_bpe.dir/src/tokenizer/bpe.cpp.o\n[  2%] Building CXX object CMakeFiles/data_core.dir/src/core/config.cpp.o\n[  3%] Building CXX object CMakeFiles/data_sampling.dir/src/inference/sampling.cpp.o\n[  4%] Linking CXX static library libdata_core.a\n[  4%] Built target data_core\n[  5%] Building CXX object CMakeFiles/test_config.dir/tests/unit/test_config.cpp.o\n[  6%] Building CXX object CMakeFiles/data_info.dir/src/core/main.cpp.o\n[  7%] Linking CXX executable test_config\n[  7%] Built target test_config\n[  8%] Building CXX object CMakeFiles/data_weights.dir/src/inference/weights.cpp.o\n[  9%] Linking CXX executable data_info\n[  9%] Built target data_info\n[ 10%] Linking CXX static library libdata_sampling.a\n[ 10%] Built target data_sampling\n[ 11%] Building CXX object CMakeFiles/test_sampling.dir/tests/unit/test_sampling.cpp.o\n[ 12%] Building CXX object CMakeFiles/data_sampling_probe.dir/src/inference/sampling_probe.cpp.o\n[ 13%] Linking CXX static library libdata_bpe.a\n[ 13%] Built target data_bpe\n[ 14%] Building CXX object CMakeFiles/data_bpe_cli.dir/src/tokenizer/bpe_cli.cpp.o\n[ 15%] Linking CXX executable test_sampling\n[ 17%] Linking CXX executable data_sampling_probe\n[ 17%] Built target test_sampling\n[ 18%] Linking CXX static library libdata_weights.a\n[ 19%] Building CXX object CMakeFiles/test_bpe.dir/tests/unit/test_bpe.cpp.o\n[ 19%] Built target data_weights\n[ 19%] Built target data_sampling_probe\n[ 20%] Building CXX object CMakeFiles/data_bpe_mt.dir/src/tokenizer/bpe_mt.cpp.o\n[ 21%] Building CXX object CMakeFiles/data_bpe_codec.dir/src/tokenizer/bpe_codec_cli.cpp.o\n[ 22%] Linking CXX executable data_bpe_cli\n[ 22%] Built target data_bpe_cli\n[ 23%] Building CXX object CMakeFiles/data_weights_info.dir/src/inference/weights_cli.cpp.o\n[ 24%] Linking CXX executable data_weights_info\n[ 25%] Linking CXX executable test_bpe\n[ 25%] Built target test_bpe\n[ 26%] Building CXX object CMakeFiles/test_weights.dir/tests/unit/test_weights.cpp.o\n[ 26%] Built target data_weights_info\n[ 27%] Building CXX object CMakeFiles/data_cpu_ops.dir/src/inference/cpu_ops.cpp.o\n[ 28%] Linking CXX executable data_bpe_codec\n[ 28%] Built target data_bpe_codec\n[ 29%] Building CXX object CMakeFiles/data_generation.dir/src/inference/generation.cpp.o\n[ 30%] Linking CXX executable test_weights\n[ 30%] Built target test_weights\n[ 31%] Linking CXX static library libdata_cpu_ops.a\n[ 31%] Built target data_cpu_ops\n[ 32%] Building CXX object CMakeFiles/test_cpu_ops.dir/tests/unit/test_cpu_ops.cpp.o\n[ 34%] Building CXX object CMakeFiles/data_cpu_ops_probe.dir/src/inference/cpu_ops_probe.cpp.o\n[ 35%] Linking CXX static library libdata_bpe_mt.a\n[ 35%] Built target data_bpe_mt\n[ 36%] Building CXX object CMakeFiles/data_cpu_transformer.dir/src/inference/cpu_transformer.cpp.o\n[ 37%] Linking CXX static library libdata_generation.a\n[ 37%] Built target data_generation\n[ 38%] Building CXX object CMakeFiles/data_cpu_ops_mt.dir/src/inference/thread_pool.cpp.o\n[ 39%] Linking CXX executable data_cpu_ops_probe\n[ 39%] Built target data_cpu_ops_probe\n[ 40%] Building CXX object CMakeFiles/test_generation.dir/tests/unit/test_generation.cpp.o\n[ 41%] Linking CXX executable test_cpu_ops\n[ 42%] Linking CXX static library libdata_cpu_transformer.a\n[ 43%] Building CXX object CMakeFiles/data_cpu_ops_mt.dir/src/inference/cpu_ops_mt.cpp.o\n[ 43%] Built target data_cpu_transformer\n[ 43%] Built target test_cpu_ops\n[ 44%] Building CXX object CMakeFiles/data_request_server.dir/src/server/request_server.cpp.o\n[ 45%] Building CXX object CMakeFiles/data_bpe_mt_cli.dir/src/tokenizer/bpe_mt_cli.cpp.o\n[ 46%] Linking CXX executable test_generation\n[ 46%] Built target test_generation\n[ 47%] Building CXX object CMakeFiles/test_bpe_mt.dir/tests/unit/test_bpe_mt.cpp.o\n[ 48%] Linking CXX executable data_bpe_mt_cli\n[ 48%] Built target data_bpe_mt_cli\n[ 50%] Building CXX object CMakeFiles/data_cpu_transformer_cli.dir/src/inference/cpu_transformer_cli.cpp.o\n[ 51%] Linking CXX executable data_cpu_transformer_cli\n[ 51%] Built target data_cpu_transformer_cli\n[ 52%] Building CXX object CMakeFiles/test_cpu_transformer.dir/tests/unit/test_cpu_transformer.cpp.o\n[ 53%] Linking CXX executable test_bpe_mt\n[ 53%] Built target test_bpe_mt\n[ 54%] Building CXX object CMakeFiles/data_cpu_cache.dir/src/inference/cpu_cache.cpp.o\n[ 55%] Linking CXX static library libdata_cpu_ops_mt.a\n[ 55%] Built target data_cpu_ops_mt\n[ 56%] Building CXX object CMakeFiles/data_cpu_ops_mt_probe.dir/src/inference/cpu_ops_mt_probe.cpp.o\n[ 57%] Linking CXX static library libdata_request_server.a\n[ 57%] Built target data_request_server\n[ 58%] Building CXX object CMakeFiles/test_cpu_ops_mt.dir/tests/unit/test_cpu_ops_mt.cpp.o\n[ 59%] Linking CXX executable test_cpu_transformer\n[ 59%] Built target test_cpu_transformer\n[ 60%] Building CXX object CMakeFiles/data_cpu_transformer_mt.dir/src/inference/cpu_transformer_mt.cpp.o\n[ 61%] Linking CXX static library libdata_cpu_cache.a\n[ 61%] Built target data_cpu_cache\n[ 62%] Building CXX object CMakeFiles/test_request_server.dir/tests/unit/test_request_server.cpp.o\n[ 63%] Linking CXX executable data_cpu_ops_mt_probe\n[ 63%] Built target data_cpu_ops_mt_probe\n[ 64%] Building CXX object CMakeFiles/data_continuous_server.dir/src/server/continuous_server.cpp.o\n[ 65%] Linking CXX executable test_cpu_ops_mt\n[ 65%] Built target test_cpu_ops_mt\n[ 67%] Building CXX object CMakeFiles/data_continuous_server.dir/src/server/batch_backend.cpp.o\n[ 68%] Linking CXX static library libdata_cpu_transformer_mt.a\n[ 69%] Linking CXX executable test_request_server\n[ 69%] Built target data_cpu_transformer_mt\n[ 70%] Building CXX object CMakeFiles/data_cpu_cache_cli.dir/src/inference/cpu_cache_cli.cpp.o\n[ 70%] Built target test_request_server\n[ 71%] Building CXX object CMakeFiles/test_cpu_cache.dir/tests/unit/test_cpu_cache.cpp.o\n[ 72%] Building CXX object CMakeFiles/data_cpu_transformer_mt_cli.dir/src/inference/cpu_transformer_mt_cli.cpp.o\n[ 73%] Linking CXX executable test_cpu_cache\n[ 74%] Linking CXX executable data_cpu_transformer_mt_cli\n[ 74%] Built target test_cpu_cache\n[ 75%] Linking CXX executable data_cpu_cache_cli\n[ 75%] Built target data_cpu_transformer_mt_cli\n[ 76%] Building CXX object CMakeFiles/test_cpu_transformer_mt.dir/tests/unit/test_cpu_transformer_mt.cpp.o\n[ 77%] Building CXX object CMakeFiles/data_cpu_benchmark.dir/src/inference/cpu_benchmark.cpp.o\n[ 77%] Built target data_cpu_cache_cli\n[ 78%] Building CXX object CMakeFiles/data_generate.dir/src/inference/generate_cli.cpp.o\n[ 79%] Linking CXX static library libdata_continuous_server.a\n[ 79%] Built target data_continuous_server\n[ 80%] Building CXX object CMakeFiles/data_kv_cache_benchmark.dir/src/inference/kv_cache_benchmark.cpp.o\n[ 81%] Linking CXX executable data_generate\n[ 81%] Built target data_generate\n[ 82%] Building CXX object CMakeFiles/data_inference_engine.dir/src/server/inference_engine.cpp.o\n[ 84%] Linking CXX executable test_cpu_transformer_mt\n[ 84%] Built target test_cpu_transformer_mt\n[ 85%] Linking CXX executable data_cpu_benchmark\n[ 86%] Building CXX object CMakeFiles/data_continuous_probe.dir/src/server/continuous_probe.cpp.o\n[ 86%] Built target data_cpu_benchmark\n[ 87%] Building CXX object CMakeFiles/test_continuous_server.dir/tests/unit/test_continuous_server.cpp.o\n[ 88%] Linking CXX static library libdata_inference_engine.a\n[ 88%] Built target data_inference_engine\n[ 89%] Building CXX object CMakeFiles/data_batch_diagnostic.dir/src/inference/batch_diagnostic.cpp.o\n[ 90%] Linking CXX executable data_kv_cache_benchmark\n[ 90%] Built target data_kv_cache_benchmark\n[ 91%] Building CXX object CMakeFiles/data_concurrent_benchmark.dir/src/server/concurrent_benchmark.cpp.o\n[ 92%] Linking CXX executable data_batch_diagnostic\n[ 92%] Built target data_batch_diagnostic\n[ 93%] Building CXX object CMakeFiles/data_unified_benchmark.dir/src/inference/unified_benchmark.cpp.o\n[ 94%] Linking CXX executable test_continuous_server\n[ 94%] Built target test_continuous_server\n[ 95%] Building CXX object CMakeFiles/data_inference_server_probe.dir/src/server/inference_server_probe.cpp.o\n[ 96%] Linking CXX executable data_continuous_probe\n[ 96%] Built target data_continuous_probe\n[ 97%] Linking CXX executable data_unified_benchmark\n[ 97%] Built target data_unified_benchmark\n[ 98%] Linking CXX executable data_concurrent_benchmark\n[ 98%] Built target data_concurrent_benchmark\n[100%] Linking CXX executable data_inference_server_probe\n[100%] Built target data_inference_server_probe\n"
+  },
+  "ctest": {
+    "exit_code": 0,
+    "passed": 14,
+    "output": "Internal ctest changing into directory: /tmp/f101-build\nTest project /tmp/f101-build\n      Start  1: foundation.config\n 1/14 Test  #1: foundation.config ................   Passed    0.00 sec\n      Start  2: foundation.cli\n 2/14 Test  #2: foundation.cli ...................   Passed    0.00 sec\n      Start  3: bpe.cpu_sequential\n 3/14 Test  #3: bpe.cpu_sequential ...............   Passed    0.07 sec\n      Start  4: bpe.cpu_multithreaded\n 4/14 Test  #4: bpe.cpu_multithreaded ............   Passed    0.96 sec\n      Start  5: inference.tllm_weights\n 5/14 Test  #5: inference.tllm_weights ...........   Passed    0.01 sec\n      Start  6: inference.cpu_operations\n 6/14 Test  #6: inference.cpu_operations .........   Passed    0.01 sec\n      Start  7: inference.cpu_transformer\n 7/14 Test  #7: inference.cpu_transformer ........   Passed    0.00 sec\n      Start  8: inference.cpu_cache\n 8/14 Test  #8: inference.cpu_cache ..............   Passed    0.01 sec\n      Start  9: inference.cpu_operations_mt\n 9/14 Test  #9: inference.cpu_operations_mt ......   Passed    0.06 sec\n      Start 10: inference.cpu_transformer_mt\n10/14 Test #10: inference.cpu_transformer_mt .....   Passed    0.92 sec\n      Start 11: inference.sampling\n11/14 Test #11: inference.sampling ...............   Passed    0.01 sec\n      Start 12: inference.generation\n12/14 Test #12: inference.generation .............   Passed    0.00 sec\n      Start 13: server.request_queue\n13/14 Test #13: server.request_queue .............   Passed    0.02 sec\n      Start 14: server.continuous\n14/14 Test #14: server.continuous ................   Passed    0.00 sec\n\n100% tests passed, 0 tests failed out of 14\n\nTotal Test time (real) =   2.09 sec\n"
+  },
+  "python": {
+    "exit_code": 0,
+    "passed": 121,
+    "output": "test_binary_rejects_odd_and_unknown (test_bpe_export.TestExport.test_binary_rejects_odd_and_unknown) ... ok\ntest_corpus_boundaries_and_offsets (test_bpe_export.TestExport.test_corpus_boundaries_and_offsets) ... ok\ntest_corrupt_source_or_model (test_bpe_export.TestExport.test_corrupt_source_or_model) ... ok\ntest_corrupt_token_bytes (test_bpe_export.TestExport.test_corrupt_token_bytes) ... ok\ntest_empty_prompt (test_bpe_export.TestExport.test_empty_prompt) ... ok\ntest_end_to_end_deterministic_and_verify (test_bpe_export.TestExport.test_end_to_end_deterministic_and_verify) ... ok\ntest_no_overwrite (test_bpe_export.TestExport.test_no_overwrite) ... ok\ntest_prompt_overlap_utf8_all_bytes (test_bpe_export.TestExport.test_prompt_overlap_utf8_all_bytes) ... ok\ntest_counter (test_concurrent_benchmark.ConcurrentBenchmarkTests.test_counter) ... ok\ntest_histogram (test_concurrent_benchmark.ConcurrentBenchmarkTests.test_histogram) ... ok\ntest_percentile (test_concurrent_benchmark.ConcurrentBenchmarkTests.test_percentile) ... ok\ntest_reject_corruption (test_concurrent_benchmark.ConcurrentBenchmarkTests.test_reject_corruption) ... ok\ntest_summary (test_concurrent_benchmark.ConcurrentBenchmarkTests.test_summary) ... ok\ntest_diagnostic_rejects_shape (test_continuous_reference.ContinuousTests.test_diagnostic_rejects_shape) ... ok\ntest_diagnostic_schedule_positions (test_continuous_reference.ContinuousTests.test_diagnostic_schedule_positions) ... ok\ntest_probe_rejects_identity (test_continuous_reference.ContinuousTests.test_probe_rejects_identity) ... ok\ntest_schedule (test_continuous_reference.ContinuousTests.test_schedule) ... ok\ntest_percentile (test_cpu_benchmark.BenchmarkTests.test_percentile) ... ok\ntest_reject_corruption (test_cpu_benchmark.BenchmarkTests.test_reject_corruption) ... ok\ntest_reject_missing (test_cpu_benchmark.BenchmarkTests.test_reject_missing) ... ok\ntest_reject_schema (test_cpu_benchmark.BenchmarkTests.test_reject_schema) ... ok\ntest_summary (test_cpu_benchmark.BenchmarkTests.test_summary) ... ok\ntest_warmup_excluded (test_cpu_benchmark.BenchmarkTests.test_warmup_excluded) ... ok\ntest_all_stages (test_cuda_attention_verifier.CudaAttentionVerifierTests.test_all_stages) ... ok\ntest_attention_corruption (test_cuda_attention_verifier.CudaAttentionVerifierTests.test_attention_corruption) ... ok\ntest_frozen_counts (test_cuda_attention_verifier.CudaAttentionVerifierTests.test_frozen_counts) ... ok\ntest_argmax_rejected (test_cuda_benchmark.CudaBenchmarkTests.test_argmax_rejected) ... ok\ntest_capture_rejected (test_cuda_benchmark.CudaBenchmarkTests.test_capture_rejected) ... ok\ntest_digest_rejected (test_cuda_benchmark.CudaBenchmarkTests.test_digest_rejected) ... ok\ntest_metrics_rejected (test_cuda_benchmark.CudaBenchmarkTests.test_metrics_rejected) ... ok\ntest_schedule_rejected (test_cuda_benchmark.CudaBenchmarkTests.test_schedule_rejected) ... ok\ntest_summary (test_cuda_benchmark.CudaBenchmarkTests.test_summary) ... ok\ntest_warmup_excluded (test_cuda_benchmark.CudaBenchmarkTests.test_warmup_excluded) ... ok\ntest_capture (test_cuda_linear_benchmark.LinearBenchmarkTests.test_capture) ... ok\ntest_csv (test_cuda_linear_benchmark.LinearBenchmarkTests.test_csv) ... ok\ntest_digest (test_cuda_linear_benchmark.LinearBenchmarkTests.test_digest) ... ok\ntest_metric (test_cuda_linear_benchmark.LinearBenchmarkTests.test_metric) ... ok\ntest_schedule (test_cuda_linear_benchmark.LinearBenchmarkTests.test_schedule) ... ok\ntest_warmup_excluded (test_cuda_linear_benchmark.LinearBenchmarkTests.test_warmup_excluded) ... ok\ntest_capture (test_cuda_norm_attention_benchmark.NormAttentionBenchmarkTests.test_capture) ... ok\ntest_csv (test_cuda_norm_attention_benchmark.NormAttentionBenchmarkTests.test_csv) ... ok\ntest_digest (test_cuda_norm_attention_benchmark.NormAttentionBenchmarkTests.test_digest) ... ok\ntest_metric (test_cuda_norm_attention_benchmark.NormAttentionBenchmarkTests.test_metric) ... ok\ntest_schedule (test_cuda_norm_attention_benchmark.NormAttentionBenchmarkTests.test_schedule) ... ok\ntest_warmup_excluded (test_cuda_norm_attention_benchmark.NormAttentionBenchmarkTests.test_warmup_excluded) ... ok\ntest_attention_excluded (test_cuda_ops_verifier.CudaOpsVerifierTests.test_attention_excluded) ... ok\ntest_comparison_accepts_tolerance (test_cuda_ops_verifier.CudaOpsVerifierTests.test_comparison_accepts_tolerance) ... ok\ntest_comparison_rejects_errors (test_cuda_ops_verifier.CudaOpsVerifierTests.test_comparison_rejects_errors) ... ok\ntest_frozen_expected_count (test_cuda_ops_verifier.CudaOpsVerifierTests.test_frozen_expected_count) ... ok\ntest_argmax_rejected (test_cuda_opt_benchmark.CudaOptBenchmarkTests.test_argmax_rejected) ... ok\ntest_capture_rejected (test_cuda_opt_benchmark.CudaOptBenchmarkTests.test_capture_rejected) ... ok\ntest_digest_rejected (test_cuda_opt_benchmark.CudaOptBenchmarkTests.test_digest_rejected) ... ok\ntest_metrics_rejected (test_cuda_opt_benchmark.CudaOptBenchmarkTests.test_metrics_rejected) ... ok\ntest_schedule_rejected (test_cuda_opt_benchmark.CudaOptBenchmarkTests.test_schedule_rejected) ... ok\ntest_summary (test_cuda_opt_benchmark.CudaOptBenchmarkTests.test_summary) ... ok\ntest_warmup_excluded (test_cuda_opt_benchmark.CudaOptBenchmarkTests.test_warmup_excluded) ... ok\ntest_duplicate_phase (test_cuda_opt_profile.ProfileTests.test_duplicate_phase) ... ok\ntest_missing_phase (test_cuda_opt_profile.ProfileTests.test_missing_phase) ... ok\ntest_ranges_and_union (test_cuda_opt_profile.ProfileTests.test_ranges_and_union) ... ok\ntest_argmax_rejected (test_cuda_transformer_opt_verifier.CudaTransformerOptVerifierTests.test_argmax_rejected) ... ok\ntest_error_rejected (test_cuda_transformer_opt_verifier.CudaTransformerOptVerifierTests.test_error_rejected) ... ok\ntest_naive_rejected (test_cuda_transformer_opt_verifier.CudaTransformerOptVerifierTests.test_naive_rejected) ... ok\ntest_tolerance (test_cuda_transformer_opt_verifier.CudaTransformerOptVerifierTests.test_tolerance) ... ok\ntest_argmax_rejected (test_cuda_transformer_verifier.CudaTransformerVerifierTests.test_argmax_rejected) ... ok\ntest_error_rejected (test_cuda_transformer_verifier.CudaTransformerVerifierTests.test_error_rejected) ... ok\ntest_tolerance (test_cuda_transformer_verifier.CudaTransformerVerifierTests.test_tolerance) ... ok\ntest_continuation (test_football_acquisition.TestAcquisition.test_continuation) ... ok\ntest_export_dedup_and_integrity (test_football_acquisition.TestAcquisition.test_export_dedup_and_integrity) ... ok\ntest_html_and_metadata (test_football_acquisition.TestAcquisition.test_html_and_metadata) ... ok\ntest_http_429_retry_after (test_football_acquisition.TestAcquisition.test_http_429_retry_after) ... API retry: HTTP Error 429: rate limit; waiting 30.0s\nok\ntest_invalid_revision (test_football_acquisition.TestAcquisition.test_invalid_revision) ... ok\ntest_maxlag_retry (test_football_acquisition.TestAcquisition.test_maxlag_retry) ... API retry: maxlag: ; waiting 10.0s\nok\ntest_permanent_api_error (test_football_acquisition.TestAcquisition.test_permanent_api_error) ... ok\ntest_resume (test_football_acquisition.TestAcquisition.test_resume) ... 1 accepted | 9 bytes | 1\n{\n  \"schema_version\": 1,\n  \"created_at_utc\": \"2026-12-14T18:04:37.362279+00:00\",\n  \"source_api\": \"https://es.wikipedia.org/w/api.php\",\n  \"candidate_count\": 2,\n  \"snapshots\": 1,\n  \"accepted_documents\": 1,\n  \"excluded_short\": 0,\n  \"excluded_exact_duplicates\": 0,\n  \"text_bytes\": 9,\n  \"target_bytes\": 1000,\n  \"target_reached\": false,\n  \"min_article_bytes\": 1,\n  \"requests_this_run\": 1,\n  \"theme_counts\": {\n    \"clubes\": 1\n  },\n  \"stage\": \"raw acquisition, NOT a validated training corpus\"\n}\n2 accepted | 18 bytes | 2\n{\n  \"schema_version\": 1,\n  \"created_at_utc\": \"2026-12-14T18:04:37.365503+00:00\",\n  \"source_api\": \"https://es.wikipedia.org/w/api.php\",\n  \"candidate_count\": 2,\n  \"snapshots\": 2,\n  \"accepted_documents\": 2,\n  \"excluded_short\": 0,\n  \"excluded_exact_duplicates\": 0,\n  \"text_bytes\": 18,\n  \"target_bytes\": 1000,\n  \"target_reached\": false,\n  \"min_article_bytes\": 1,\n  \"requests_this_run\": 1,\n  \"theme_counts\": {\n    \"clubes\": 2\n  },\n  \"stage\": \"raw acquisition, NOT a validated training corpus\"\n}\nok\ntest_round_robin (test_football_acquisition.TestAcquisition.test_round_robin) ... Discovery 1: 2 candidates\nDiscovery 2: 2 candidates\nok\ntest_cli_parallel_equivalence_and_raw_unchanged (test_football_cleaning.TestCleaning.test_cli_parallel_equivalence_and_raw_unchanged) ... ok\ntest_distinct (test_football_cleaning.TestCleaning.test_distinct) ... ok\ntest_exact_duplicate (test_football_cleaning.TestCleaning.test_exact_duplicate) ... ok\ntest_history_mentions_other_codes (test_football_cleaning.TestCleaning.test_history_mentions_other_codes) ... ok\ntest_idempotence (test_football_cleaning.TestCleaning.test_idempotence) ... ok\ntest_manifest_revision_mismatch (test_football_cleaning.TestCleaning.test_manifest_revision_mismatch) ... ok\ntest_near_duplicate (test_football_cleaning.TestCleaning.test_near_duplicate) ... ok\ntest_positive_category (test_football_cleaning.TestCleaning.test_positive_category) ... ok\ntest_raw_hash_and_manifest (test_football_cleaning.TestCleaning.test_raw_hash_and_manifest) ... ok\ntest_review (test_football_cleaning.TestCleaning.test_review) ... ok\ntest_short_and_provenance (test_football_cleaning.TestCleaning.test_short_and_provenance) ... ok\ntest_title_exclusion (test_football_cleaning.TestCleaning.test_title_exclusion) ... ok\ntest_unicode (test_football_cleaning.TestCleaning.test_unicode) ... ok\ntest_benchmark_equivalence (test_football_cleaning_review.TestReview.test_benchmark_equivalence) ... round 1/3 OK\nround 2/3 OK\nround 3/3 OK\nok\ntest_reviewed_policy (test_football_cleaning_review.TestReview.test_reviewed_policy) ... ok\ntest_reviewed_still_rejects_short (test_football_cleaning_review.TestReview.test_reviewed_still_rejects_short) ... ok\ntest_byte_optimization (test_football_split.TestSplit.test_byte_optimization) ... ok\ntest_counts (test_football_split.TestSplit.test_counts) ... ok\ntest_determinism_and_coverage (test_football_split.TestSplit.test_determinism_and_coverage) ... ok\ntest_duplicate_id (test_football_split.TestSplit.test_duplicate_id) ... ok\ntest_end_to_end_replay_and_corruption (test_football_split.TestSplit.test_end_to_end_replay_and_corruption) ... ok\ntest_near_duplicate_cross_split (test_football_split.TestSplit.test_near_duplicate_cross_split) ... ok\ntest_offsets_utf8 (test_football_split.TestSplit.test_offsets_utf8) ... ok\ntest_unique_theme_kept_train (test_football_split.TestSplit.test_unique_theme_kept_train) ... ok\ntest_rank_and_nonoverlap (test_generation_reference.GenerationReferenceTests.test_rank_and_nonoverlap) ... ok\ntest_raw_bytes (test_generation_reference.GenerationReferenceTests.test_raw_bytes) ... ok\ntest_reject_token (test_generation_reference.GenerationReferenceTests.test_reject_token) ... ok\ntest_duplicate_id (test_inference_server_reference.ServerReferenceTests.test_duplicate_id) ... ok\ntest_metrics (test_inference_server_reference.ServerReferenceTests.test_metrics) ... ok\ntest_valid (test_inference_server_reference.ServerReferenceTests.test_valid) ... ok\ntest_wrong_response (test_inference_server_reference.ServerReferenceTests.test_wrong_response) ... ok\ntest_cache_bytes (test_kv_cache_benchmark.KVCacheTests.test_cache_bytes) ... ok\ntest_capture (test_kv_cache_benchmark.KVCacheTests.test_capture) ... ok\ntest_digest (test_kv_cache_benchmark.KVCacheTests.test_digest) ... ok\ntest_greedy (test_kv_cache_benchmark.KVCacheTests.test_greedy) ... ok\ntest_schedule (test_kv_cache_benchmark.KVCacheTests.test_schedule) ... ok\ntest_summary (test_kv_cache_benchmark.KVCacheTests.test_summary) ... ok\ntest_greedy_tie (test_sampling_reference.SamplingReferenceTests.test_greedy_tie) ... ok\ntest_nucleus_after_topk (test_sampling_reference.SamplingReferenceTests.test_nucleus_after_topk) ... ok\ntest_rng_and_boundary (test_sampling_reference.SamplingReferenceTests.test_rng_and_boundary) ... ok\ntest_temperature (test_sampling_reference.SamplingReferenceTests.test_temperature) ... ok\ntest_counts (test_unified_benchmark.UnifiedBenchmarkTests.test_counts) ... ok\ntest_excludes_warmup (test_unified_benchmark.UnifiedBenchmarkTests.test_excludes_warmup) ... ok\ntest_reject_digest (test_unified_benchmark.UnifiedBenchmarkTests.test_reject_digest) ... ok\ntest_reject_schedule (test_unified_benchmark.UnifiedBenchmarkTests.test_reject_schedule) ... ok\ntest_reject_summary (test_unified_benchmark.UnifiedBenchmarkTests.test_reject_summary) ... ok\n\n----------------------------------------------------------------------\nRan 121 tests in 4.644s\n\nOK\n"
+  },
+  "smoke": {
+    "output": "PASS: 273/281 prior members, CMake prefix preserved; 8 missing\nPASS: N=1 all 2 variants, 3 rounds\nPASS: N=8 all 2 variants, 3 rounds\nPASS: Torch-CPU 1\nPASS: Torch-CPU 8\n\nPASS: N=1 CPU-seq: prefill 0.0367 ms, decode 0.0252 ms/token\nPASS: N=1 CPU-MT2: prefill 0.5948 ms, decode 0.7064 ms/token\nPASS: N=1 Torch-CPU: prefill 0.7126 ms, decode 0.7578 ms/token\nPASS: N=8 CPU-seq: prefill 0.1292 ms, decode 0.0264 ms/token\nPASS: N=8 CPU-MT2: prefill 2.8114 ms, decode 0.9850 ms/token\nPASS: N=8 Torch-CPU: prefill 0.7684 ms, decode 0.4536 ms/token\nPASS: 12 measured + 6 warmup, 30720 captured logits, 92160 runner-checked logits; 3 backends\n",
+    "audit_output": "PASS: N=1 CPU-seq: prefill 0.0367 ms, decode 0.0252 ms/token\nPASS: N=1 CPU-MT2: prefill 0.5948 ms, decode 0.7064 ms/token\nPASS: N=1 Torch-CPU: prefill 0.7126 ms, decode 0.7578 ms/token\nPASS: N=8 CPU-seq: prefill 0.1292 ms, decode 0.0264 ms/token\nPASS: N=8 CPU-MT2: prefill 2.8114 ms, decode 0.9850 ms/token\nPASS: N=8 Torch-CPU: prefill 0.7684 ms, decode 0.4536 ms/token\nPASS: 12 measured + 6 warmup, 30720 captured logits, 92160 runner-checked logits; 3 backends\n",
+    "summary": {
+      "groups": [
+        {
+          "prompt": 1,
+          "backend": "CPU-seq",
+          "runs": 2,
+          "prefill_ms": {
+            "median": 0.0366815,
+            "p05": 0.02430335,
+            "p95": 0.049059649999999996,
+            "minimum": 0.022928,
+            "maximum": 0.050435
+          },
+          "decode_ms_per_token": {
+            "median": 0.025218375,
+            "p05": 0.0230899875,
+            "p95": 0.0273467625,
+            "minimum": 0.0228535,
+            "maximum": 0.02758325
+          },
+          "total_ms": {
+            "median": 0.13755499999999998,
+            "p05": 0.1166633,
+            "p95": 0.1584467,
+            "minimum": 0.114342,
+            "maximum": 0.160768
+          },
+          "prefill_tokens_s": {
+            "median": 31721.14744085147,
+            "p05": 21016.865413263295,
+            "p95": 42425.429468439645,
+            "minimum": 19827.500743531276,
+            "maximum": 43614.79413817167
+          },
+          "decode_tokens_s": {
+            "median": 40005.429865547965,
+            "p05": 36629.04035361633,
+            "p95": 43381.8193774796,
+            "minimum": 36253.8859634017,
+            "maximum": 43756.97376769423
+          },
+          "speedup_vs_seq": {
+            "prefill_ms": 1.0,
+            "decode_ms_per_token": 1.0,
+            "total_ms": 1.0
+          }
+        },
+        {
+          "prompt": 1,
+          "backend": "CPU-MT2",
+          "runs": 2,
+          "prefill_ms": {
+            "median": 0.594757,
+            "p05": 0.5839966,
+            "p95": 0.6055174,
+            "minimum": 0.582801,
+            "maximum": 0.606713
+          },
+          "decode_ms_per_token": {
+            "median": 0.706417625,
+            "p05": 0.6520026125,
+            "p95": 0.7608326375000001,
+            "minimum": 0.6459565,
+            "maximum": 0.76687875
+          },
+          "total_ms": {
+            "median": 3.4204275,
+            "p05": 3.21352785,
+            "p95": 3.62732715,
+            "minimum": 3.1905390000000002,
+            "maximum": 3.650316
+          },
+          "prefill_tokens_s": {
+            "median": 1682.0386593799458,
+            "p05": 1651.607056573435,
+            "p95": 1712.4702621864567,
+            "minimum": 1648.2257673727117,
+            "maximum": 1715.85155138718
+          },
+          "decode_tokens_s": {
+            "median": 1426.0394821211871,
+            "p05": 1316.1923414229097,
+            "p95": 1535.8866228194645,
+            "minimum": 1303.9871035675455,
+            "maximum": 1548.0918606748287
+          },
+          "speedup_vs_seq": {
+            "prefill_ms": 0.06167476801450004,
+            "decode_ms_per_token": 0.03569896065376341,
+            "total_ms": 0.04021573326725971
+          }
+        },
+        {
+          "prompt": 1,
+          "backend": "Torch-CPU",
+          "runs": 2,
+          "prefill_ms": {
+            "median": 0.7125680000000001,
+            "p05": 0.6477167,
+            "p95": 0.7774193,
+            "minimum": 0.640511,
+            "maximum": 0.784625
+          },
+          "decode_ms_per_token": {
+            "median": 0.7577892500000001,
+            "p05": 0.653425475,
+            "p95": 0.862153025,
+            "minimum": 0.6418295,
+            "maximum": 0.873749
+          },
+          "total_ms": {
+            "median": 3.743725,
+            "p05": 3.2614186000000003,
+            "p95": 4.2260314,
+            "minimum": 3.2078290000000003,
+            "maximum": 4.279621
+          },
+          "prefill_tokens_s": {
+            "median": 1417.8738109147039,
+            "p05": 1288.8321476997228,
+            "p95": 1546.9154741296852,
+            "minimum": 1274.4941851202805,
+            "maximum": 1561.2534367091275
+          },
+          "decode_tokens_s": {
+            "median": 1351.2698102055153,
+            "p05": 1165.1710783528517,
+            "p95": 1537.368542058179,
+            "minimum": 1144.4934414803336,
+            "maximum": 1558.0461789306971
+          },
+          "speedup_vs_seq": {
+            "prefill_ms": 0.051477894039586386,
+            "decode_ms_per_token": 0.03327887667976288,
+            "total_ms": 0.036742816312629795
+          }
+        },
+        {
+          "prompt": 8,
+          "backend": "CPU-seq",
+          "runs": 2,
+          "prefill_ms": {
+            "median": 0.1291975,
+            "p05": 0.10933315,
+            "p95": 0.14906185,
+            "minimum": 0.107126,
+            "maximum": 0.151269
+          },
+          "decode_ms_per_token": {
+            "median": 0.026386375,
+            "p05": 0.0241450375,
+            "p95": 0.0286277125,
+            "minimum": 0.023896,
+            "maximum": 0.02887675
+          },
+          "total_ms": {
+            "median": 0.234743,
+            "p05": 0.2059133,
+            "p95": 0.2635727,
+            "minimum": 0.20271,
+            "maximum": 0.266776
+          },
+          "prefill_tokens_s": {
+            "median": 63782.167266965174,
+            "p05": 53975.543343518206,
+            "p95": 73588.79119041214,
+            "minimum": 52885.91846313521,
+            "maximum": 74678.41607079514
+          },
+          "decode_tokens_s": {
+            "median": 38238.97194143069,
+            "p05": 34990.83945738252,
+            "p95": 41487.10442547886,
+            "minimum": 34629.93584804384,
+            "maximum": 41848.00803481754
+          },
+          "speedup_vs_seq": {
+            "prefill_ms": 1.0,
+            "decode_ms_per_token": 1.0,
+            "total_ms": 1.0
+          }
+        },
+        {
+          "prompt": 8,
+          "backend": "CPU-MT2",
+          "runs": 2,
+          "prefill_ms": {
+            "median": 2.8114014999999997,
+            "p05": 2.34936445,
+            "p95": 3.27343855,
+            "minimum": 2.298027,
+            "maximum": 3.324776
+          },
+          "decode_ms_per_token": {
+            "median": 0.985036,
+            "p05": 0.8737899250000001,
+            "p95": 1.096282075,
+            "minimum": 0.86142925,
+            "maximum": 1.10864275
+          },
+          "total_ms": {
+            "median": 6.7515455,
+            "p05": 5.84452415,
+            "p95": 7.65856685,
+            "minimum": 5.7437439999999995,
+            "maximum": 7.759347
+          },
+          "prefill_tokens_s": {
+            "median": 2943.7121560774685,
+            "p05": 2459.9306397614346,
+            "p95": 3427.493672393503,
+            "minimum": 2406.1771379485417,
+            "maximum": 3481.247174206396
+          },
+          "decode_tokens_s": {
+            "median": 1031.432632247163,
+            "p05": 914.9467048654071,
+            "p95": 1147.918559628919,
+            "minimum": 902.003824045212,
+            "maximum": 1160.861440449114
+          },
+          "speedup_vs_seq": {
+            "prefill_ms": 0.04595483782732563,
+            "decode_ms_per_token": 0.026787218944282237,
+            "total_ms": 0.034768779977858405
+          }
+        },
+        {
+          "prompt": 8,
+          "backend": "Torch-CPU",
+          "runs": 2,
+          "prefill_ms": {
+            "median": 0.768445,
+            "p05": 0.7018603,
+            "p95": 0.8350297,
+            "minimum": 0.694462,
+            "maximum": 0.842428
+          },
+          "decode_ms_per_token": {
+            "median": 0.453573625,
+            "p05": 0.44903143749999996,
+            "p95": 0.4581158125,
+            "minimum": 0.44852675,
+            "maximum": 0.4586205
+          },
+          "total_ms": {
+            "median": 2.5827394999999997,
+            "p05": 2.53432355,
+            "p95": 2.63115545,
+            "minimum": 2.528944,
+            "maximum": 2.636535
+          },
+          "prefill_tokens_s": {
+            "median": 10508.034650796386,
+            "p05": 9597.527932927336,
+            "p95": 11418.541368665436,
+            "minimum": 9496.360519830776,
+            "maximum": 11519.708781761996
+          },
+          "decode_tokens_s": {
+            "median": 2204.9867285809946,
+            "p05": 2182.9054994173134,
+            "p95": 2227.067957744676,
+            "minimum": 2180.452029510238,
+            "maximum": 2229.5214276517513
+          },
+          "speedup_vs_seq": {
+            "prefill_ms": 0.16812849325586085,
+            "decode_ms_per_token": 0.058174403328676794,
+            "total_ms": 0.09088915084157734
+          }
+        }
+      ],
+      "labels": [
+        "CPU-seq",
+        "CPU-MT2",
+        "Torch-CPU"
+      ],
+      "measured_runs": 12,
+      "warmup_runs": 6,
+      "captured_logits": 30720,
+      "runner_checked_logits": 92160,
+      "max_abs": {
+        "CPU-seq": 0.0,
+        "CPU-MT2": 0.0,
+        "Torch-CPU": 1.341104507446289e-07
+      },
+      "frozen": {
+        "Torch-CPU": {
+          "vectors": 13,
+          "logits": 13312,
+          "max_abs": 8.940696716308594e-08
+        }
+      }
+    }
+  },
+  "frozen": {
+    "tiny_random": {
+      "vectors": 13,
+      "logits": 13312,
+      "max_abs": 8.940696716308594e-08
+    },
+    "tiny_window8": {
+      "vectors": 13,
+      "logits": 13312,
+      "max_abs": 1.1920928955078125e-07
+    },
+    "trained": {
+      "vectors": 23,
+      "logits": 23552,
+      "max_abs": 1.049041748046875e-05
+    }
+  },
+  "limitations": [
+    "CPU-only local; no NVCC or CUDA execution",
+    "Eight inherited bundle inputs not available locally",
+    "Local timings diagnostic only; formal T4 pending"
+  ]
+}

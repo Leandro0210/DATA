@@ -1,0 +1,18 @@
+User-provided terminal output (follow-up chat; PASS lines transcribed verbatim).
+PASS: 281/281 prior members, CMake prefix preserved; 0 missing
+PASS: N=1 all 2 variants, 3 rounds
+PASS: N=8 all 2 variants, 3 rounds
+PASS: N=1 CPU-seq: prefill 0.0400 ms, decode 0.0413 ms/token
+PASS: N=1 CPU-MT2: prefill 0.4221 ms, decode 0.3297 ms/token
+PASS: N=8 CPU-seq: prefill 0.1726 ms, decode 0.0416 ms/token
+PASS: N=8 CPU-MT2: prefill 0.6922 ms, decode 0.2986 ms/token
+PASS: 8 measured + 4 warmup, 20480 captured logits, 61440 runner-checked logits; 2 backends
+PASS: N=1 CPU-seq: prefill 0.0400 ms, decode 0.0413 ms/token
+PASS: N=1 CPU-MT2: prefill 0.4221 ms, decode 0.3297 ms/token
+PASS: N=8 CPU-seq: prefill 0.1726 ms, decode 0.0416 ms/token
+PASS: N=8 CPU-MT2: prefill 0.6922 ms, decode 0.2986 ms/token
+PASS: 8 measured + 4 warmup, 20480 captured logits, 61440 runner-checked logits; 2 backends
+PASS: 281/281 prior members, CMake prefix preserved; 0 missing
+PASS: 7 pinned course files
+PASS: 290 bundle members and frozen model/runtime dependencies
+PASS: 290 files, complete frozen dependency closure; C:\Users\leand\Downloads\DATA_F10_T01_ColabBundle.zip
