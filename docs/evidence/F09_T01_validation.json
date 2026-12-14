@@ -1,0 +1,46 @@
+{
+  "task": "F09-T01",
+  "base": "03408d6",
+  "source_sha256_lf": {
+    "CMakeLists.txt": "c9136e86152a60463c6e99c301f1aadc5b8303306f9836ccb83e0f397b431c84",
+    "include/data/request_server.hpp": "cd142397bb2fb5e0eca2a26a0aa51df1f6e95a9c4746cfa30aa50fe794071d0a",
+    "src/server/request_server.cpp": "ba899e016795d7a42f5efe3a99f7031f4b22ba3fc19571bbb55b468b1376e6e6",
+    "tests/unit/test_request_server.cpp": "c188852ef10f2f390482a40309174e9ec07e0c246429037c61383dff9053a391",
+    "scripts/verify_request_server.py": "e5bc2d2e02b2ef06c2d6996a8c05f17824635dc4f64ab2c58bc58da8e8c6ce95"
+  },
+  "linux_missing": [
+    "models/bpe/cpu_seq/merges.tsv",
+    "reference/upstream/ec2/common/cuda_compat.h",
+    "reference/upstream/final_project/reference/README.md",
+    "reference/upstream/final_project/reference/bench_torch.py",
+    "reference/upstream/final_project/reference/export.py",
+    "reference/upstream/final_project/reference/model.py",
+    "reference/upstream/final_project/reference/train.py",
+    "reference/upstream/final_project/server_example/tiny_server.cpp"
+  ],
+  "evidence_sha256_lf": {
+    "F09_T01_stress_linux.json": "343538c60f343743dc08123e123c6623c79fad7daf3feebf2af0752fd4a2be9a",
+    "F09_T01_local_checks.json": "f347acde33c7a4310cda271d1f7abae8f3de29ec99e53e2358610da05505a458",
+    "F09_T01_windows_terminal.txt": "bd13ba6aeb75ce4b0202b28a831edb5a072be5eaaae9a231dbf61f2ae8681e1f"
+  },
+  "windows_terminal": {
+    "ctest": 14,
+    "ctest_seconds": 8.67,
+    "python": 103,
+    "python_seconds": 5.851,
+    "runs": 100,
+    "client_completions": 25200,
+    "prior_members": 242
+  },
+  "additional_linux_recheck": {
+    "runs": 100,
+    "client_completions": 25200,
+    "strict_warnings": true,
+    "exit_code": 0
+  },
+  "limitations": [
+    "Windows JSON and executable not received; strict user audit required",
+    "Stress reports summarize successful iterations, not per-request traces",
+    "Simulated engine; no GPU, network or batching performance claims"
+  ]
+}

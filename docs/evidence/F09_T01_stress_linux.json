@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "task": "F09-T01",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.13.5",
+  "runs": 100,
+  "client_completions": 25200,
+  "clients": [
+    1,
+    4,
+    16
+  ],
+  "requests_per_client": 12,
+  "executable_sha256": "79f425002a29b8e8ff11beb0422ab57b9943d5af41ce15c7da46ef5fd6d8eb7f",
+  "source_sha256_lf": {
+    "CMakeLists.txt": "c9136e86152a60463c6e99c301f1aadc5b8303306f9836ccb83e0f397b431c84",
+    "include/data/request_server.hpp": "cd142397bb2fb5e0eca2a26a0aa51df1f6e95a9c4746cfa30aa50fe794071d0a",
+    "src/server/request_server.cpp": "ba899e016795d7a42f5efe3a99f7031f4b22ba3fc19571bbb55b468b1376e6e6",
+    "tests/unit/test_request_server.cpp": "c188852ef10f2f390482a40309174e9ec07e0c246429037c61383dff9053a391",
+    "scripts/verify_request_server.py": "e5bc2d2e02b2ef06c2d6996a8c05f17824635dc4f64ab2c58bc58da8e8c6ce95"
+  },
+  "prior_members": 234,
+  "missing": [
+    "models/bpe/cpu_seq/merges.tsv",
+    "reference/upstream/ec2/common/cuda_compat.h",
+    "reference/upstream/final_project/reference/README.md",
+    "reference/upstream/final_project/reference/bench_torch.py",
+    "reference/upstream/final_project/reference/export.py",
+    "reference/upstream/final_project/reference/model.py",
+    "reference/upstream/final_project/reference/train.py",
+    "reference/upstream/final_project/server_example/tiny_server.cpp"
+  ],
+  "stdout": [
+    "PASS: 1 clients, 12 unique completions",
+    "PASS: 4 clients, 48 unique completions",
+    "PASS: 16 clients, 192 unique completions",
+    "PASS: FIFO, capacity, exception propagation, drain and closed rejection",
+    "PASS: startup errors and invalid requests"
+  ],
+  "status": "pass",
+  "engine": "simulated"
+}

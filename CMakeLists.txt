@@ -306,3 +306,13 @@ if(USE_CUDA)
   target_compile_definitions(data_kv_cache_benchmark PRIVATE DATA_CACHE_BENCH_CUDA=1)
   target_link_libraries(data_kv_cache_benchmark PRIVATE data_cuda_transformer_opt)
 endif()
+
+# F09-T01: bounded concurrent request queue and single-owner scheduler.
+add_library(data_request_server src/server/request_server.cpp)
+target_link_libraries(data_request_server PUBLIC data_generation Threads::Threads)
+if(BUILD_TESTING)
+  add_executable(test_request_server tests/unit/test_request_server.cpp)
+  target_link_libraries(test_request_server PRIVATE data_request_server)
+  add_test(NAME server.request_queue COMMAND test_request_server)
+  set_tests_properties(server.request_queue PROPERTIES TIMEOUT 60)
+endif()
