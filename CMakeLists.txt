@@ -316,3 +316,13 @@ if(BUILD_TESTING)
   add_test(NAME server.request_queue COMMAND test_request_server)
   set_tests_properties(server.request_queue PROPERTIES TIMEOUT 60)
 endif()
+
+# F09-T02: worker-owned real inference engines and concurrent integration probe.
+add_library(data_inference_engine src/server/inference_engine.cpp)
+target_link_libraries(data_inference_engine PUBLIC data_request_server PRIVATE data_cpu_cache data_cpu_transformer_mt)
+if(USE_CUDA)
+  target_compile_definitions(data_inference_engine PRIVATE DATA_SERVER_CUDA=1)
+  target_link_libraries(data_inference_engine PRIVATE data_cuda_transformer_opt)
+endif()
+add_executable(data_inference_server_probe src/server/inference_server_probe.cpp)
+target_link_libraries(data_inference_server_probe PRIVATE data_inference_engine)
