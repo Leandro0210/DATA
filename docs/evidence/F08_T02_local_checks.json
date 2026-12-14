@@ -1,0 +1,44 @@
+{
+  "task": "F08-T02",
+  "base_main": "82874e8",
+  "local_platform": "Linux CPU-only; no NVCC, GPU, real tokenizer or seven course files",
+  "ctest_passed": 12,
+  "ctest_seconds": 0.92,
+  "python_passed": 97,
+  "python_seconds": 4.05,
+  "strict_host_syntax_cpu_and_cuda_defines": "pass",
+  "ubsan_generation_core": "pass",
+  "prior_source_pins": {
+    "F07-T04": 64,
+    "F08-T01": 7
+  },
+  "prior_bundle_non_cmake": {
+    "raw": 190,
+    "newline_equivalent": 16,
+    "missing_course": 7
+  },
+  "synthetic_tokenizer_validation": {
+    "configurations": 14,
+    "generated_ids": 78,
+    "captured_logits": 79872,
+    "compared_logits": 39936,
+    "max_abs": 0.0,
+    "invalid_cli_rejected": 14,
+    "merges_sha256": "e6ad87ffd31669e4ceac81994121452b6e2a612f7419551438031fb2aea31d64"
+  },
+  "actual_tokenizer_validation": "pending Windows and Colab",
+  "wrapper_utf8_synthetic": "pass",
+  "source_sha256_lf": {
+    "CMakeLists.txt": "9a44ad6f6219e4a62206afe4ae00e2eaedd3a7fb541cc2a42a3a4c6c17d3b3b3",
+    "include/data/generation.hpp": "6435b215c76e6ebaef0592a845738fbcfe8fbc61308fd77d085292a3310a7de1",
+    "src/inference/generation.cpp": "2b9729c459bb79d06835ec61acd9ee358e1464a79c05e9f6c19a446fcdb088f6",
+    "src/inference/generate_cli.cpp": "28719e1093fd2455f8e46e40625ce825e00f216302da9dc5d03cb207fc9c3288",
+    "tests/unit/test_generation.cpp": "b4afb8b4da2925018cd8966c1a54cdd7df97d3f6a1fdc608d7de89e681c38ad9",
+    "scripts/verify_generation.py": "46ed22a94e719679539eecd42828ce01474553b9d029e24e7be72627966ba0f0",
+    "scripts/generate_text.py": "8d318c7d94face846738e6b3cd75bbc5d69e3b626d9ab9b910e7508e34fb183f",
+    "tests/unit/test_generation_reference.py": "fd8c0b71f562e29a21e331da3ef7a4d82ec33f4f8046eb8a32692cdc754a5882",
+    "scripts/package_generation_colab.py": "75a50aa6ae0caf9bc2c1a0534b8c501ec4b3dc7e4a5d80eb11560cd4c978f77c",
+    "scripts/run_generation_colab.py": "1be01a6eac1c72ee53db585808c1a2268f2bac363bfda5529e90a2b09e7e3ddd",
+    "notebooks/14_text_generation.ipynb": "76596b85083bb3a051962089749759f72ec993fd7cc4852399fd3e3ef343ba44"
+  }
+}
