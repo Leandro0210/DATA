@@ -1,0 +1,39 @@
+{
+  "base_merge": "177632a",
+  "cpu_only": true,
+  "course_reference_required": false,
+  "ctest": {
+    "passed": 12,
+    "total": 12,
+    "seconds": 2.65
+  },
+  "python": {
+    "passed": 103,
+    "total": 103,
+    "seconds": 5.816
+  },
+  "strict_host_syntax_cpu_and_cuda_branch": "pass",
+  "prior_bundle": {
+    "verified": 227,
+    "total": 235,
+    "missing": 8
+  },
+  "gpu_execution": "pending",
+  "linux_archive_sha256": "7cda0ff3fbac13a2ad94a9c4b9692e98a13f32c0dabffabef8f26e1683e745d5",
+  "runs": {
+    "smoke": {
+      "measured_runs": 16,
+      "warmup_runs": 8,
+      "logits_verified": 122880,
+      "max_abs_sequential": 0.0,
+      "capture_sha256": "e92d4c4b674f9bb14565a297828bf104f9e2242b65367effa51a8483baa2306c"
+    },
+    "greedy": {
+      "measured_runs": 4,
+      "warmup_runs": 4,
+      "logits_verified": 409600,
+      "max_abs_sequential": 0.0,
+      "capture_sha256": "49fcc9c4e07a525a1cbdc0e3caca3f31c833021bfc5de41bf877889bdfa2ed6b"
+    }
+  }
+}

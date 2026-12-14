@@ -298,3 +298,11 @@ if(BUILD_TESTING)
   target_link_libraries(test_generation PRIVATE data_generation)
   add_test(NAME inference.generation COMMAND test_generation)
 endif()
+
+# F08-T03: controlled KV cache vs stateless recomputation benchmark.
+add_executable(data_kv_cache_benchmark src/inference/kv_cache_benchmark.cpp)
+target_link_libraries(data_kv_cache_benchmark PRIVATE data_cpu_cache data_cpu_transformer_mt)
+if(USE_CUDA)
+  target_compile_definitions(data_kv_cache_benchmark PRIVATE DATA_CACHE_BENCH_CUDA=1)
+  target_link_libraries(data_kv_cache_benchmark PRIVATE data_cuda_transformer_opt)
+endif()
