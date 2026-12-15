@@ -1,0 +1,243 @@
+{
+  "task": "F11",
+  "source_commit": "21d017e4257160de972fb171fc58a2de73b17622",
+  "status": "PASS",
+  "archive_sha256": "eef045e2dbb9cc062254b6a8e05fda5a8e9da93be565984498a00a73f0f84d66",
+  "members_sha256": {
+    "archive_final.log": "de16bcd8fd911943761f35aa18bd8f16ef9625f988787f2f5437e64b8de90aa8",
+    "archive_scoreboard.log": "c81f3fb2d8af215a845304312bd01ce14dd109ecdeb1d741448dab846126ea08",
+    "build_cpu_cuda.log": "98ca1cece90f6d35d13218bf09684d7b41b95f86372c8da3580c05218a08c33f",
+    "cmake.log": "246a2f1394c1f89d947b498ec32196bac864589d0a4aa532c7990a6e011e9fa8",
+    "cpu.log": "9e3bbe7d46ba4589e27388ab08dfcc3d34d81af93aef14e1d7de1bbff6a616f2",
+    "demo.log": "c14749b0257f909ba3d4ec00b71dbf985907fda071421ac8d3f9a75af7734d1f",
+    "demo_live.json": "e46133543349fca466d2003c03d2d2f922ba2e65311eeca213202f892686462b",
+    "gcc.log": "59d1cbef41d4ae78d5063d525b7aa13d18dc0493ea00537efc19b2ee398cb5a8",
+    "gpu.log": "f54048f31c653381541d777a48aa6e341f56484427ed901a049bf1e92d25812d",
+    "greedy50.log": "d7cfdd7dee094298a734c6839182b3f1984706e9a3ca2830a0abea5b4daff692",
+    "greedy50_raw.json": "eaf3ec7be86adf750e0b7627f4c3d637c19f7d596fa8457c0e910c092feaf985",
+    "greedy50_summary.json": "f9a145e94da3b61add593164746456771249c79c9acb47cf04665aacecf765b7",
+    "memory.log": "5b1b882388bd79422df5d2a01e1a9e7aeb701d87de769e0234c59ca2a4063915",
+    "nvcc.log": "fc7ce0c80d28ed925fd490dc4e3915ce620fcf115f965189688c6f049243aad5",
+    "python_tests.log": "e142530cbadbc78d4a59682d2cd80f7e912126fa0591baf2a51a72f31f7838db",
+    "regenerate_scoreboard.log": "9710229d35460a57b64f4f3242ef353d3d846e5302de63854d4aba02b9277d9e",
+    "run_status.json": "9be506f6ace4b110e5b7506b4ee73ff0f023af30533df866b9a34e3ffe7e9898",
+    "tables/f10_t04/crossovers.json": "40dcce60a23d86ff3f0b053055251c11f8efc3a0e1fba595b0cd73de125363d4",
+    "tables/f10_t04/dashboard.html": "63d1f35514950242cf7406647db2a2954506f52f9c20e5b9cfad236dcd325b2e",
+    "tables/f10_t04/manifest.json": "496d9ae9b53483e3b258ae982e544dae32a87ffd6ca494fb91fecbc7a17c690f",
+    "tables/f10_t04/metrics.csv": "ab4a80c9a16992e09c988c67cab539bd56449ba5f03ac8b9387a26d174322efb",
+    "tables/f10_t04/profile.csv": "acad911fcf2284fab8bcff973a7f03ebb7a9b0d41daa20ef35690946d65e901f",
+    "tables/f10_t04/provenance.json": "524deed2c7799ada3bb3381c91c7fd2cd0468858f5becd7efa1b3810acbd90e8",
+    "tables/f10_t04/roofline.csv": "6e33d763e6ee42937869c1f9f7ebe220301cdcd6f24a7e6e857f052f3bfe19f6",
+    "tables/f10_t04/speedups.csv": "7dee65395fab586d037ea1f37620910a23053dd0f6f939bb87e5a7cd8edc63ab",
+    "tables/f10_t04/summary.json": "ee936b114e7fa1f92c586687b559ac921f91fc3f8170c1392b59222bb7aa9a4c",
+    "tables/f10_t04/training_history.csv": "30f058e490db320a9827977eeae34748a057874d432348de6840ffad3db52896",
+    "tables/f10_t04_final/encoding.json": "0be5b9d4b162b1656274d034d4686d4c0af0b13e57463d8dc507f3a943575062",
+    "tables/f10_t04_final/kernels.json": "3a326e6dcde3692057551b72d24f36781af51f6e4e8375df46932f2ffbf8e6ae",
+    "tables/f10_t04_final/metrics.csv": "d7f937b25783bbb73543a58efe82d5aee685e68d8de53d49549b4272438bf831",
+    "tables/f10_t04_final/server.json": "d38fef9c4aefab7baeed8899d13fcf0f9c68384df9abb5a45747167b05cac9b1",
+    "tables/f10_t04_final/training.json": "56d851a1a006eb4404cd34e89a1ba6a742f982eb0880728afafaf76a8cedd3aa",
+    "versions.log": "b513553b2a9a8f70c18c435fb0fc72f72746cfdd4f7ea03cc5f46a4f88e77f0b"
+  },
+  "stages": {
+    "restore_344": "PASS",
+    "gpu": "PASS",
+    "nvcc": "PASS",
+    "gcc": "PASS",
+    "cmake": "PASS",
+    "cpu": "PASS",
+    "memory": "PASS",
+    "versions": "PASS",
+    "archive_final": "PASS",
+    "archive_scoreboard": "PASS",
+    "regenerate_scoreboard": "PASS",
+    "build_cpu_cuda": "PASS",
+    "python_tests": "PASS",
+    "greedy50": "PASS",
+    "demo": "PASS"
+  },
+  "ctest_cpu": 15,
+  "ctest_cuda": 24,
+  "python_tests": 149,
+  "greedy": {
+    "rows": [
+      {
+        "prompt": "La selección boliviana de fútbol",
+        "backend": "cpu-seq",
+        "generated": 50,
+        "matching_tokens": 50,
+        "compared_logits": 51200,
+        "max_abs": 1.4312609863509351e-05,
+        "max_tolerance_fraction": 0.006375535386757793,
+        "first_difference": null
+      },
+      {
+        "prompt": "La selección boliviana de fútbol",
+        "backend": "cpu-mt",
+        "generated": 50,
+        "matching_tokens": 50,
+        "compared_logits": 51200,
+        "max_abs": 1.4312609863509351e-05,
+        "max_tolerance_fraction": 0.006375535386757793,
+        "first_difference": null
+      },
+      {
+        "prompt": "La selección boliviana de fútbol",
+        "backend": "cuda-naive",
+        "generated": 50,
+        "matching_tokens": 50,
+        "compared_logits": 51200,
+        "max_abs": 1.4334106445801353e-05,
+        "max_tolerance_fraction": 0.006734097480428127,
+        "first_difference": null
+      },
+      {
+        "prompt": "La selección boliviana de fútbol",
+        "backend": "cuda-opt",
+        "generated": 50,
+        "matching_tokens": 50,
+        "compared_logits": 51200,
+        "max_abs": 4.883200683591937e-06,
+        "max_tolerance_fraction": 0.004235260165233672,
+        "first_difference": null
+      },
+      {
+        "prompt": "Fútbol en Bolivia",
+        "backend": "cpu-seq",
+        "generated": 50,
+        "matching_tokens": 50,
+        "compared_logits": 51200,
+        "max_abs": 1.4349035645011554e-05,
+        "max_tolerance_fraction": 0.006410522933984095,
+        "first_difference": null
+      },
+      {
+        "prompt": "Fútbol en Bolivia",
+        "backend": "cpu-mt",
+        "generated": 50,
+        "matching_tokens": 50,
+        "compared_logits": 51200,
+        "max_abs": 1.4349035645011554e-05,
+        "max_tolerance_fraction": 0.006410522933984095,
+        "first_difference": null
+      },
+      {
+        "prompt": "Fútbol en Bolivia",
+        "backend": "cuda-naive",
+        "generated": 50,
+        "matching_tokens": 50,
+        "compared_logits": 51200,
+        "max_abs": 1.432841796855655e-05,
+        "max_tolerance_fraction": 0.00620783890488248,
+        "first_difference": null
+      },
+      {
+        "prompt": "Fútbol en Bolivia",
+        "backend": "cuda-opt",
+        "generated": 50,
+        "matching_tokens": 50,
+        "compared_logits": 51200,
+        "max_abs": 6.678124999659474e-06,
+        "max_tolerance_fraction": 0.005300182770029217,
+        "first_difference": null
+      },
+      {
+        "prompt": "La Copa del Mundo",
+        "backend": "cpu-seq",
+        "generated": 50,
+        "matching_tokens": 50,
+        "compared_logits": 51200,
+        "max_abs": 1.2390917968119197e-05,
+        "max_tolerance_fraction": 0.006773779128169824,
+        "first_difference": null
+      },
+      {
+        "prompt": "La Copa del Mundo",
+        "backend": "cpu-mt",
+        "generated": 50,
+        "matching_tokens": 50,
+        "compared_logits": 51200,
+        "max_abs": 1.2390917968119197e-05,
+        "max_tolerance_fraction": 0.006773779128169824,
+        "first_difference": null
+      },
+      {
+        "prompt": "La Copa del Mundo",
+        "backend": "cuda-naive",
+        "generated": 50,
+        "matching_tokens": 50,
+        "compared_logits": 51200,
+        "max_abs": 1.33956665031576e-05,
+        "max_tolerance_fraction": 0.008098526206955687,
+        "first_difference": null
+      },
+      {
+        "prompt": "La Copa del Mundo",
+        "backend": "cuda-opt",
+        "generated": 50,
+        "matching_tokens": 50,
+        "compared_logits": 51200,
+        "max_abs": 4.808728027327902e-06,
+        "max_tolerance_fraction": 0.003579795556913528,
+        "first_difference": null
+      }
+    ],
+    "matching_tokens": 600,
+    "compared_logits": 614400,
+    "max_abs": 1.4349035645011554e-05,
+    "max_tolerance_fraction": 0.008098526206955687
+  },
+  "demo": [
+    {
+      "clients": 1,
+      "requests": 6,
+      "tokens": 44,
+      "tokens_s": 1141.9082319463726,
+      "p50_ms": 5.348872,
+      "p95_lower_ms": 9.266134,
+      "peak": 1,
+      "cache_bytes": 12656640,
+      "decode_histogram": [
+        0,
+        38,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "clients": 4,
+      "requests": 24,
+      "tokens": 176,
+      "tokens_s": 2085.567912703436,
+      "p50_ms": 10.839831499999999,
+      "p95_lower_ms": 23.416402,
+      "peak": 4,
+      "cache_bytes": 12656640,
+      "decode_histogram": [
+        0,
+        0,
+        0,
+        0,
+        38
+      ]
+    },
+    {
+      "clients": 16,
+      "requests": 96,
+      "tokens": 704,
+      "tokens_s": 2379.616800098665,
+      "p50_ms": 41.77875,
+      "p95_lower_ms": 80.862957,
+      "peak": 4,
+      "cache_bytes": 12656640,
+      "decode_histogram": [
+        0,
+        5,
+        2,
+        1,
+        149
+      ]
+    }
+  ],
+  "scope": "Historical tables verified from archives; no new benchmark timings. Demo waves diagnostic; video not verified."
+}

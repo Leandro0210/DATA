@@ -1,0 +1,8 @@
+{
+  "README.md": "b673df3414b916359bb330eece3a030d836ad63d19af74c2e9fea34655be16ac",
+  "docs/F11_DELIVERY.md": "5e5d20ade1acd8a4f90519efe832ed03b710049cdabb5aff60e6cf7b69088ffe",
+  "docs/F11_DEMO.md": "372b26529ad2633d92044c786dfd0e742c0473e4dfc204b9a3787714b5b53448",
+  "notebooks/25_final_reproduction.ipynb": "13a6a9383fa156ce39a562144921d634baf982391036c1ee93cfe6b38b898a4e",
+  "scripts/f11_delivery.py": "e8d9f7301455cfe28ac91f91ffbad0ff58fefce3d48206f3671fcc7448f783d1",
+  "tests/unit/test_f11_delivery.py": "8477a5c1cbe64d5a24db6bf3fd1be0f2a007e916351a68ddbfd2357702658b92"
+}
