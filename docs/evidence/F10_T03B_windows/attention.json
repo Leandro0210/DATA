@@ -1,0 +1,233 @@
+{
+  "task": "S4",
+  "mode": "smoke",
+  "torch_cpu": false,
+  "source_sha256_lf": {
+    "CMakeLists.txt": "73bb207ef0d25094ba69c65a2a7130140df9dedc76277b94960f7c927f6fc32c",
+    "src/inference/scoreboard_attention.cpp": "19ebdd177b4d81b8679bdac1403eb72056110a81213664e50eef366771dabb75",
+    "scripts/benchmark_complementary.py": "f1b4752a0866ab788f3229dfce9413180459b6a078df884a62d746edd03e52e7",
+    "scripts/scoreboard_torch.py": "dd62b7c0b6460fa78183a8d8df7721995e4798be4c4e9766b299a1b60b04eee5",
+    "scripts/scoreboard_hf_bpe.py": "ba7f888d3b91a630bc83c1dec435af1f2326b142fb8e0775c353e081f1d39bab",
+    "tests/unit/test_complementary_benchmark.py": "db84d9fee521ec114500238b53b1cff8812e435a42c1a39b3b655d3784c735c7"
+  },
+  "executable_sha256": "b3f8c9358540c90bb54db6b69ccd191184262cd6f43e433b6db88f329ee392a5",
+  "groups": [
+    {
+      "n": 8,
+      "d": 32,
+      "heads": 4,
+      "window": 0,
+      "backend": "CPU-seq",
+      "warmup": 1,
+      "runs": 2,
+      "capture": "attention_00.fp32",
+      "sha256": "263144e875ff6c5ba345f35fefb9bf6514e5cacb08c9ac7484b00be8966687f0",
+      "times_ns": [
+        17200,
+        8600,
+        3800
+      ]
+    },
+    {
+      "n": 8,
+      "d": 32,
+      "heads": 4,
+      "window": 0,
+      "backend": "CPU-MT2",
+      "warmup": 1,
+      "runs": 2,
+      "capture": "attention_01.fp32",
+      "sha256": "263144e875ff6c5ba345f35fefb9bf6514e5cacb08c9ac7484b00be8966687f0",
+      "times_ns": [
+        1586500,
+        73000,
+        135700
+      ]
+    },
+    {
+      "n": 8,
+      "d": 32,
+      "heads": 4,
+      "window": 4,
+      "backend": "CPU-seq",
+      "warmup": 1,
+      "runs": 2,
+      "capture": "attention_02.fp32",
+      "sha256": "808110a9c451df512107edf76dd00f457bbda21a4c901d72b4fad6b1fcf26c34",
+      "times_ns": [
+        16700,
+        4400,
+        3200
+      ]
+    },
+    {
+      "n": 8,
+      "d": 32,
+      "heads": 4,
+      "window": 4,
+      "backend": "CPU-MT2",
+      "warmup": 1,
+      "runs": 2,
+      "capture": "attention_03.fp32",
+      "sha256": "808110a9c451df512107edf76dd00f457bbda21a4c901d72b4fad6b1fcf26c34",
+      "times_ns": [
+        1891900,
+        73900,
+        38700
+      ]
+    },
+    {
+      "n": 16,
+      "d": 32,
+      "heads": 4,
+      "window": 0,
+      "backend": "CPU-seq",
+      "warmup": 1,
+      "runs": 2,
+      "capture": "attention_04.fp32",
+      "sha256": "87f0acb083e83b40a2247624e90476917e6487f5fcd18cd9ded6d6df37671fbb",
+      "times_ns": [
+        39900,
+        16400,
+        12600
+      ]
+    },
+    {
+      "n": 16,
+      "d": 32,
+      "heads": 4,
+      "window": 0,
+      "backend": "CPU-MT2",
+      "warmup": 1,
+      "runs": 2,
+      "capture": "attention_05.fp32",
+      "sha256": "87f0acb083e83b40a2247624e90476917e6487f5fcd18cd9ded6d6df37671fbb",
+      "times_ns": [
+        1643800,
+        62900,
+        47200
+      ]
+    },
+    {
+      "n": 16,
+      "d": 32,
+      "heads": 4,
+      "window": 4,
+      "backend": "CPU-seq",
+      "warmup": 1,
+      "runs": 2,
+      "capture": "attention_06.fp32",
+      "sha256": "1a87c1c7696aec5ebf9b2aa38e2e684e7c17e8b2e931eed50cbaab8bd4eb22f1",
+      "times_ns": [
+        27500,
+        9900,
+        9200
+      ]
+    },
+    {
+      "n": 16,
+      "d": 32,
+      "heads": 4,
+      "window": 4,
+      "backend": "CPU-MT2",
+      "warmup": 1,
+      "runs": 2,
+      "capture": "attention_07.fp32",
+      "sha256": "1a87c1c7696aec5ebf9b2aa38e2e684e7c17e8b2e931eed50cbaab8bd4eb22f1",
+      "times_ns": [
+        1936300,
+        103700,
+        57800
+      ]
+    }
+  ],
+  "summary": {
+    "groups": [
+      {
+        "n": 8,
+        "d": 32,
+        "heads": 4,
+        "window": 0,
+        "backend": "CPU-seq",
+        "median_ms": 0.0062,
+        "max_abs": 0.0,
+        "max_fraction": 0.0
+      },
+      {
+        "n": 8,
+        "d": 32,
+        "heads": 4,
+        "window": 0,
+        "backend": "CPU-MT2",
+        "median_ms": 0.10435,
+        "max_abs": 0.0,
+        "max_fraction": 0.0
+      },
+      {
+        "n": 8,
+        "d": 32,
+        "heads": 4,
+        "window": 4,
+        "backend": "CPU-seq",
+        "median_ms": 0.0038,
+        "max_abs": 0.0,
+        "max_fraction": 0.0
+      },
+      {
+        "n": 8,
+        "d": 32,
+        "heads": 4,
+        "window": 4,
+        "backend": "CPU-MT2",
+        "median_ms": 0.0563,
+        "max_abs": 0.0,
+        "max_fraction": 0.0
+      },
+      {
+        "n": 16,
+        "d": 32,
+        "heads": 4,
+        "window": 0,
+        "backend": "CPU-seq",
+        "median_ms": 0.0145,
+        "max_abs": 0.0,
+        "max_fraction": 0.0
+      },
+      {
+        "n": 16,
+        "d": 32,
+        "heads": 4,
+        "window": 0,
+        "backend": "CPU-MT2",
+        "median_ms": 0.05505,
+        "max_abs": 0.0,
+        "max_fraction": 0.0
+      },
+      {
+        "n": 16,
+        "d": 32,
+        "heads": 4,
+        "window": 4,
+        "backend": "CPU-seq",
+        "median_ms": 0.00955,
+        "max_abs": 0.0,
+        "max_fraction": 0.0
+      },
+      {
+        "n": 16,
+        "d": 32,
+        "heads": 4,
+        "window": 4,
+        "backend": "CPU-MT2",
+        "median_ms": 0.08075,
+        "max_abs": 0.0,
+        "max_fraction": 0.0
+      }
+    ],
+    "measured": 16,
+    "warmup": 8,
+    "captured_values": 3072,
+    "repeat_checked_values": 9216,
+    "max_abs": 0.0
+  }
+}
