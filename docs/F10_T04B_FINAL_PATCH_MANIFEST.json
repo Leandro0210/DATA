@@ -1,0 +1,14 @@
+{
+  "task": "F10-T04B-final",
+  "files": {
+    "scripts/package_f10_final_colab.py": "26e64359b06f4ddc416e3643a06b0fd049fd36da28e257a07569a6de2a00a592",
+    "scripts/benchmark_f10_final.py": "323785b8e6f94e634988eaa0947678501b020bc10028c3ea9072c7a03b8c6276",
+    "scripts/run_f10_final_colab.py": "b2d3f3e588fffcf362e3ff4edcae2315739aaf7828c3ba0c94ece0fc38ee5795",
+    "cmake/F10_T04BFinal.cmake": "55225710c1b3647b389e5febe6f61ed60417b9599da89f89ebe5162afc792d39",
+    "notebooks/24_final_experimental_coverage.ipynb": "18947f72a452cd76973761422677eacc4722da14c8eca8b6f8f54733a844b694",
+    "docs/F10_T04B_FINAL.md": "bbc9f23e75ee74ef9018380aee72dcc6b93196ca6d64d3c1fecf68908c4c34b3",
+    "tests/unit/test_f10_final.py": "cd9b416ce8ee2be4a6d6059661fa0179ffc8d49183d7271bb244b7781e528219",
+    "src/tokenizer/f10_encode_append.cuh": "2e44ce1f455d6c816e559dcd66ad11fe6af91d47dbe2b74d51dd458590ded62f",
+    "src/inference/f10_kernel_events.cpp": "55fd48e07523546d9c422abd798713db90c9259538bd999c4e9cb017df9e0efa"
+  }
+}
