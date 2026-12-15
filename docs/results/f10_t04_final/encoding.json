@@ -1,0 +1,85 @@
+{
+  "groups": [
+    {
+      "backend": "cpu_seq",
+      "documents": 71,
+      "input_bytes": 2861180,
+      "output_tokens": 971386,
+      "split_aggregate_seconds": {
+        "median": 0.9086590315,
+        "min": 0.889618337,
+        "max": 1.5400284960000001,
+        "p05": 0.8949104418499999,
+        "p95": 1.3030236444
+      },
+      "split_aggregate_bytes_per_second": {
+        "median": 3148797.508276713,
+        "min": 1857874.7129884276,
+        "max": 3216188.2022897196,
+        "p05": 2292398.6832475625,
+        "p95": 3197305.564350091
+      }
+    },
+    {
+      "backend": "cpu_mt",
+      "documents": 71,
+      "input_bytes": 2861180,
+      "output_tokens": 971386,
+      "split_aggregate_seconds": {
+        "median": 0.865231242,
+        "min": 0.839484944,
+        "max": 0.885323847,
+        "p05": 0.8451496403000001,
+        "p95": 0.8818444573499999
+      },
+      "split_aggregate_bytes_per_second": {
+        "median": 3306853.335322395,
+        "min": 3231789.146644324,
+        "max": 3408256.479701678,
+        "p05": 3244602.225356889,
+        "p95": 3385597.934846991
+      }
+    },
+    {
+      "backend": "cuda_opt",
+      "documents": 71,
+      "input_bytes": 2861180,
+      "output_tokens": 971386,
+      "split_aggregate_seconds": {
+        "median": 0.245474162,
+        "min": 0.24216292,
+        "max": 0.254090853,
+        "p05": 0.2431041139,
+        "p95": 0.25240575060000003
+      },
+      "split_aggregate_bytes_per_second": {
+        "median": 11655732.64791916,
+        "min": 11260460.44640576,
+        "max": 11815103.650055096,
+        "p05": 11336255.60672156,
+        "p95": 11769576.115400275
+      }
+    },
+    {
+      "backend": "hf-bytelevel",
+      "documents": 71,
+      "input_bytes": 2861180,
+      "output_tokens": 1024747,
+      "split_aggregate_seconds": {
+        "median": 1.4628892125,
+        "min": 1.415973963,
+        "max": 2.520674094,
+        "p05": 1.42126003875,
+        "p95": 2.0602474248
+      },
+      "split_aggregate_bytes_per_second": {
+        "median": 1955842.031613801,
+        "min": 1135085.2562854164,
+        "max": 2020644.4996616086,
+        "p05": 1484081.7345763124,
+        "p95": 2013163.1490333942
+      }
+    }
+  ],
+  "scope": "sum of independently timed train/val/test passes; DATA includes copy/host-ready IDs, HF different pretokenization; output serialization and independent roundtrip outside time"
+}

@@ -52,3 +52,7 @@ F07-T04 B1 profile: N64 + 32 decode steps, raw `.nsys-rep` and SQLite in `docs/e
 - F09/F07 prior sanitizer and ThreadSanitizer evidence covers their original configurations; not a new run in this phase. No claim of fresh GPU validation.
 
 This register deliberately separates accepted scoreboard results from all PDF requirements. Do not label the entire project complete before evaluating these gaps and documenting any remaining limitations in the report.
+
+## F10-T04B — Final experimental acceptance
+
+PR #40 merged at `3cc921e`; Windows 4/4 focused tests, strict 344-member bundle. Colab T4: 24 CTest and 4 Python tests passed, four experimental stages PASS, 168/168 evidence hashes. BPE 256/512 formal and 768 prior, encoding 71 documents with exact DATA IDs and roundtrip, serving B1/B4/B16/B64 (364 measured width-64 steps), CUDA event/host-ready QKV/FC1/FC2. Offline audit recomputes raw distributions and verifies archive/response consistency. No repeated model training or prior scoreboard retiming. See `docs/VALIDATION_F10_T04B_FINAL.md`, `docs/REQUIREMENTS.md`, `docs/SCOREBOARD.md` and `docs/results/f10_t04_final/`. The original F10-T04A outputs and pre-run bundle inputs stay frozen. Torch Compiled unavailable; non-universal PCIe and TTFT scope and other partial coverage remain explicit. F10 experimental milestone accepted subject to local strict verification and merge; next F11 final deliverables (notebook, README, report, demo and presentation). Historical pending notes above refer to their original date.
