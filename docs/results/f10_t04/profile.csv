@@ -1,0 +1,5 @@
+source,backend,phase,wall_ms,kernels,kernel_sum_ms,gpu_kernel_copy_union_ms,uncovered_ms,malloc,free,sync,h2d_bytes,d2h_bytes,other_copy_bytes
+F07_T04,naive,decode,113.415118,3168,92.469498,92.524153,20.890965,2048,2048,288,128,131072,0
+F07_T04,naive,prefill,13.673418,105,12.881486,12.884398,0.78902,65,65,9,256,4096,1024
+F07_T04,opt,decode,29.337112,2592,24.904077,25.061893,4.275219,0,0,64,128,131072,32768
+F07_T04,opt,prefill,2.730173,87,2.51091,2.515902,0.214271,0,0,2,256,4096,1024

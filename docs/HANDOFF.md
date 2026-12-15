@@ -201,3 +201,7 @@ Start at `bb3c658`, branch `feature/complementary-scoreboard`. Compile CPU Relea
 ## F10-T03B validation
 
 Windows 15/15 CTest, 136/136 Python, S4 smoke 16+8 rounds, 3072 captured values. Colab T4 12/12 commands, 24 CTest, 136 Python. S4 360+72 rounds, 11010048 captured values, max abs 1.7881393e-7. N2048 CUDA-opt full/window128 19.825/3.678 ms. S6 50+10 rounds, all 48 DATA merge files exact; CUDA-opt 0.583005 s vs CPU-seq 4.879473 s and HF 1.055522 s; HF different pretokenizer, 919989 vs DATA 872312 IDs. S7 48 waves, 4608 requests/33792 IDs, 44 independent sampling decisions, 22528 equal-prefix logits, all natural cases match; continuous 2505.399 tokens/s vs Torch FIFO 187.777, not equivalent scheduling; DATA FIFO 2006.727. Torch compiled retry exit -6 LLVM internal error, no accepted timings. Local audit 310/321 files, missing original corpus and reference paths; strict original Windows directory, executable and corpus checks required before PR38. See docs/VALIDATION_F10_T03B.md. Next F10-T04 consolidation and F11 delivery.
+
+## F10-T04A handoff
+
+Base `732f75f`; branch `feature/experimental-consolidation`. Run `python -X utf8 scripts/consolidate_experiments.py`, repeat with `--verify`, and run five targeted tests in `tests/unit/test_experimental_consolidation.py`. No Colab or recompilation for this synthesis. Open docs/results/f10_t04/dashboard.html; send terminal output before commit. F10-T04 additional profiling and coverage gaps remain explicit.
