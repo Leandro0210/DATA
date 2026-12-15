@@ -1,0 +1,7 @@
+# F11 — Validación de reproducción y entrega
+
+**PASS técnico.** PR41 `21d017e4257160de972fb171fc58a2de73b17622` restaurado. Windows: 3/3 pruebas, 344/344 inputs, 7 equivalencias CRLF/LF, 28 activos externos. Colab: Tesla T4 SM75, 15 GiB, driver 580.82.07, CUDA 13.0, Torch 2.14.1+cu130, tokenizers 0.23.3; 15/15 etapas, 15 CTests CPU, 24 CTests CUDA, 149 pruebas Python. ZIP original y JSON de aceptación en `docs/evidence/`.
+
+Auditoría offline `python -X utf8 scripts/audit_f11_closure.py`: 33 hashes, 600/600 IDs greedy y 614400 logits contra Torch, máximo absoluto 1.4349035645011554e-5, sin diferencias de argmax en tres prompts y cuatro backends. Demo: 126 solicitudes medidas, 924 tokens, cero fallos, histogramas conservados. 1/4/16 clientes, cuatro slots; 1141.9/2085.6/2379.6 tokens/s (ondas diagnósticas, no medianas formales). No equivale a video grabado.
+
+El informe se genera con `python -X utf8 scripts/build_final_report.py` (dependencias reportlab y matplotlib). Lee la bitácora original completa del repositorio y los resultados de evidencia, crea gráficas y apéndices de tablas consolidadas. Se preservan los datos crudos en ZIP/JSON de evidencia, no se reemplazan por tablas. Ejecutar el generador antes de `python -X utf8 scripts/finalize_f11_docs.py`. El generador no necesita GPU. El notebook reconstruye y verifica tablas históricas; no repite cada benchmark. No declarar cobertura universal de Torch Compiled, PCIe, TTFT, ni gráficos aislados de todos los experimentos. Video y entrega externa pendientes de confirmar.

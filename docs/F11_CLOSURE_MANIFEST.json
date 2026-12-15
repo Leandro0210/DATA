@@ -1,0 +1,10 @@
+{
+  "docs/F11_VALIDATION.md": "d013ee123f01d96446e41126b5f77daeddaf2ac9bc85c4aefc2fd435709f1844",
+  "docs/evidence/DATA_F11_ColabEvidence.zip": "eef045e2dbb9cc062254b6a8e05fda5a8e9da93be565984498a00a73f0f84d66",
+  "docs/evidence/F11_validation.json": "e23750e467684d3beb5351e3b1bb53908c1b480d90f0fd19523ba023b070cd0c",
+  "scripts/audit_f11_closure.py": "3aacff7097df158a72a0f0cd88f61d8a237aa44a3b28ddde2d41860a382a9b60",
+  "scripts/build_final_report.py": "0c82b20991bb7604fe74af6676c5120b35a60f02d958fcb617853ff665fc6e16",
+  "scripts/finalize_f11_docs.py": "56acd6a7dfc3643a693585053a708fc7b49d3a92b08b896f090e7791be62cc03",
+  "README.md": "78381d7748bcb490be09aa936bc12aa59ad87cc296291b557b13afbb1aabc8e7",
+  "docs/F11_REPORT_REVISION.md": "4c7f04d0f12e9a791d892c437ab2d5b267d41a63a8d42a8a1be15dd6345384cc"
+}
