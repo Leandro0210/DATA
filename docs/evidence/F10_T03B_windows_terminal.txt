@@ -1,0 +1,436 @@
+
+leand@Leandro MINGW64 ~/DATA (main)
+$ cd "$HOME/DATA"
+
+git switch main
+
+git pull --ff-only origin main
+
+git status
+
+git switch -c feature/complementary-scoreboard
+Already on 'main'
+Your branch is up to date with 'origin/main'.
+        From https://github.com/Leandro0210/DATA
+ * branch            main       -> FETCH_HEAD
+Already up to date.
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+Switched to a new branch 'feature/complementary-scoreboard'
+
+leand@Leandro MINGW64 ~/DATA (feature/complementary-scoreboard)
+$ python - <<'PY'
+from pathlib import Path
+import subprocess
+import zipfile
+
+assert not subprocess.check_output(
+    ["git", "status", "--porcelain"]
+).strip(), "Existen cambios locales pendientes"
+
+archive = (
+    Path.home() / "Downloads" /
+    "DATA_F10_T03B_Complementary_Scoreboard.zip"
+)
+
+allowed = {
+    "CMakeLists.txt",
+    "docs/PROJECT_STATUS.md",
+    "docs/HANDOFF.md"
+}
+
+with zipfile.ZipFile(archive) as z:
+    assert z.testzip() is None
+
+    collisions = [
+        n for n in z.namelist()
+        if Path(n).exists() and n not in allowed
+    ]
+
+    if collisions:
+        raise RuntimeError(f"Colisiones: {collisions}")
+
+    z.extractall(".")
+
+print("F10-T03B integrado correctamente")
+PY
+
+git status --short
+F10-T03B integrado correctamente
+ M CMakeLists.txt
+ M docs/HANDOFF.md
+ M docs/PROJECT_STATUS.md
+?? docs/F10_T03B_COMPLEMENTARY_SCOREBOARD.md
+?? docs/MANIFEST_F10_T03B.md
+?? docs/evidence/F10_T03B_local_checks.json
+?? docs/evidence/F10_T03B_local_smoke.zip
+?? notebooks/22_complementary_scoreboard.ipynb
+?? scripts/benchmark_complementary.py
+?? scripts/package_complementary_colab.py
+?? scripts/run_complementary_colab.py
+?? scripts/scoreboard_hf_bpe.py
+?? scripts/scoreboard_torch.py
+?? src/inference/scoreboard_attention.cpp
+?? tests/unit/test_complementary_benchmark.py
+
+leand@Leandro MINGW64 ~/DATA (feature/complementary-scoreboard)
+$ source scripts/use_mingw.sh
+
+cmake -S . -B build \
+  -G "MinGW Makefiles" \
+  -DCMAKE_CXX_COMPILER=g++ \
+  -DCMAKE_BUILD_TYPE=Release \
+  -DUSE_CUDA=OFF \
+  -DREQUIRE_COURSE_REFERENCE=ON
+
+cmake --build build --parallel 4
+-- Configuring done (0.5s)
+-- Generating done (4.1s)
+-- Build files have been written to: C:/Users/leand/DATA/build
+[  2%] Built target data_core
+[  4%] Built target data_bpe
+[  6%] Built target data_sampling
+[  8%] Built target test_compat
+[ 10%] Built target data_info
+[ 12%] Built target test_config
+[ 14%] Built target data_bpe_cli
+[ 16%] Built target test_bpe
+[ 18%] Built target data_bpe_mt
+[ 20%] Built target data_bpe_codec
+[ 22%] Built target data_weights
+[ 24%] Built target data_sampling_probe
+[ 26%] Built target test_sampling
+[ 28%] Built target data_generation
+[ 30%] Built target data_bpe_mt_cli
+[ 32%] Built target test_bpe_mt
+[ 34%] Built target data_weights_info
+[ 36%] Built target test_weights
+[ 38%] Built target data_cpu_ops
+[ 40%] Built target test_generation
+[ 42%] Built target data_request_server
+[ 44%] Built target data_cpu_ops_probe
+[ 46%] Built target test_cpu_ops
+[ 48%] Built target data_cpu_transformer
+[ 51%] Built target data_cpu_ops_mt
+[ 53%] Built target test_request_server
+[ 55%] Built target data_cpu_transformer_cli
+[ 57%] Built target test_cpu_transformer
+[ 59%] Built target data_cpu_cache
+[ 61%] Built target data_cpu_ops_mt_probe
+[ 63%] Built target test_cpu_ops_mt
+[ 65%] Built target data_cpu_transformer_mt
+[ 66%] Building CXX object CMakeFiles/data_scoreboard_attention.dir/src/inference/scoreboard_attention.cpp.obj
+[ 68%] Built target data_cpu_cache_cli
+[ 70%] Built target test_cpu_cache
+[ 73%] Built target data_continuous_server
+[ 75%] Built target data_unified_benchmark
+[ 77%] Built target data_cpu_transformer_mt_cli
+[ 79%] Built target test_cpu_transformer_mt
+[ 81%] Built target data_cpu_benchmark
+[ 83%] Built target data_generate
+[ 85%] Built target data_kv_cache_benchmark
+[ 87%] Built target data_inference_engine
+[ 89%] Built target data_continuous_probe
+[ 91%] Built target test_continuous_server
+[ 92%] Built target data_batch_diagnostic
+[ 94%] Built target data_concurrent_benchmark
+[ 96%] Built target data_scaling_benchmark
+[ 98%] Building CXX object CMakeFiles/data_sampled_benchmark.dir/src/inference/sampled_benchmark.cpp.obj[ 98
+%] Linking CXX executable data_scoreboard_attention.exe
+[ 99%] Built target data_inference_server_probe
+[ 99%] Built target data_scoreboard_attention
+[100%] Linking CXX executable data_sampled_benchmark.exe
+[100%] Built target data_sampled_benchmark
+
+leand@Leandro MINGW64 ~/DATA (feature/complementary-scoreboard)
+$ ctest --test-dir build --output-on-failure
+Internal ctest changing into directory: C:/Users/leand/DATA/build
+Test project C:/Users/leand/DATA/build
+      Start  1: foundation.config
+ 1/15 Test  #1: foundation.config ................   Passed    0.13 sec
+      Start  2: foundation.cli
+ 2/15 Test  #2: foundation.cli ...................   Passed    0.10 sec
+      Start  3: foundation.cuda_emulation
+ 3/15 Test  #3: foundation.cuda_emulation ........   Passed    0.12 sec
+      Start  4: bpe.cpu_sequential
+ 4/15 Test  #4: bpe.cpu_sequential ...............   Passed    0.24 sec
+      Start  5: bpe.cpu_multithreaded
+ 5/15 Test  #5: bpe.cpu_multithreaded ............   Passed    1.10 sec
+      Start  6: inference.tllm_weights
+ 6/15 Test  #6: inference.tllm_weights ...........   Passed    0.06 sec
+      Start  7: inference.cpu_operations
+ 7/15 Test  #7: inference.cpu_operations .........   Passed    0.06 sec
+      Start  8: inference.cpu_transformer
+ 8/15 Test  #8: inference.cpu_transformer ........   Passed    0.06 sec
+      Start  9: inference.cpu_cache
+ 9/15 Test  #9: inference.cpu_cache ..............   Passed    0.07 sec
+      Start 10: inference.cpu_operations_mt
+10/15 Test #10: inference.cpu_operations_mt ......   Passed    0.15 sec
+      Start 11: inference.cpu_transformer_mt
+11/15 Test #11: inference.cpu_transformer_mt .....   Passed    1.33 sec
+      Start 12: inference.sampling
+12/15 Test #12: inference.sampling ...............   Passed    0.07 sec
+      Start 13: inference.generation
+13/15 Test #13: inference.generation .............   Passed    0.07 sec
+      Start 14: server.request_queue
+14/15 Test #14: server.request_queue .............   Passed    0.07 sec
+      Start 15: server.continuous
+15/15 Test #15: server.continuous ................   Passed    0.06 sec
+
+100% tests passed, 0 tests failed out of 15
+
+Total Test time (real) =   3.79 sec
+
+leand@Leandro MINGW64 ~/DATA (feature/complementary-scoreboard)
+$ python -X utf8 -m unittest discover \
+  -s tests/unit \
+  -p "test_*.py" \
+  -v
+test_binary_rejects_odd_and_unknown (test_bpe_export.TestExport.test_binary_rejects_odd_and_unknown) ... ok
+test_corpus_boundaries_and_offsets (test_bpe_export.TestExport.test_corpus_boundaries_and_offsets) ... ok
+test_corrupt_source_or_model (test_bpe_export.TestExport.test_corrupt_source_or_model) ... ok
+test_corrupt_token_bytes (test_bpe_export.TestExport.test_corrupt_token_bytes) ... ok
+test_empty_prompt (test_bpe_export.TestExport.test_empty_prompt) ... ok
+test_end_to_end_deterministic_and_verify (test_bpe_export.TestExport.test_end_to_end_deterministic_and_verify) ... ok
+test_no_overwrite (test_bpe_export.TestExport.test_no_overwrite) ... ok
+test_prompt_overlap_utf8_all_bytes (test_bpe_export.TestExport.test_prompt_overlap_utf8_all_bytes) ... ok
+test_bpe_schedule (test_complementary_benchmark.ComplementaryTests.test_bpe_schedule) ... ok
+test_capture (test_complementary_benchmark.ComplementaryTests.test_capture) ... ok
+test_matches (test_complementary_benchmark.ComplementaryTests.test_matches) ... ok
+test_schedule (test_complementary_benchmark.ComplementaryTests.test_schedule) ... ok
+test_smoke_schedule (test_complementary_benchmark.ComplementaryTests.test_smoke_schedule) ... ok
+test_counter (test_concurrent_benchmark.ConcurrentBenchmarkTests.test_counter) ... ok
+test_histogram (test_concurrent_benchmark.ConcurrentBenchmarkTests.test_histogram) ... ok
+test_percentile (test_concurrent_benchmark.ConcurrentBenchmarkTests.test_percentile) ... ok
+test_reject_corruption (test_concurrent_benchmark.ConcurrentBenchmarkTests.test_reject_corruption) ... ok
+test_summary (test_concurrent_benchmark.ConcurrentBenchmarkTests.test_summary) ... ok
+test_diagnostic_rejects_shape (test_continuous_reference.ContinuousTests.test_diagnostic_rejects_shape) ... ok
+test_diagnostic_schedule_positions (test_continuous_reference.ContinuousTests.test_diagnostic_schedule_positions) ... ok
+test_probe_rejects_identity (test_continuous_reference.ContinuousTests.test_probe_rejects_identity) ... ok
+test_schedule (test_continuous_reference.ContinuousTests.test_schedule) ... ok
+test_percentile (test_cpu_benchmark.BenchmarkTests.test_percentile) ... ok
+test_reject_corruption (test_cpu_benchmark.BenchmarkTests.test_reject_corruption) ... ok
+test_reject_missing (test_cpu_benchmark.BenchmarkTests.test_reject_missing) ... ok
+test_reject_schema (test_cpu_benchmark.BenchmarkTests.test_reject_schema) ... ok
+test_summary (test_cpu_benchmark.BenchmarkTests.test_summary) ... ok
+test_warmup_excluded (test_cpu_benchmark.BenchmarkTests.test_warmup_excluded) ... ok
+test_all_stages (test_cuda_attention_verifier.CudaAttentionVerifierTests.test_all_stages) ... ok
+test_attention_corruption (test_cuda_attention_verifier.CudaAttentionVerifierTests.test_attention_corruption) ... ok
+test_frozen_counts (test_cuda_attention_verifier.CudaAttentionVerifierTests.test_frozen_counts) ... ok
+test_argmax_rejected (test_cuda_benchmark.CudaBenchmarkTests.test_argmax_rejected) ... ok
+test_capture_rejected (test_cuda_benchmark.CudaBenchmarkTests.test_capture_rejected) ... ok
+test_digest_rejected (test_cuda_benchmark.CudaBenchmarkTests.test_digest_rejected) ... ok
+test_metrics_rejected (test_cuda_benchmark.CudaBenchmarkTests.test_metrics_rejected) ... ok
+test_schedule_rejected (test_cuda_benchmark.CudaBenchmarkTests.test_schedule_rejected) ... ok
+test_summary (test_cuda_benchmark.CudaBenchmarkTests.test_summary) ... ok
+test_warmup_excluded (test_cuda_benchmark.CudaBenchmarkTests.test_warmup_excluded) ... ok
+test_capture (test_cuda_linear_benchmark.LinearBenchmarkTests.test_capture) ... ok
+test_csv (test_cuda_linear_benchmark.LinearBenchmarkTests.test_csv) ... ok
+test_digest (test_cuda_linear_benchmark.LinearBenchmarkTests.test_digest) ... ok
+test_metric (test_cuda_linear_benchmark.LinearBenchmarkTests.test_metric) ... ok
+test_schedule (test_cuda_linear_benchmark.LinearBenchmarkTests.test_schedule) ... ok
+test_warmup_excluded (test_cuda_linear_benchmark.LinearBenchmarkTests.test_warmup_excluded) ... ok
+test_capture (test_cuda_norm_attention_benchmark.NormAttentionBenchmarkTests.test_capture) ... ok
+test_csv (test_cuda_norm_attention_benchmark.NormAttentionBenchmarkTests.test_csv) ... ok
+test_digest (test_cuda_norm_attention_benchmark.NormAttentionBenchmarkTests.test_digest) ... ok
+test_metric (test_cuda_norm_attention_benchmark.NormAttentionBenchmarkTests.test_metric) ... ok
+test_schedule (test_cuda_norm_attention_benchmark.NormAttentionBenchmarkTests.test_schedule) ... ok
+test_warmup_excluded (test_cuda_norm_attention_benchmark.NormAttentionBenchmarkTests.test_warmup_excluded) ... ok
+test_attention_excluded (test_cuda_ops_verifier.CudaOpsVerifierTests.test_attention_excluded) ... ok
+test_comparison_accepts_tolerance (test_cuda_ops_verifier.CudaOpsVerifierTests.test_comparison_accepts_tolerance) ... ok
+test_comparison_rejects_errors (test_cuda_ops_verifier.CudaOpsVerifierTests.test_comparison_rejects_errors) ... ok
+test_frozen_expected_count (test_cuda_ops_verifier.CudaOpsVerifierTests.test_frozen_expected_count) ... ok
+test_argmax_rejected (test_cuda_opt_benchmark.CudaOptBenchmarkTests.test_argmax_rejected) ... ok
+test_capture_rejected (test_cuda_opt_benchmark.CudaOptBenchmarkTests.test_capture_rejected) ... ok
+test_digest_rejected (test_cuda_opt_benchmark.CudaOptBenchmarkTests.test_digest_rejected) ... ok
+test_metrics_rejected (test_cuda_opt_benchmark.CudaOptBenchmarkTests.test_metrics_rejected) ... ok
+test_schedule_rejected (test_cuda_opt_benchmark.CudaOptBenchmarkTests.test_schedule_rejected) ... ok
+test_summary (test_cuda_opt_benchmark.CudaOptBenchmarkTests.test_summary) ... ok
+test_warmup_excluded (test_cuda_opt_benchmark.CudaOptBenchmarkTests.test_warmup_excluded) ... ok
+test_duplicate_phase (test_cuda_opt_profile.ProfileTests.test_duplicate_phase) ... ok
+test_missing_phase (test_cuda_opt_profile.ProfileTests.test_missing_phase) ... ok
+test_ranges_and_union (test_cuda_opt_profile.ProfileTests.test_ranges_and_union) ... ok
+test_argmax_rejected (test_cuda_transformer_opt_verifier.CudaTransformerOptVerifierTests.test_argmax_rejected) ... ok
+test_error_rejected (test_cuda_transformer_opt_verifier.CudaTransformerOptVerifierTests.test_error_rejected) ... ok
+test_naive_rejected (test_cuda_transformer_opt_verifier.CudaTransformerOptVerifierTests.test_naive_rejected) ... ok
+test_tolerance (test_cuda_transformer_opt_verifier.CudaTransformerOptVerifierTests.test_tolerance) ... ok
+test_argmax_rejected (test_cuda_transformer_verifier.CudaTransformerVerifierTests.test_argmax_rejected) ... ok
+test_error_rejected (test_cuda_transformer_verifier.CudaTransformerVerifierTests.test_error_rejected) ... ok
+test_tolerance (test_cuda_transformer_verifier.CudaTransformerVerifierTests.test_tolerance) ... ok
+test_continuation (test_football_acquisition.TestAcquisition.test_continuation) ... ok
+test_export_dedup_and_integrity (test_football_acquisition.TestAcquisition.test_export_dedup_and_integrity) ... ok
+test_html_and_metadata (test_football_acquisition.TestAcquisition.test_html_and_metadata) ... ok
+test_http_429_retry_after (test_football_acquisition.TestAcquisition.test_http_429_retry_after) ... API retry: HTTP Error 429: rate limit; waiting 30.0s
+ok
+test_invalid_revision (test_football_acquisition.TestAcquisition.test_invalid_revision) ... ok
+test_maxlag_retry (test_football_acquisition.TestAcquisition.test_maxlag_retry) ... API retry: maxlag: ; waiting 10.0s
+ok
+test_permanent_api_error (test_football_acquisition.TestAcquisition.test_permanent_api_error) ... ok
+test_resume (test_football_acquisition.TestAcquisition.test_resume) ... 1 accepted | 9 bytes | 1
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-12-14T20:54:30.931898+00:00",
+  "source_api": "https://es.wikipedia.org/w/api.php",
+  "candidate_count": 2,
+  "snapshots": 1,
+  "accepted_documents": 1,
+  "excluded_short": 0,
+  "excluded_exact_duplicates": 0,
+  "text_bytes": 9,
+  "target_bytes": 1000,
+  "target_reached": false,
+  "min_article_bytes": 1,
+  "requests_this_run": 1,
+  "theme_counts": {
+    "clubes": 1
+  },
+  "stage": "raw acquisition, NOT a validated training corpus"
+}
+2 accepted | 18 bytes | 2
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-12-14T20:54:31.013644+00:00",
+  "source_api": "https://es.wikipedia.org/w/api.php",
+  "candidate_count": 2,
+  "snapshots": 2,
+  "accepted_documents": 2,
+  "excluded_short": 0,
+  "excluded_exact_duplicates": 0,
+  "text_bytes": 18,
+  "target_bytes": 1000,
+  "target_reached": false,
+  "min_article_bytes": 1,
+  "requests_this_run": 1,
+  "theme_counts": {
+    "clubes": 2
+  },
+  "stage": "raw acquisition, NOT a validated training corpus"
+}
+ok
+test_round_robin (test_football_acquisition.TestAcquisition.test_round_robin) ... Discovery 1: 2 candidates
+Discovery 2: 2 candidates
+ok
+test_cli_parallel_equivalence_and_raw_unchanged (test_football_cleaning.TestCleaning.test_cli_parallel_equivalence_and_raw_unchanged) ... ok
+test_distinct (test_football_cleaning.TestCleaning.test_distinct) ... ok
+test_exact_duplicate (test_football_cleaning.TestCleaning.test_exact_duplicate) ... ok
+test_history_mentions_other_codes (test_football_cleaning.TestCleaning.test_history_mentions_other_codes) ... ok
+test_idempotence (test_football_cleaning.TestCleaning.test_idempotence) ... ok
+test_manifest_revision_mismatch (test_football_cleaning.TestCleaning.test_manifest_revision_mismatch) ... ok
+test_near_duplicate (test_football_cleaning.TestCleaning.test_near_duplicate) ... ok
+test_positive_category (test_football_cleaning.TestCleaning.test_positive_category) ... ok
+test_raw_hash_and_manifest (test_football_cleaning.TestCleaning.test_raw_hash_and_manifest) ... ok
+test_review (test_football_cleaning.TestCleaning.test_review) ... ok
+test_short_and_provenance (test_football_cleaning.TestCleaning.test_short_and_provenance) ... ok
+test_title_exclusion (test_football_cleaning.TestCleaning.test_title_exclusion) ... ok
+test_unicode (test_football_cleaning.TestCleaning.test_unicode) ... ok
+test_benchmark_equivalence (test_football_cleaning_review.TestReview.test_benchmark_equivalence) ... round 1/3 OK
+round 2/3 OK
+round 3/3 OK
+ok
+test_reviewed_policy (test_football_cleaning_review.TestReview.test_reviewed_policy) ... ok
+test_reviewed_still_rejects_short (test_football_cleaning_review.TestReview.test_reviewed_still_rejects_short) ... ok
+test_byte_optimization (test_football_split.TestSplit.test_byte_optimization) ... ok
+test_counts (test_football_split.TestSplit.test_counts) ... ok
+test_determinism_and_coverage (test_football_split.TestSplit.test_determinism_and_coverage) ... ok
+test_duplicate_id (test_football_split.TestSplit.test_duplicate_id) ... ok
+test_end_to_end_replay_and_corruption (test_football_split.TestSplit.test_end_to_end_replay_and_corruption) ... ok
+test_near_duplicate_cross_split (test_football_split.TestSplit.test_near_duplicate_cross_split) ... ok
+test_offsets_utf8 (test_football_split.TestSplit.test_offsets_utf8) ... ok
+test_unique_theme_kept_train (test_football_split.TestSplit.test_unique_theme_kept_train) ... ok
+test_rank_and_nonoverlap (test_generation_reference.GenerationReferenceTests.test_rank_and_nonoverlap) ... ok
+test_raw_bytes (test_generation_reference.GenerationReferenceTests.test_raw_bytes) ... ok
+test_reject_token (test_generation_reference.GenerationReferenceTests.test_reject_token) ... ok
+test_duplicate_id (test_inference_server_reference.ServerReferenceTests.test_duplicate_id) ... ok
+test_metrics (test_inference_server_reference.ServerReferenceTests.test_metrics) ... ok
+test_valid (test_inference_server_reference.ServerReferenceTests.test_valid) ... ok
+test_wrong_response (test_inference_server_reference.ServerReferenceTests.test_wrong_response) ... ok
+test_cache_bytes (test_kv_cache_benchmark.KVCacheTests.test_cache_bytes) ... ok
+test_capture (test_kv_cache_benchmark.KVCacheTests.test_capture) ... ok
+test_digest (test_kv_cache_benchmark.KVCacheTests.test_digest) ... ok
+test_greedy (test_kv_cache_benchmark.KVCacheTests.test_greedy) ... ok
+test_schedule (test_kv_cache_benchmark.KVCacheTests.test_schedule) ... ok
+test_summary (test_kv_cache_benchmark.KVCacheTests.test_summary) ... ok
+test_bad_capture (test_sampled_benchmark.SampledTests.test_bad_capture) ... ok
+test_exact_context (test_sampled_benchmark.SampledTests.test_exact_context) ... ok
+test_sample (test_sampled_benchmark.SampledTests.test_sample) ... ok
+test_schedule (test_sampled_benchmark.SampledTests.test_schedule) ... ok
+test_uniforms (test_sampled_benchmark.SampledTests.test_uniforms) ... ok
+test_greedy_tie (test_sampling_reference.SamplingReferenceTests.test_greedy_tie) ... ok
+test_nucleus_after_topk (test_sampling_reference.SamplingReferenceTests.test_nucleus_after_topk) ... ok
+test_rng_and_boundary (test_sampling_reference.SamplingReferenceTests.test_rng_and_boundary) ... ok
+test_temperature (test_sampling_reference.SamplingReferenceTests.test_temperature) ... ok
+test_cache (test_scaling_benchmark.ScalingTests.test_cache) ... ok
+test_counts (test_scaling_benchmark.ScalingTests.test_counts) ... ok
+test_schedule (test_scaling_benchmark.ScalingTests.test_schedule) ... ok
+test_tokens (test_scaling_benchmark.ScalingTests.test_tokens) ... ok
+test_weights (test_scaling_benchmark.ScalingTests.test_weights) ... ok
+test_counts (test_unified_benchmark.UnifiedBenchmarkTests.test_counts) ... ok
+test_excludes_warmup (test_unified_benchmark.UnifiedBenchmarkTests.test_excludes_warmup) ... ok
+test_reject_digest (test_unified_benchmark.UnifiedBenchmarkTests.test_reject_digest) ... ok
+test_reject_schedule (test_unified_benchmark.UnifiedBenchmarkTests.test_reject_schedule) ... ok
+test_reject_summary (test_unified_benchmark.UnifiedBenchmarkTests.test_reject_summary) ... ok
+
+----------------------------------------------------------------------
+Ran 136 tests in 8.191s
+
+OK
+
+leand@Leandro MINGW64 ~/DATA (feature/complementary-scoreboard)
+$ python -X utf8 scripts/benchmark_complementary.py \
+  --build-dir build \
+  --mode smoke \
+  --out docs/evidence/F10_T03B_windows
+PASS: 306/306 prior members, CMake prefix preserved; 0 missing
+RUN S4: 8 0 CPU-seq
+RUN S4: 8 0 CPU-MT2
+RUN S4: 8 4 CPU-seq
+RUN S4: 8 4 CPU-MT2
+RUN S4: 16 0 CPU-seq
+RUN S4: 16 0 CPU-MT2
+RUN S4: 16 4 CPU-seq
+RUN S4: 16 4 CPU-MT2
+PASS S4: {'measured': 16, 'warmup': 8, 'captured_values': 3072, 'repeat_checked_values': 9216, 'max_abs': 0.0}
+
+leand@Leandro MINGW64 ~/DATA (feature/complementary-scoreboard)
+$ python -X utf8 scripts/benchmark_complementary.py \
+  --build-dir build \
+  --mode smoke \
+  --out docs/evidence/F10_T03B_windows \
+  --verify
+PASS: 306/306 prior members, CMake prefix preserved; 0 missing
+PASS S4: {'measured': 16, 'warmup': 8, 'captured_values': 3072, 'repeat_checked_values': 9216, 'max_abs': 0.0}
+
+leand@Leandro MINGW64 ~/DATA (feature/complementary-scoreboard)
+$ python - <<'PY'
+from pathlib import Path
+import shutil
+
+out = shutil.make_archive(
+    str(Path.home() / "Downloads" / "F10_T03B_WindowsEvidence"),
+    "zip",
+    root_dir="docs/evidence/F10_T03B_windows"
+)
+
+print("Evidencia:", out)
+PY
+Evidencia: C:\Users\leand\Downloads\F10_T03B_WindowsEvidence.zip
+
+leand@Leandro MINGW64 ~/DATA (feature/complementary-scoreboard)
+$ python -X utf8 scripts/package_complementary_colab.py \
+  --out "$HOME/Downloads/DATA_F10_T03B_ColabBundle.zip"
+PASS: 306/306 prior members, CMake prefix preserved; 0 missing
+OK existing: final_project/reference/model.py
+OK existing: final_project/reference/train.py
+OK existing: final_project/reference/export.py
+OK existing: final_project/reference/bench_torch.py
+OK existing: final_project/reference/README.md
+OK existing: final_project/server_example/tiny_server.cpp
+OK existing: ec2/common/cuda_compat.h
+PASS: 7 pinned course files
+PASS: 321 members, frozen train corpus, tokenizer and prior reference evidence
+PASS: 321 files, complete frozen dependency closure; C:\Users\leand\Downloads\DATA_F10_T03B_ColabBundle.zip
+
+leand@Leandro MINGW64 ~/DATA (feature/complementary-scoreboard)
+$

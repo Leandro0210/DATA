@@ -386,3 +386,11 @@ if(USE_CUDA)
   target_compile_definitions(data_sampled_benchmark PRIVATE DATA_SCALE_CUDA=1)
   target_link_libraries(data_sampled_benchmark PRIVATE data_cuda_batch_scaled)
 endif()
+
+# F10-T03B: isolated attention scoreboard
+add_executable(data_scoreboard_attention src/inference/scoreboard_attention.cpp)
+target_link_libraries(data_scoreboard_attention PRIVATE data_cpu_ops_mt)
+if(USE_CUDA)
+  target_compile_definitions(data_scoreboard_attention PRIVATE DATA_SCOREBOARD_CUDA=1)
+  target_link_libraries(data_scoreboard_attention PRIVATE data_cuda_norm_attention_opt data_cuda_attention)
+endif()
