@@ -1,0 +1,10 @@
+# Opt-in diagnostic target; normal build and existing benchmark files stay unchanged.
+function(data_f10_profile_target)
+  if(NOT USE_CUDA)
+    message(FATAL_ERROR "F10-T04B.1 profile requires real CUDA")
+  endif()
+  add_executable(data_f10_profile src/inference/f10_profile.cpp)
+  target_link_libraries(data_f10_profile PRIVATE data_cuda_batch data_sampling data_bpe ${CMAKE_DL_LIBS})
+  target_include_directories(data_f10_profile PRIVATE ${CMAKE_CUDA_TOOLKIT_INCLUDE_DIRECTORIES})
+endfunction()
+cmake_language(DEFER CALL data_f10_profile_target)
